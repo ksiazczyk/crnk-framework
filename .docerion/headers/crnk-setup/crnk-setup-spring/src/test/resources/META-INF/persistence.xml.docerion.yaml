@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/test/resources/META-INF/persistence.xml
+versions:
+  - header:
+      type: config
+      title: persistence.xml
+      summary: JPA persistence unit configuration for the TEST_SPRING unit, wiring Hibernate with an in-memory H2 database for tests.

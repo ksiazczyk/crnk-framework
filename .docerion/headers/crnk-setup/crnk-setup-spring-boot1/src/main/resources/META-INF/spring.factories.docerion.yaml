@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/resources/META-INF/spring.factories
+versions:
+  - header:
+      type: config
+      title: spring.factories
+      summary: Registers the CRNK Spring Boot auto-configuration classes so Spring Boot loads them automatically.

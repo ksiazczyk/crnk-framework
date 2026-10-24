@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/resources/META-INF/services/io.crnk.client.module.ClientModuleFactory
+versions:
+  - header:
+      type: config
+      title: ClientModuleFactory service provider registration
+      summary: Registers io.crnk.data.jpa.internal.JpaClientModuleFactory as the implementation of the ClientModuleFactory service for Java's ServiceLoader mechanism.

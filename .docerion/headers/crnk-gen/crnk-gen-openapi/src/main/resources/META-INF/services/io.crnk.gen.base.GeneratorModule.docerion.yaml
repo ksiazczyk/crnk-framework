@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/resources/META-INF/services/io.crnk.gen.base.GeneratorModule
+versions:
+  - header:
+      type: config
+      title: GeneratorModule service registration
+      summary: A Java ServiceLoader descriptor that registers OpenAPIGeneratorModule as the implementation of the GeneratorModule service.

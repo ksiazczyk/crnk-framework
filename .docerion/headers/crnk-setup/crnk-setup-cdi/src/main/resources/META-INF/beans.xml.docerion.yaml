@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/main/resources/META-INF/beans.xml
+versions:
+  - header:
+      type: config
+      title: beans.xml CDI configuration
+      summary: CDI configuration file that enables annotated bean discovery for the Java EE application.

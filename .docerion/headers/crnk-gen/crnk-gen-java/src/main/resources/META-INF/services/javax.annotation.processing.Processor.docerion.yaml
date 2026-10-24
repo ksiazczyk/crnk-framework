@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-java/src/main/resources/META-INF/services/javax.annotation.processing.Processor
+versions:
+  - header:
+      type: config
+      title: javax.annotation.processing.Processor service registration
+      summary: A META-INF/services registration file that declares io.crnk.gen.java.CrnkProcessor as the implementation of the javax.annotation.processing.Processor service.

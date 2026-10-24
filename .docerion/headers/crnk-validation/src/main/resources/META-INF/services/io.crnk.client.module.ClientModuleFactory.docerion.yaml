@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/main/resources/META-INF/services/io.crnk.client.module.ClientModuleFactory
+versions:
+  - header:
+      type: config
+      title: ClientModuleFactory service registration
+      summary: A Java ServiceLoader registration file that maps the ClientModuleFactory service interface to the ValidationClientModuleFactory implementation.

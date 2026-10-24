@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/resources/META-INF/services/io.crnk.gen.base.GeneratorModule
+versions:
+  - header:
+      type: config
+      title: io.crnk.gen.base.GeneratorModule service registration
+      summary: Java ServiceLoader file that registers AsciidocGeneratorModule as the implementation of the GeneratorModule service.

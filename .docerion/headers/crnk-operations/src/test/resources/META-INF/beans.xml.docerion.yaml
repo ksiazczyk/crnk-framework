@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/resources/META-INF/beans.xml
+versions:
+  - header:
+      type: config
+      title: beans.xml
+      summary: CDI configuration file that enables bean discovery for the test classpath.
