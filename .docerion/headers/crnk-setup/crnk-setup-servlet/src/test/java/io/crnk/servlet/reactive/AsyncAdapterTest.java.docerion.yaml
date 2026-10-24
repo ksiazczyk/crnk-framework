@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/AsyncAdapterTest.java
+versions:
+  - header:
+      type: test
+      title: AsyncAdapterTest
+      summary: JUnit test that verifies AsyncAdapter lifecycle callbacks accept null arguments without throwing.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration that sets up asciidoctor to generate HTML and PDF documentation and publishes them to the crnk-web GitHub repository.

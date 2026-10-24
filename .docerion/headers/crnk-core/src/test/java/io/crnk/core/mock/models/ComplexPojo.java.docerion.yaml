@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/ComplexPojo.java
+versions:
+  - header:
+      type: source
+      title: ComplexPojo JSON API resource model
+      summary: JSON API resource model exposing an id, a contained relation and an updateable property.

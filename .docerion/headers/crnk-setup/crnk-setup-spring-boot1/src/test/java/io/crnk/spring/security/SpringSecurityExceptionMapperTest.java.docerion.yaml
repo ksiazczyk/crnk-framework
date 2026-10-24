@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/test/java/io/crnk/spring/security/SpringSecurityExceptionMapperTest.java
+versions:
+  - header:
+      type: test
+      title: SpringSecurityExceptionMapperTest
+      summary: Tests the AccessDeniedExceptionMapper by verifying it converts an AccessDeniedException into a 403 error response and back.

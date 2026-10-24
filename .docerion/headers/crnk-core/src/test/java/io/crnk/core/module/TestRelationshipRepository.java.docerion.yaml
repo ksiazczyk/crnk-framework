@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/module/TestRelationshipRepository.java
+versions:
+  - header:
+      type: test
+      title: TestRelationshipRepository
+      summary: Stub relationship repository used in tests with no-op relation operations.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/InMemoryEvaluatorTest.java
+versions:
+  - header:
+      type: test
+      title: ProjectToTaskRepository
+      summary: Relationship repository mapping Project to Task for relationship evaluation tests.

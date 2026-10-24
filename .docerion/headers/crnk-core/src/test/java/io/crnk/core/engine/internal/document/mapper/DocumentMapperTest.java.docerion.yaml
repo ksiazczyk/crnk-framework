@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/DocumentMapperTest.java
+versions:
+  - header:
+      type: source
+      title: FieldResourceGetController
+      summary: Implementation of the controller that dispatches GET requests for a single field of a resource.

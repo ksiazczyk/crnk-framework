@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/app/app.component.scss
+versions:
+  - header:
+      type: source
+      title: Root component SCSS styles
+      summary: SCSS styles for the topbar title element of the root component.

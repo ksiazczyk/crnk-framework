@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/ClientException.java
+versions:
+  - header:
+      type: source
+      title: ClientException
+      summary: General client exception thrown when no custom mapper is found, wrapping a CRNK response error with a status code.

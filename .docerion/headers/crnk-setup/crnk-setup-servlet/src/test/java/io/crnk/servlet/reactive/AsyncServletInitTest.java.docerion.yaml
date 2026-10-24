@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/AsyncServletInitTest.java
+versions:
+  - header:
+      type: test
+      title: AsyncServletInitTest
+      summary: JUnit test asserting that AsyncCrnkServlet throws when initialized without an async ResultFactory.

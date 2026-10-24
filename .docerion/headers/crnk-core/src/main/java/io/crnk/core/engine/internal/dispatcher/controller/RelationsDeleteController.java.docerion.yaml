@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/RelationsDeleteController.java
+versions:
+  - header:
+      type: source
+      title: ResourceValidator validates entities (deprecated)
+      summary: Deprecated interface for validating an entity against a request document.

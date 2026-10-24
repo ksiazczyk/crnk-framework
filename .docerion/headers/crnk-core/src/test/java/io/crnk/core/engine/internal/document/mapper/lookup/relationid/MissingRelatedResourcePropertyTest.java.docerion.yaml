@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/lookup/relationid/MissingRelatedResourcePropertyTest.java
+versions:
+  - header:
+      type: test
+      title: MissingRelatedResourcePropertyTest
+      summary: JUnit test that reuses MissingRelatedResourceTest with a properties provider disabling the exception-on-missing-related-resource behavior.

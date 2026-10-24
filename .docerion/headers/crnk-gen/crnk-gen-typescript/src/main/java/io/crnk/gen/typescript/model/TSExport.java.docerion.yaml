@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSExport.java
+versions:
+  - header:
+      type: source
+      title: TSExport TypeScript export model
+      summary: Class representing a TypeScript export declaration extending the import-export base.

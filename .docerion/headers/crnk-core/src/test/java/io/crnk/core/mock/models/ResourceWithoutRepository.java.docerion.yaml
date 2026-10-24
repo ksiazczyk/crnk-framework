@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/ResourceWithoutRepository.java
+versions:
+  - header:
+      type: source
+      title: AbstractResource base class for test resources
+      summary: Abstract base class delegating id and delegate access to support JsonApi test resources.

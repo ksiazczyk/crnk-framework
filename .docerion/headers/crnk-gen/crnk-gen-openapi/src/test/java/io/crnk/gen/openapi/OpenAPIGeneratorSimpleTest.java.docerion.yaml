@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/OpenAPIGeneratorSimpleTest.java
+versions:
+  - header:
+      type: test
+      title: OpenAPIGeneratorSimpleTest
+      summary: JUnit test that generates an OpenAPI document from a simple module and compares templated and generated metadata.

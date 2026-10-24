@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/jersey-example/src/test/java/io/crnk/example/jersey/JerseyApplicationTest.java
+versions:
+  - header:
+      type: test
+      title: JerseyApplicationTest
+      summary: A JUnit test that verifies the Jersey REST application returns JSON:API formatted responses for the project endpoints.

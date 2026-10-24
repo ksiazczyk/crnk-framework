@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/main/java/io/crnk/monitor/brave/internal/OkHttpBraveIntegration.java
+versions:
+  - header:
+      type: source
+      title: OkHttpBraveIntegration
+      summary: Adds a Brave tracing network interceptor and dispatcher to the OkHttp client builder for HTTP tracing.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/TestMappedSuperclassWithGenerics.java
+versions:
+  - header:
+      type: test
+      title: TestMappedSuperclassWithGenerics
+      summary: Generic mapped superclass extending another generic superclass to exercise generic handling.

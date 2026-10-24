@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/legacy/repository/information/DefaultRelationshipRepositoryInformationProvider.java
+versions:
+  - header:
+      type: source
+      title: DefaultRelationshipRepositoryInformationProvider
+      summary: A provider that builds repository information for relationship repositories, resolving source and target resource types and method access.

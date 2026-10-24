@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/lookup/relationid/MultiValuedRelationIdLookupTest.java
+versions:
+  - header:
+      type: test
+      title: MultiValuedRelationIdLookupTest
+      summary: JUnit test checking how multi-valued relation ids are serialized when only ids or full related entities are set.

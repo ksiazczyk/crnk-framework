@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/JsonApiResponseFilterTestBase.java
+versions:
+  - header:
+      type: test
+      title: JsonApiResponseFilterTestBase
+      summary: Base class exercising JSON API response filtering for null and non-null responses over a Jersey test container.

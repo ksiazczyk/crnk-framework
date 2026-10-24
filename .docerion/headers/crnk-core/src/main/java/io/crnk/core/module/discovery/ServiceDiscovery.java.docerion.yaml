@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/discovery/ServiceDiscovery.java
+versions:
+  - header:
+      type: source
+      title: ServiceDiscovery
+      summary: Interface used to integrate Crnk into dependency management frameworks by discovering instances by type or annotation.

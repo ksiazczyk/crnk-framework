@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/theme/_common.scss
+versions:
+  - header:
+      type: source
+      title: common theme styles
+      summary: Defines common styling for jQuery UI widgets, including colors, fonts, borders, states and corner radii for the theme.

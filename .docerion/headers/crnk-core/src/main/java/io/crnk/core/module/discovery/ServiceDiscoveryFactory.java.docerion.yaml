@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/discovery/ServiceDiscoveryFactory.java
+versions:
+  - header:
+      type: source
+      title: ServiceDiscoveryFactory
+      summary: Interface that produces a ServiceDiscovery instance.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/WebApplicationExceptionMapperTest.java
+versions:
+  - header:
+      type: test
+      title: WebApplicationExceptionMapperTest
+      summary: Tests the WebApplicationExceptionMapper by converting a WebApplicationException into an error response and back, asserting status, code and message.

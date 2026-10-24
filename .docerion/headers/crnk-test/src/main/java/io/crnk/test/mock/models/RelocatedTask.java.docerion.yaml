@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/RelocatedTask.java
+versions:
+  - header:
+      type: test
+      title: RelocatedTask
+      summary: A JSON API resource whose path is remapped by the test naming strategy.

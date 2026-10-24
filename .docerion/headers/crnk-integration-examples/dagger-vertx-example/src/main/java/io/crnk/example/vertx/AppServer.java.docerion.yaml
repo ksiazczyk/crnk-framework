@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dagger-vertx-example/src/main/java/io/crnk/example/vertx/AppServer.java
+versions:
+  - header:
+      type: source
+      title: AppServer Vert.x server lifecycle
+      summary: Server wrapper that configures Vert.x options, deploys the CRNK verticle and manages starting and stopping the server.

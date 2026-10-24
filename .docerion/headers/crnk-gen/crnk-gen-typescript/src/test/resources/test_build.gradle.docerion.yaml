@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/resources/test_build.gradle
+versions:
+  - header:
+      type: config
+      title: Gradle build configuration for integration tests
+      summary: A Gradle build script configuring the integration test set, Node setup, and the CRNK TypeScript generator plugin.

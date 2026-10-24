@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/parameters/NestedFilterTest.java
+versions:
+  - header:
+      type: test
+      title: NestedFilter parameter test
+      summary: JUnit test verifying that the NestedFilter parameter exposes a customizable filter query parameter with AND, OR and NOT properties.

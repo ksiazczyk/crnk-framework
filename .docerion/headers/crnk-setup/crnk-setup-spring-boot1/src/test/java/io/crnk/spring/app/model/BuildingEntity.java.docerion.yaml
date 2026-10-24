@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/test/java/io/crnk/spring/app/model/BuildingEntity.java
+versions:
+  - header:
+      type: source
+      title: BuildingEntity JPA model
+      summary: A JPA entity class defining a Building model with an id and name field for use in the Crnk Spring Boot test application.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/ObjectLinkErrorDataTest.java
+versions:
+  - header:
+      type: test
+      title: ObjectLinkErrorDataTest
+      summary: Tests ErrorData serialization when links are serialized as objects rather than link strings.

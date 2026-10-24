@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/meta/PagedMetaInformation.java
+versions:
+  - header:
+      type: source
+      title: PagedMetaInformation interface
+      summary: Interface providing the total resource count so Crnk can compute pagination links, with a note on the cheaper HasMoreResources alternative.

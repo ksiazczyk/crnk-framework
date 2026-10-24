@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/mock/models/Project.java
+versions:
+  - header:
+      type: test
+      title: Project mock model
+      summary: JsonApiResource model with relations to Task and ProjectData, serving as a test fixture for validation.

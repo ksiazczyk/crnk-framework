@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/criteria/JpaCriteriaQueryFactory.java
+versions:
+  - header:
+      type: source
+      title: JpaCriteriaQueryFactory
+      summary: Factory that creates JPA criteria query instances and registers computed attribute expression factories.

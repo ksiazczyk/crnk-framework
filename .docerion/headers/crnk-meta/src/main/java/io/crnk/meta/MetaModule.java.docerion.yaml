@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/MetaModule.java
+versions:
+  - header:
+      type: source
+      title: MetaModule class
+      summary: Java module class that registers information builders, filters and resource lookups for the meta module.

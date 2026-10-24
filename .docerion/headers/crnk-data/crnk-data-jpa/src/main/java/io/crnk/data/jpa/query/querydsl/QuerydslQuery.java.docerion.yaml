@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/querydsl/QuerydslQuery.java
+versions:
+  - header:
+      type: source
+      title: QuerydslQuery interface
+      summary: Interface extending JpaQuery that returns a QuerydslExecutor from its buildExecutor method.

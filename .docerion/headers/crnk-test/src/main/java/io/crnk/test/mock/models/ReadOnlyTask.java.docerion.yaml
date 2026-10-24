@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/ReadOnlyTask.java
+versions:
+  - header:
+      type: test
+      title: ReadOnlyTask
+      summary: A non-writable JSON API resource marked as non-postable, patchable and deletable.

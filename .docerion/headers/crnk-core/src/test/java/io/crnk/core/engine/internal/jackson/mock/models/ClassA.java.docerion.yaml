@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/jackson/mock/models/ClassA.java
+versions:
+  - header:
+      type: test
+      title: ClassA test model with ClassB relation
+      summary: A JsonApiResource model class with an eager relation to ClassB, serving as a test fixture for Jackson serialization.

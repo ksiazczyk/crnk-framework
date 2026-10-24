@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/operations/NestedGetTest.java
+versions:
+  - header:
+      type: source
+      title: AbstractNestedOperation
+      summary: Base class for operations on a nested relationship between a resource and a related resource.

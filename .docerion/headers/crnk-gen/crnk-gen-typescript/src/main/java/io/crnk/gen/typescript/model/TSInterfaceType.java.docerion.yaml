@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSInterfaceType.java
+versions:
+  - header:
+      type: source
+      title: TSInterfaceType model class
+      summary: Represents a TypeScript interface type extending the object type model.

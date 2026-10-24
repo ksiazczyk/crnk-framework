@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/HistoricTask.java
+versions:
+  - header:
+      type: test
+      title: ClientTestModule
+      summary: A test module wiring an exception mapper and naming strategy for client tests.

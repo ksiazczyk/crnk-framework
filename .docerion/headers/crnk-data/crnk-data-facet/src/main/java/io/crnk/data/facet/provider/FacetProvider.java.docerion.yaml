@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/provider/FacetProvider.java
+versions:
+  - header:
+      type: source
+      title: FacetProvider interface for computing facet values
+      summary: Defines the contract for providers that compute facet values from resources, including initialization and entry acceptance.

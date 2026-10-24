@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/UnknownResource.java
+versions:
+  - header:
+      type: source
+      title: UnknownResource
+      summary: JSON:API resource model with an unknown type used for testing unknown resource handling.

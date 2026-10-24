@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/jackson/LinksInformationSerializerTest.java
+versions:
+  - header:
+      type: test
+      title: LinksInformationSerializerTest
+      summary: JUnit test verifying serialization of self, paged, custom and string-based links information objects into JSON via the Jackson module.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/HttpAdapterProvider.java
+versions:
+  - header:
+      type: source
+      title: HttpAdapterProvider interface
+      summary: Declares the HttpAdapterProvider interface that reports adapter availability and creates new adapter instances.

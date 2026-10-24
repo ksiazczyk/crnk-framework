@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/RelatedEntity.java
+versions:
+  - header:
+      type: test
+      title: Entity with multiple related entities
+      summary: A JPA test entity holding multiple lazy many-to-one relationships to other entities.

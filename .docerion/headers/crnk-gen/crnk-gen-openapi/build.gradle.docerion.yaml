@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/build.gradle
+versions:
+  - header:
+      type: config
+      title: crnk-gen-openapi build configuration
+      summary: Gradle build configuration for the crnk-gen-openapi module, declaring Java dependencies, Swagger parser libraries, and test setup.

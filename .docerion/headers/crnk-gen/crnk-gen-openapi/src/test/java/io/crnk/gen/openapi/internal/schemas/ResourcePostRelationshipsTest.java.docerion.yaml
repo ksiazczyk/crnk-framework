@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ResourcePostRelationshipsTest.java
+versions:
+  - header:
+      type: test
+      title: ResourcePostRelationshipsTest
+      summary: Tests that ResourcePostRelationships exposes relationships only when the field is insertable.

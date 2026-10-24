@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/module/TestRepository.java
+versions:
+  - header:
+      type: test
+      title: TestRepository
+      summary: Stub resource repository used in tests with no-op persistence operations.

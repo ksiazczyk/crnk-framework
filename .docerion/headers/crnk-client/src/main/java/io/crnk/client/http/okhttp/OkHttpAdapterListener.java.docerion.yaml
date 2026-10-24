@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/okhttp/OkHttpAdapterListener.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapterListener interface
+      summary: Interface for native OkHttp listeners that receive a request builder during adapter initialization.

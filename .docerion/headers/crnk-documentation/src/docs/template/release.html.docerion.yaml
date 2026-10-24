@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/template/release.html
+versions:
+  - header:
+      type: source
+      title: Crnk release page template
+      summary: HTML template that provides the page shell, header navigation and a content placeholder for Crnk release documentation pages.

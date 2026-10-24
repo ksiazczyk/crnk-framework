@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: README.md
+versions:
+  - header:
+      type: config
+      title: Karma test runner configuration
+      summary: Configures Karma with jasmine and karma-typescript to compile and run unit tests in Chrome.

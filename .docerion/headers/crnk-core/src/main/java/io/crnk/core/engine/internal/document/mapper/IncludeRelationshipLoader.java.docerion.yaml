@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/document/mapper/IncludeRelationshipLoader.java
+versions:
+  - header:
+      type: source
+      title: IncludeRelationshipLoader for loading related resources
+      summary: Loads related resources for given resources and a relationship field, updating relationship data and returning included resources.

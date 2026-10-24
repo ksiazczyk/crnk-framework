@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/http/HttpAdapterProviderTest.java
+versions:
+  - header:
+      type: test
+      title: HTTP adapter provider test
+      summary: Verifies HTTP adapter provider selection, priority handling, and that an exception is raised when no provider is installed.

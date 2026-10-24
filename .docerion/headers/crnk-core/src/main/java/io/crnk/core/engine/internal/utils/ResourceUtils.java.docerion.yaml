@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/ResourceUtils.java
+versions:
+  - header:
+      type: source
+      title: ResourceUtils typed id conversion helper
+      summary: Converts ResourceIdentifier values into typed identifiers so relationships can use proper types instead of raw identifiers.

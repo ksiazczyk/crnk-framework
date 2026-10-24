@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/PostResourcesTest.java
+versions:
+  - header:
+      type: test
+      title: PostResourcesTest
+      summary: Verifies that the PostResources schema wraps resource data in an array under the data property.

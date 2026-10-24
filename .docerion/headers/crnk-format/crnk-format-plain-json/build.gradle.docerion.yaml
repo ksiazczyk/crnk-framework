@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration that applies the Java plugin and declares project dependencies for the module.

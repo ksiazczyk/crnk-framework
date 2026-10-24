@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/ManyToManyTestEntity.java
+versions:
+  - header:
+      type: test
+      title: ManyToManyTestEntity test entity
+      summary: One side of a many-to-many relationship used in JPA relation tests.

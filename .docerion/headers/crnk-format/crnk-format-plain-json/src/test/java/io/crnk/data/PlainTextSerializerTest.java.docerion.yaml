@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/test/java/io/crnk/data/PlainTextSerializerTest.java
+versions:
+  - header:
+      type: test
+      title: PlainTextSerializerTest
+      summary: Unit test that round-trips a PlainJsonDocument through Jackson to verify serialization of meta, links, errors and resources.

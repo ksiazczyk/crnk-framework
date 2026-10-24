@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/parameters/SortTest.java
+versions:
+  - header:
+      type: test
+      title: Sort parameter test
+      summary: JUnit test verifying that the Sort parameter reflects the sortable attributes of a resource, including its example sort order.

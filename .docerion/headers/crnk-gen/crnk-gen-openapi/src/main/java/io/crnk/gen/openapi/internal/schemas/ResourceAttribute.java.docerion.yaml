@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/ResourceAttribute.java
+versions:
+  - header:
+      type: source
+      title: ResourceAttribute schema generator
+      summary: Generates the OpenAPI schema for a single resource attribute, applying type, nullability and annotations.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/DataRoomFilter.java
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration for the crnk-security module that applies the Java plugin and declares project dependencies.

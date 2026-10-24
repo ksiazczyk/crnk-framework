@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/TaskRepositoryConfig.java
+versions:
+  - header:
+      type: source
+      title: TaskRepositoryConfig
+      summary: Configuration for a task repository, defining its form class, history class, and base filters.

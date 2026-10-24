@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/internal/WebApplicationExceptionMapper.java
+versions:
+  - header:
+      type: source
+      title: Mapper for JAX-RS WebApplicationException to JSON API errors
+      summary: Maps JAX-RS WebApplicationException subclasses to JSON API error responses.

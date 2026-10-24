@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-guice/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Configures the Gradle build for the crnk-setup-guice module, applying the Java plugin and declaring compile and test dependencies.

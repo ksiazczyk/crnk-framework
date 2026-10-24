@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/jackson/JacksonResourceFieldInformationProviderNamingTest.java
+versions:
+  - header:
+      type: test
+      title: JacksonResourceFieldInformationProviderNamingTest
+      summary: JUnit test verifying how the Jackson resource field information provider resolves JSON names for fields and methods under different naming strategies.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/resource/ResourceMetaParitition.java
+versions:
+  - header:
+      type: source
+      title: ResourceMetaParitition
+      summary: Partition that constructs resource metadata, computes stable IDs for types, and registers metadata elements into the model.

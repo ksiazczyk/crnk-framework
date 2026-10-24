@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/JpaResourcePathTestEntity.java
+versions:
+  - header:
+      type: test
+      title: JpaResourcePathTestEntity test entity
+      summary: A JPA test entity overriding the JSON:API resource type and path via annotation.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/mock/SimpleTaskRepository.java
+versions:
+  - header:
+      type: test
+      title: SimpleTaskRepository
+      summary: In-memory repository implementing CRUD and bulk operations for SimpleTask resources backed by a concurrent map.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/UIModule.java
+versions:
+  - header:
+      type: source
+      title: UIModule Crnk module for the UI presentation layer
+      summary: A Crnk module that wires up the UI, presentation services, repositories, and meta lookup for the browser-based presentation layer.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/MenuElements.java
+versions:
+  - header:
+      type: source
+      title: MenuElements
+      summary: A collection of menu elements keyed by id with an ordered list of element ids.

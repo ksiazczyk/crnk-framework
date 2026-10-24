@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/repository/criteria/JpaEntityRepositoryCriteriaTest.java
+versions:
+  - header:
+      type: test
+      title: JpaEntityRepositoryCriteriaTest
+      summary: Test class that exercises JPA entity repository criteria queries by supplying a criteria query factory through the test base class.

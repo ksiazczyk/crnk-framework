@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/internal/ResourceFilterDirectoryImpl.java
+versions:
+  - header:
+      type: source
+      title: ResourceFilterDirectoryImpl
+      summary: Implements ResourceFilterDirectory to compute and cache filter behavior for resources and their fields.

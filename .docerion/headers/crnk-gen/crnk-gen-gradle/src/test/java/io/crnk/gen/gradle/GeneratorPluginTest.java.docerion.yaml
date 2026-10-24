@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/test/java/io/crnk/gen/gradle/GeneratorPluginTest.java
+versions:
+  - header:
+      type: test
+      title: GeneratorPlugin Gradle test
+      summary: JUnit test that applies the GeneratorPlugin to a Gradle project and verifies it generates TypeScript source files.

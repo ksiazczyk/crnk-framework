@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/FieldOnlyEntity.java
+versions:
+  - header:
+      type: test
+      title: FieldOnlyEntity test entity
+      summary: A JPA test entity exposing attributes through public fields annotated with JPA annotations.

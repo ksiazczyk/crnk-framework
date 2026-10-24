@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: docerion.yaml
+versions:
+  - header:
+      type: config
+      title: Docerion graph configuration
+      summary: Scope, vocabulary and mapping rules of the documentation graph of this repository.

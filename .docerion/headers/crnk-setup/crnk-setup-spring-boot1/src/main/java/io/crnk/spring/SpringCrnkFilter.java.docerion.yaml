@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/SpringCrnkFilter.java
+versions:
+  - header:
+      type: source
+      title: SpringCrnkFilter
+      summary: A deprecated servlet filter that routes Crnk requests through the CrnkBoot dispatcher when the request path matches the configured web path prefix.

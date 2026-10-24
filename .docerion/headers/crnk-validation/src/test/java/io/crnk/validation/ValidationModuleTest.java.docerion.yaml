@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/ValidationModuleTest.java
+versions:
+  - header:
+      type: test
+      title: ValidationModuleTest module unit test
+      summary: Unit test that checks the ValidationModule has a protected constructor and the expected module name.

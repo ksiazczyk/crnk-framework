@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/mapper/DefaultQuerySpecUrlMapperDeserializerTestBase.java
+versions:
+  - header:
+      type: test
+      title: Project
+      summary: Mock Project data model used across the test suite to exercise repository and query behavior.

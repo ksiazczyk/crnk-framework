@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/registry/HierarchicalResourceRegistryPartTest.java
+versions:
+  - header:
+      type: test
+      title: HierarchicalResourceRegistryPartTest
+      summary: A JUnit test using Mockito to verify hierarchical registry part behavior such as duplicate part rejection, root part, and child part registration.

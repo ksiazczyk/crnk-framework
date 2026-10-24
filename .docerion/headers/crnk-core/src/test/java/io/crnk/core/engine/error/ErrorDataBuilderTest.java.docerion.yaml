@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/ErrorDataBuilderTest.java
+versions:
+  - header:
+      type: test
+      title: ErrorDataBuilderTest
+      summary: Tests that ErrorData.builder() correctly sets detail, code, about link, id, status, title, source pointer, source parameter, and meta fields.

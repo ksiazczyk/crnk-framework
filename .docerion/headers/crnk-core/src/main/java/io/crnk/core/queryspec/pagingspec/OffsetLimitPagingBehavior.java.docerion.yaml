@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/pagingspec/OffsetLimitPagingBehavior.java
+versions:
+  - header:
+      type: source
+      title: QueryPathResolver path resolution interface
+      summary: Java interface translating parameter paths to and from JSON for QuerySpec sorting, filtering, include and field operations.

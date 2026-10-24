@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/README.md
+versions:
+  - header:
+      type: readme
+      title: crnk-integration-examples
+      summary: Overview of example applications demonstrating crnk integration across different frameworks.

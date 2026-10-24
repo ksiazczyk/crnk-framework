@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/repository/HistoryFieldContributor.java
+versions:
+  - header:
+      type: source
+      title: HistoryFieldContributor dynamically adds a history relationship field
+      summary: A Spring component implementing ResourceFieldContributor that dynamically attaches a history relationship field to resources without modifying them.

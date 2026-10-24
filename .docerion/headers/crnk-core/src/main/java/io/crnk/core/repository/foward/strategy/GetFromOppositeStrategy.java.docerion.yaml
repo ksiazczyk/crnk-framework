@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/foward/strategy/GetFromOppositeStrategy.java
+versions:
+  - header:
+      type: source
+      title: GetFromOppositeStrategy
+      summary: Strategy that fetches related resources by querying the opposite resource repository with a filter on the opposite relationship.

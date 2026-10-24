@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/ResourceRelationships.java
+versions:
+  - header:
+      type: source
+      title: ResourceRelationships schema generator
+      summary: Generates the relationships section of a JSON:API resource schema with self and related links plus data.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration that declares compile and test dependencies for the crnk-monitor-brave4 module, including Zipkin Brave instrumentation libraries.

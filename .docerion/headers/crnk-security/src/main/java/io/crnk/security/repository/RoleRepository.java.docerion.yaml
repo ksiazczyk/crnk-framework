@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/repository/RoleRepository.java
+versions:
+  - header:
+      type: source
+      title: RoleRepository
+      summary: Repository that lists the distinct roles defined in the security module configuration rules.

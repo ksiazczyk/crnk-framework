@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/RelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: RelationshipRepositoryBase
+      summary: Deprecated base class implementing all relationship repository methods using QuerySpec and ResourceList.

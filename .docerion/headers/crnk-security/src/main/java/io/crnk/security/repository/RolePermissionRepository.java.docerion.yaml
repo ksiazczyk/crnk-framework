@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/repository/RolePermissionRepository.java
+versions:
+  - header:
+      type: source
+      title: RolePermissionRepository
+      summary: Repository that computes role permissions for each role and resource type using the data room matcher.

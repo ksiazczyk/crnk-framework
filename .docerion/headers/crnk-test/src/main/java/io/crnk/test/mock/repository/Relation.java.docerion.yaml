@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/Relation.java
+versions:
+  - header:
+      type: test
+      title: Read-only task repository
+      summary: Resource repository that only supports reads and fails on any write operation.

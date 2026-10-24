@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/parser/StringMapper.java
+versions:
+  - header:
+      type: source
+      title: StringMapper
+      summary: An interface extending StringParser that adds a toString method for mapping objects to their string representation.

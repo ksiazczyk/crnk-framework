@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/jackson/mock/models/ClassCWithInclusion.java
+versions:
+  - header:
+      type: test
+      title: ClassCWithInclusion test model with self relation
+      summary: A JsonApiResource model with a self-referencing ClassCWithInclusion relation and automatic inclusion.

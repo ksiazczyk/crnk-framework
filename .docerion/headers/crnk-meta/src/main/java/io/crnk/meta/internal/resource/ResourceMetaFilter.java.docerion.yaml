@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/resource/ResourceMetaFilter.java
+versions:
+  - header:
+      type: source
+      title: ResourceMetaFilter
+      summary: Filter that adjusts resource and field metadata for a request, hiding elements without permissions and cloning fields whose access rights change.

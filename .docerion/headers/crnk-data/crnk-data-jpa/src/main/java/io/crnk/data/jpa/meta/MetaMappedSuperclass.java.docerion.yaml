@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/meta/MetaMappedSuperclass.java
+versions:
+  - header:
+      type: source
+      title: MetaMappedSuperclass JSON API resource
+      summary: JSON API resource representing the meta model of a JPA mapped superclass type.

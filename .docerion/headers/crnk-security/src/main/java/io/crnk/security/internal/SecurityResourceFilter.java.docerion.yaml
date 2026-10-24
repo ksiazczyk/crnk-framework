@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/internal/SecurityResourceFilter.java
+versions:
+  - header:
+      type: source
+      title: SecurityResourceFilter
+      summary: Filters resource access by checking required permissions and authentication status for an HTTP method.

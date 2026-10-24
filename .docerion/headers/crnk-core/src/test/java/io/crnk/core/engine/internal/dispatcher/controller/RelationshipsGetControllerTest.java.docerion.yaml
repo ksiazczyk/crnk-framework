@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/RelationshipsGetControllerTest.java
+versions:
+  - header:
+      type: test
+      title: RelationshipsGetControllerTest
+      summary: JUnit test for the RelationshipsResourceGetController covering accept/deny decisions and link resource retrieval.

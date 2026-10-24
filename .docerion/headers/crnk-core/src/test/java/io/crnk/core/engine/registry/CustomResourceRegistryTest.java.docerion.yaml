@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/registry/CustomResourceRegistryTest.java
+versions:
+  - header:
+      type: test
+      title: CustomResourceRegistryTest
+      summary: A JUnit test that boots a test container with a custom registry module and verifies that querying the custom resource repository returns the expected single resource.

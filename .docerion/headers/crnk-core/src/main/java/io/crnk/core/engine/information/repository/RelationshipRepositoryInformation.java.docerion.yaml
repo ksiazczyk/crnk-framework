@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/repository/RelationshipRepositoryInformation.java
+versions:
+  - header:
+      type: source
+      title: Relationship repository information interface
+      summary: Interface holding information about the type of a relationship repository, exposing a relationship matcher.

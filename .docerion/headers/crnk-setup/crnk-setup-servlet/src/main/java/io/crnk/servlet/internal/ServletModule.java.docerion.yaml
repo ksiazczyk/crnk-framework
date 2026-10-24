@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/internal/ServletModule.java
+versions:
+  - header:
+      type: source
+      title: ServletModule crnk module registration
+      summary: Registers the ServletSecurityProvider during crnk module setup and reports the servlet module name.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/base.spec.ts
+versions:
+  - header:
+      type: config
+      title: Karma test runner configuration
+      summary: Configures the Karma test runner with Jasmine and karma-typescript to run TypeScript tests in Chrome.

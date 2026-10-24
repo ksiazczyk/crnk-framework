@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/suite/ClientTestContainer.java
+versions:
+  - header:
+      type: test
+      title: ClientTestContainer test container
+      summary: A test container that boots the CRNK client, configures the test application, and exposes repositories and test data to the suite.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/Predicate.java
+versions:
+  - header:
+      type: source
+      title: RegistryEntryImpl
+      summary: Holds information about a resource of a given type and its repositories, including relationship repositories and parent entries.

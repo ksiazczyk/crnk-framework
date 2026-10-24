@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/path/PathBuilder.java
+versions:
+  - header:
+      type: source
+      title: PathBuilder for parsing URL paths
+      summary: Builder responsible for parsing URL paths into a doubly-linked list of path objects using the resource registry and type parser.

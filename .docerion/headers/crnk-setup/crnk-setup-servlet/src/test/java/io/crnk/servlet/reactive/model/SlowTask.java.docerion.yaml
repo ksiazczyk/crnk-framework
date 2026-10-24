@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/model/SlowTask.java
+versions:
+  - header:
+      type: test
+      title: SlowTask
+      summary: JSON:API resource model class used as a test fixture for the reactive servlet tests.

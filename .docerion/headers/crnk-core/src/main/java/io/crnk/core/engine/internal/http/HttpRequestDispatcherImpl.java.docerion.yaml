@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/http/HttpRequestDispatcherImpl.java
+versions:
+  - header:
+      type: source
+      title: HttpRequestDispatcherImpl
+      summary: Implements the request dispatcher to integrate Crnk with external frameworks like Jersey or Spring, routing requests through HTTP processors.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/links/DefaultPagedLinksInformation.java
+versions:
+  - header:
+      type: source
+      title: DefaultPagedLinksInformation paging links
+      summary: Default implementation of PagedLinksInformation and SelfLinksInformation, holding first, last, next, prev and self links for paging.

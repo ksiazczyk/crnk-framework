@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/resource/model/NodeComment.java
+versions:
+  - header:
+      type: source
+      title: NodeComment resource model
+      summary: JSON:API resource model for node comments with parent and locale relations.

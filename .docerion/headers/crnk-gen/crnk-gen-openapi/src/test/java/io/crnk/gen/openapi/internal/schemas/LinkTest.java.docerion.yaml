@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/LinkTest.java
+versions:
+  - header:
+      type: test
+      title: Link schema test
+      summary: Verifies that the Link schema is a composed schema with a uri string and an object with a required href property.

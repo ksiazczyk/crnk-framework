@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/ExceptionUtil.java
+versions:
+  - header:
+      type: source
+      title: ExceptionUtil wraps callable execution and rethrows exceptions
+      summary: Wraps execution of a callable, rethrowing runtime exceptions and converting checked exceptions into IllegalStateException.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/internal/SpringServiceDiscovery.java
+versions:
+  - header:
+      type: source
+      title: SpringServiceDiscovery
+      summary: Discovers CRNK services from the Spring application context by bean type or annotation.

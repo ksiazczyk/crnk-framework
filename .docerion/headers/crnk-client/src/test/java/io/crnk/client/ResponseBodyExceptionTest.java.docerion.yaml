@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/ResponseBodyExceptionTest.java
+versions:
+  - header:
+      type: test
+      title: ResponseBodyExceptionTest
+      summary: JUnit test checking that ResponseBodyException stores and returns its message.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/field/ResourceFieldTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceFieldTest
+      summary: Tests ResourceFieldImpl including its equals contract, resource field type resolution, and lazy field behavior.

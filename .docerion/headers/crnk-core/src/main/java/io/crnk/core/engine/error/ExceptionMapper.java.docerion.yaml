@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/error/ExceptionMapper.java
+versions:
+  - header:
+      type: source
+      title: ExceptionMapper interface for exception and response conversion
+      summary: Interface that converts exceptions to error responses on the server side and error responses back to exceptions on the client side.

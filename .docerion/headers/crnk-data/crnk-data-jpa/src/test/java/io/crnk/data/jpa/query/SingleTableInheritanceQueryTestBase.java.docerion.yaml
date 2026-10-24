@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/SingleTableInheritanceQueryTestBase.java
+versions:
+  - header:
+      type: test
+      title: Single table inheritance query test base
+      summary: Abstract base class testing single table inheritance queries.

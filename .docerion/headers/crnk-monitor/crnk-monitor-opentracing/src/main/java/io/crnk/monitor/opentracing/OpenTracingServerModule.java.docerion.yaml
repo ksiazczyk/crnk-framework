@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-opentracing/src/main/java/io/crnk/monitor/opentracing/OpenTracingServerModule.java
+versions:
+  - header:
+      type: source
+      title: OpenTracingServerModule
+      summary: A CRNK module that registers an OpenTracing filter to instrument HTTP requests using a provided tracer.

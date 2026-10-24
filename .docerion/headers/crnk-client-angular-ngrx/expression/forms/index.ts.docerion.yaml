@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/expression/forms/index.ts
+versions:
+  - header:
+      type: source
+      title: Expression forms barrel exports
+      summary: Barrel file that re-exports the public API of the expression forms submodule.

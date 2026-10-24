@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/main/java/io/crnk/reactive/internal/MonoResultFactory.java
+versions:
+  - header:
+      type: source
+      title: MonoResultFactory creates Result instances from Reactor Mono
+      summary: A ResultFactory implementation based on Reactor that wraps objects in Mono and forwards request context through the subscriber context.

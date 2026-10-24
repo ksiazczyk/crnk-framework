@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/java/io/crnk/example/openliberty/microprofile/dao/ScheduleDao.java
+versions:
+  - header:
+      type: source
+      title: ScheduleDao
+      summary: A request-scoped JPA data access object that persists ScheduleEntity records to the database.

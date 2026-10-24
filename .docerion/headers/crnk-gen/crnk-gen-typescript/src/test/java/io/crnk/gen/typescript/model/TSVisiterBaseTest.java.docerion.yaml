@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/model/TSVisiterBaseTest.java
+versions:
+  - header:
+      type: test
+      title: TSVisitorBaseTest
+      summary: JUnit tests covering TSVisitorBase visitation of declared type members.

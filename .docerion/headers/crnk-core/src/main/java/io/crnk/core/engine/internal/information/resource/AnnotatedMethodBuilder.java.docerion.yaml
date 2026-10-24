@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/information/resource/AnnotatedMethodBuilder.java
+versions:
+  - header:
+      type: source
+      title: ExceptionMapperRegistry resolves exception mappers
+      summary: Finds the closest exception mapper for a thrown exception or error response and converts exceptions into HTTP responses.

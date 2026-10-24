@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/repository/DefaultRepositoryAdapterFactory.java
+versions:
+  - header:
+      type: source
+      title: CrnkExceptionMapper for generic mappable exceptions
+      summary: Maps a generic CrnkMappableException to an error response and reconstructs specific exceptions from HTTP status codes.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/ProjectPolymorphic.java
+versions:
+  - header:
+      type: test
+      title: Polymorphic project resource with object relations
+      summary: Project resource with polymorphic object and list relations.

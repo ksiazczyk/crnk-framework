@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/decorate/WrappedOneRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: WrappedOneRelationshipRepository decorator
+      summary: Decorator wrapping a OneRelationshipRepository while delegating single-relationship operations to the wrapped instance.

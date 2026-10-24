@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/meta/DefaultPagedMetaInformation.java
+versions:
+  - header:
+      type: source
+      title: Default implementation of PagedMetaInformation
+      summary: Default implementation of PagedMetaInformation that stores the total resource count for pagination link computation.

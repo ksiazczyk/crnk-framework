@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/mock/repository/ProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: Project mock repository
+      summary: In-memory mock repository that stores Project resources and assigns incrementing IDs for CRNK API tests.

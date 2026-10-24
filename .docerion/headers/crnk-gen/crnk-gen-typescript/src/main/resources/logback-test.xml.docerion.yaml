@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/resources/logback-test.xml
+versions:
+  - header:
+      type: config
+      title: logback-test.xml
+      summary: Logback configuration routing test logs to console and a file with WARN level filtering.

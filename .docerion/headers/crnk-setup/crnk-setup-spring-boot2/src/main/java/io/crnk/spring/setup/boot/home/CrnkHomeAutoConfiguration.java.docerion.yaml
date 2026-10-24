@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/home/CrnkHomeAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: Crnk Home auto-configuration
+      summary: Spring Boot auto-configuration that registers a Crnk HomeModule bean when the HomeModule class is on the classpath and no other instance exists.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/main/java/io/crnk/format/plainjson/internal/PlainJsonDocument.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonDocument
+      summary: A lightweight PlainJsonDocument subclass that copies data, included, links, meta, errors and jsonapi fields from another Document.

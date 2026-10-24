@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/DisableableElement.java
+versions:
+  - header:
+      type: source
+      title: DisableableElement
+      summary: Adds a disabled state to a presentation element.

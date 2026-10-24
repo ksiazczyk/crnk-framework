@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/ResourceLinks.java
+versions:
+  - header:
+      type: source
+      title: ResourceLinks schema generator
+      summary: Generates the OpenAPI schema for resource links, including a self link and additional named links.

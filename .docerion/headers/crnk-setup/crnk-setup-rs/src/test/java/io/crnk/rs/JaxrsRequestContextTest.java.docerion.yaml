@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/JaxrsRequestContextTest.java
+versions:
+  - header:
+      type: test
+      title: JaxrsRequestContextTest
+      summary: Checks JaxrsRequestContext behavior for response headers, request body reuse, and base URL computation.

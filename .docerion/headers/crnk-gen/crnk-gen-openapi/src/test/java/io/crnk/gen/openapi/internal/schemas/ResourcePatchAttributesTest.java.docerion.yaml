@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ResourcePatchAttributesTest.java
+versions:
+  - header:
+      type: test
+      title: ResourcePatchAttributesTest
+      summary: Tests that ResourcePatchAttributes includes only updatable attributes in the generated schema.

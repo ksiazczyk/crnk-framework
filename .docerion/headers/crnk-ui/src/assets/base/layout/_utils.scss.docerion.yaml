@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/layout/_utils.scss
+versions:
+  - header:
+      type: source
+      title: Layout utility styles
+      summary: SCSS utility classes covering clears, shadows, fade animations and a Material-style ripple effect.

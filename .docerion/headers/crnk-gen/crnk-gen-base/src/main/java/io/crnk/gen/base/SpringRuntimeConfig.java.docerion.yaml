@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-base/src/main/java/io/crnk/gen/base/SpringRuntimeConfig.java
+versions:
+  - header:
+      type: source
+      title: SpringRuntimeConfig
+      summary: Configuration for the Spring runtime including profile, configuration class, and default properties.

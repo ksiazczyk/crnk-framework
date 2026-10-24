@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/jackson/JacksonResourceFieldInformationProvider.java
+versions:
+  - header:
+      type: source
+      title: JacksonResourceFieldInformationProvider
+      summary: Jackson-backed provider that inspects bean attributes for access, naming and include annotations to drive resource field serialization.

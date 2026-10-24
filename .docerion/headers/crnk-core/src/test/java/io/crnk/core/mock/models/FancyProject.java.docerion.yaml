@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/FancyProject.java
+versions:
+  - header:
+      type: source
+      title: FancyProject extending Project
+      summary: Subclass of Project registered as a fancy-projects JSON API resource.

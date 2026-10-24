@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/main/java/io/crnk/gen/runtime/RuntimeContext.java
+versions:
+  - header:
+      type: source
+      title: RuntimeContext
+      summary: Holds the generator module, configuration, and class loader used to trigger code generation for an application.

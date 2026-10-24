@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/CrnkSpringMvcProperties.java
+versions:
+  - header:
+      type: source
+      title: CrnkSpringMvcProperties
+      summary: Spring Boot configuration properties for crnk-spring-mvc controlling enabled and JSON error controller options.

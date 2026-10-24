@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/factory/DefaultFormFactory.java
+versions:
+  - header:
+      type: source
+      title: TableColumnElement
+      summary: Defines a single table column with id, label, width, editability, sortability and optional edit component and filter.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/MultivaluedMap.java
+versions:
+  - header:
+      type: source
+      title: MultivaluedMap maps keys to lists of values
+      summary: A map that associates each key with a list of values and offers helpers to add, retrieve and enforce uniqueness.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/SecurityModuleTest.java
+versions:
+  - header:
+      type: test
+      title: SecurityModule test
+      summary: Unit test verifying SecurityModule role and caller permission repositories within a booted CrnkBoot context.

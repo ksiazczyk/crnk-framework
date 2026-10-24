@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/nested/NestedRelatedResource.java
+versions:
+  - header:
+      type: source
+      title: NestedRelatedResource
+      summary: A JSON:API resource model with an id field, used as a related resource in nested test models.

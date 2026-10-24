@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSEnumType.java
+versions:
+  - header:
+      type: source
+      title: TSEnumType TypeScript enum type model
+      summary: Class modeling a TypeScript enum type with literals and an export flag.

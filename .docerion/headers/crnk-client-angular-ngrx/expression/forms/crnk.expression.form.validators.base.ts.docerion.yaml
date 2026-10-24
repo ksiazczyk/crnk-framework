@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/expression/forms/crnk.expression.form.validators.base.ts
+versions:
+  - header:
+      type: source
+      title: Expression form base validator directives
+      summary: Angular directives providing required, email, length and pattern validators for expression-bound form controls.

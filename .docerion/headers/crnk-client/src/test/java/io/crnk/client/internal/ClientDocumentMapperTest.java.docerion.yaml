@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/internal/ClientDocumentMapperTest.java
+versions:
+  - header:
+      type: test
+      title: ClientDocumentMapperTest
+      summary: JUnit test verifying ClientDocumentMapper behavior for null data, empty data and error-only documents.

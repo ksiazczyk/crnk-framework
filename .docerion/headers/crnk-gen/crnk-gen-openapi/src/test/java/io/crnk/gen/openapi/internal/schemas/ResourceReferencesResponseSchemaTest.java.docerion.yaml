@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ResourceReferencesResponseSchemaTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceReferencesResponseSchema test
+      summary: Tests that the ResourceReferencesResponseSchema wraps a data array referencing ResourceTypeResourceReference.

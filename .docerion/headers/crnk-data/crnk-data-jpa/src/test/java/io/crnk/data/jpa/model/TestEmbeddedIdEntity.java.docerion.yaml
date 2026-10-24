@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/TestEmbeddedIdEntity.java
+versions:
+  - header:
+      type: source
+      title: TestEmbeddedIdEntity with embedded id
+      summary: Entity using an embedded composite id and a lazy many-to-one relation.

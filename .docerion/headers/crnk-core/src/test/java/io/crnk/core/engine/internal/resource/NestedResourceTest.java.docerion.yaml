@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/resource/NestedResourceTest.java
+versions:
+  - header:
+      type: test
+      title: Nested Resource Test
+      summary: JUnit test covering nested, one-to-many and grandchild resource relationships within the crnk engine.

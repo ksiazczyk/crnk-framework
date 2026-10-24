@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/meta/DefaultHasMoreResourcesMetaInformation.java
+versions:
+  - header:
+      type: source
+      title: Default implementation of HasMoreResourcesMetaInformation
+      summary: Default implementation of HasMoreResourcesMetaInformation that tracks whether another page exists without serializing the flag to the client.

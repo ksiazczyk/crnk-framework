@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/ResourceFilter.java
+versions:
+  - header:
+      type: source
+      title: ResourceFilter interface
+      summary: Interface to limit access to resource types and fields for a given user, operating at the model or type level.

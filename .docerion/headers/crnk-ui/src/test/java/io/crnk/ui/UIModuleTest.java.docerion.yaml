@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/test/java/io/crnk/ui/UIModuleTest.java
+versions:
+  - header:
+      type: test
+      title: UIModuleTest
+      summary: JUnit test for the UIModule covering setup, HTTP processing, and home module extension, currently ignored.

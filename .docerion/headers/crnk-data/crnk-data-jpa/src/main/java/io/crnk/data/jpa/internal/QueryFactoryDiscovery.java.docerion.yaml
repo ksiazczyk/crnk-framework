@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/QueryFactoryDiscovery.java
+versions:
+  - header:
+      type: source
+      title: QueryFactoryDiscovery
+      summary: Discovers the default query factory, preferring QueryDSL when available and otherwise falling back to the Criteria API.

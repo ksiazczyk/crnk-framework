@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/test/java/io/crnk/gen/asciidoc/AsciidocUtilsTest.java
+versions:
+  - header:
+      type: test
+      title: AsciidocUtilsTest
+      summary: JUnit test that verifies AsciidocUtils converts HTML anchor tags into AsciiDoc link syntax.

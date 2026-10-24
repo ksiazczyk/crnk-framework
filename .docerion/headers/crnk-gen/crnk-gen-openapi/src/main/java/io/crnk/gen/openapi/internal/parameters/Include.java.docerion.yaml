@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/parameters/Include.java
+versions:
+  - header:
+      type: source
+      title: Include query parameter generator
+      summary: Generates the include query parameter selecting which relationships to include.

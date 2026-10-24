@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/QueryParameterType.java
+versions:
+  - header:
+      type: source
+      title: QueryParameterType
+      summary: Enum categorizing query parameters into filter, sort, page, version, fields, include and unknown.

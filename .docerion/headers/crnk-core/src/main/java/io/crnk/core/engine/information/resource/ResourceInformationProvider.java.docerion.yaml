@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/ResourceInformationProvider.java
+versions:
+  - header:
+      type: source
+      title: ResourceInformationProvider builds resource information
+      summary: Interface that builds ResourceInformation instances for a specific resource class and reports whether it can process a given class.

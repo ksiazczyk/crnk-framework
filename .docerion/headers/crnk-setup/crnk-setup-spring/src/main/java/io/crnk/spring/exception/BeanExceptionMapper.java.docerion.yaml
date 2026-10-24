@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/exception/BeanExceptionMapper.java
+versions:
+  - header:
+      type: source
+      title: BeanExceptionMapper unwraps Spring bean creation exceptions
+      summary: Maps Spring BeanCreationException to an error response by unwrapping nested causes and delegating to the matching exception mapper in the registry.

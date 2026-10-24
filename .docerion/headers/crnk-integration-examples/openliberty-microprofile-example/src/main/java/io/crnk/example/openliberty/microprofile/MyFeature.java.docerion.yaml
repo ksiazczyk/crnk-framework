@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/java/io/crnk/example/openliberty/microprofile/MyFeature.java
+versions:
+  - header:
+      type: source
+      title: MyFeature
+      summary: JAX-RS feature that registers the CRNK REST feature with the application.

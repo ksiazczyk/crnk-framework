@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/field/FieldOrderedComparatorTest.java
+versions:
+  - header:
+      type: test
+      title: FieldOrderedComparatorTest
+      summary: Tests that FieldOrderedComparator sorts resource fields according to an explicit order, insertion order, and alphabetic order.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/UntypedResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: UntypedResourceRepository
+      summary: A Java interface for a resource repository that operates without a specific type, extending ResourceRepository and exposing the resource type.

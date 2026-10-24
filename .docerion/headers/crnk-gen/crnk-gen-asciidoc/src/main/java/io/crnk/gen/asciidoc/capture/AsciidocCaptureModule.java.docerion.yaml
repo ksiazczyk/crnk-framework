@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/capture/AsciidocCaptureModule.java
+versions:
+  - header:
+      type: source
+      title: AsciidocCaptureModule
+      summary: Crnk module that decorates repositories and captures HTTP requests and responses to generate AsciiDoc documentation.

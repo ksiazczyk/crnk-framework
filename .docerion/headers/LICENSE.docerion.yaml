@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: LICENSE
+versions:
+  - header:
+      type: source
+      title: CRNK Angular ngrx module exports
+      summary: Re-exports the binding, expression, stub, meta, operations, and query modules of the package.

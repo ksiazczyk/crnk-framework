@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle for the crnk-client module
+      summary: Gradle build configuration for the crnk-client module, declaring compile and test dependencies on other projects and external libraries.

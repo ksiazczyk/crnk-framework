@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/TransportException.java
+versions:
+  - header:
+      type: source
+      title: TransportException
+      summary: General exception thrown when the underlying connection causes an error.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/result/ResultFactory.java
+versions:
+  - header:
+      type: source
+      title: ResultFactory
+      summary: Interface for creating results and managing thread context for the result engine.

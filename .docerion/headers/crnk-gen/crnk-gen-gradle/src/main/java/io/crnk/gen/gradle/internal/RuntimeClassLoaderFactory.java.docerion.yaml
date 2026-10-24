@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/main/java/io/crnk/gen/gradle/internal/RuntimeClassLoaderFactory.java
+versions:
+  - header:
+      type: source
+      title: RuntimeClassLoaderFactory
+      summary: Constructs a classloader that runs code generation within the application classpath rather than the Gradle classpath, isolating shared types.

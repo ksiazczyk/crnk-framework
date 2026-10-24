@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/MetaUtils.java
+versions:
+  - header:
+      type: source
+      title: MetaUtils
+      summary: Helper methods for lowercasing names and adjusting meta elements for the current request.

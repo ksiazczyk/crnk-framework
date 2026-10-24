@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/monitor/CrnkSpringOpenTracingAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkSpringOpenTracingAutoConfiguration
+      summary: Spring Boot auto-configuration that creates an OpenTracingServerModule bean when open tracing monitoring is enabled.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/meta/MetaInformation.java
+versions:
+  - header:
+      type: source
+      title: MetaInformation marker interface
+      summary: Base marker interface that every class storing meta information in top-level JSON must implement.

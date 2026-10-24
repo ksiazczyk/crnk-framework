@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/repository/CallerPermissionRepository.java
+versions:
+  - header:
+      type: source
+      title: CallerPermissionRepository
+      summary: Repository that builds caller permissions for every registered resource type using the caller security provider.

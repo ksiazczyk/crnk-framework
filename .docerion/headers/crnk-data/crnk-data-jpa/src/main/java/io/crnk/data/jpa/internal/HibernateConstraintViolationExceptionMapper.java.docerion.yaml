@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/HibernateConstraintViolationExceptionMapper.java
+versions:
+  - header:
+      type: test
+      title: JpaModuleTest
+      summary: Test verifying that a JpaModule registers correctly and lists resources.

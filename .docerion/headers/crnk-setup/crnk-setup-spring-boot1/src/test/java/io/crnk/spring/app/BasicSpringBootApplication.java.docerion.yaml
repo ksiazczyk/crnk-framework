@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/test/java/io/crnk/spring/app/BasicSpringBootApplication.java
+versions:
+  - header:
+      type: test
+      title: Basic Spring Boot test application
+      summary: A Spring Boot application used as a test fixture that wires CRnK auto-configuration and module beans and exposes a sample API endpoint.

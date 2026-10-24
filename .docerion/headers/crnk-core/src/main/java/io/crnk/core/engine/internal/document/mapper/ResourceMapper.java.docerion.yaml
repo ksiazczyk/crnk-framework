@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/document/mapper/ResourceMapper.java
+versions:
+  - header:
+      type: source
+      title: ResourceMapper for mapping entities to resources
+      summary: Maps entity objects to JSON API Resource documents, setting ids, attributes, links, meta and relationships.

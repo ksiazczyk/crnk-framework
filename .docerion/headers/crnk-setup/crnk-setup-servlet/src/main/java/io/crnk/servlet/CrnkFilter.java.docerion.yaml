@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/CrnkFilter.java
+versions:
+  - header:
+      type: source
+      title: CrnkFilter servlet filter
+      summary: Servlet filter that routes Crnk requests matching the configured path prefix through the Crnk request dispatcher and forwards other requests down the chain.

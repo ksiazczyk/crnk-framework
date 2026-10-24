@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/CastableInformation.java
+versions:
+  - header:
+      type: source
+      title: ExceptionMapperLookup exposes registered exception mappers
+      summary: Interface that exposes the list of registered exception mappers used to resolve exceptions during request processing.

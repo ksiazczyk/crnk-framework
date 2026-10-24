@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/operations/ResourceGet.java
+versions:
+  - header:
+      type: source
+      title: Resource get operation
+      summary: Generates the GET operation definition for retrieving a single resource.

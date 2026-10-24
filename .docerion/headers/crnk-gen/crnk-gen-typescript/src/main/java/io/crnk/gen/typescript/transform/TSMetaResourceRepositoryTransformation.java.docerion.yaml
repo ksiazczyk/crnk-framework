@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/transform/TSMetaResourceRepositoryTransformation.java
+versions:
+  - header:
+      type: source
+      title: TSMetaResourceRepositoryTransformation
+      summary: Transforms resource repositories into type-safe one and many query result interfaces for JSON API access.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/theme/_theme.scss
+versions:
+  - header:
+      type: source
+      title: Theme entry point
+      summary: SCSS entry point that imports the individual theme partials in order.

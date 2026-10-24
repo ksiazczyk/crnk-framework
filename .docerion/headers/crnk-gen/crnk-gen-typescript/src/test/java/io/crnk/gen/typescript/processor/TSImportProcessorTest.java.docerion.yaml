@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/processor/TSImportProcessorTest.java
+versions:
+  - header:
+      type: test
+      title: TSImportProcessor test
+      summary: JUnit test that verifies how the TypeScript import processor generates import paths for sources in same, child, parent and sibling directories as well as for array and parameterized type references.

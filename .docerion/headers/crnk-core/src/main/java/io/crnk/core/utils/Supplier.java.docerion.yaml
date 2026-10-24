@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/utils/Supplier.java
+versions:
+  - header:
+      type: source
+      title: Supplier interface
+      summary: A minimal interface that supplies a result value, used as a functional supplier.

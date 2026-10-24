@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/resources/expected_schedule_plain_json.ts
+versions:
+  - header:
+      type: test
+      title: Expected plain JSON schedule test fixture
+      summary: A TypeScript test fixture defining the Schedule resource interface and helper for plain JSON generation tests.

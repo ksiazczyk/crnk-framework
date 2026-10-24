@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/facet/JpaFacetModuleExtensionFactory.java
+versions:
+  - header:
+      type: source
+      title: JpaFacetModuleExtensionFactory
+      summary: Abstract factory that builds a FacetModuleExtension and registers the JpaFacetProvider for JPA-based data facets.

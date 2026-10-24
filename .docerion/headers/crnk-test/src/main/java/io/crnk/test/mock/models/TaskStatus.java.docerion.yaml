@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/TaskStatus.java
+versions:
+  - header:
+      type: source
+      title: TaskStatus
+      summary: Enum listing task states such as open, in progress, and closed.

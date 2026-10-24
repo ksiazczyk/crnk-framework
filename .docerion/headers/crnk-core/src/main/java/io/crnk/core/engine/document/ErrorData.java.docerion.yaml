@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/document/ErrorData.java
+versions:
+  - header:
+      type: source
+      title: RequestDispatcher interface
+      summary: Interface that processes an HTTP request context and dispatches actions, with deprecated methods superseded by JsonApiRequestProcessor.

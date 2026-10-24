@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/resources/approval.bpmn20.xml
+versions:
+  - header:
+      type: data
+      title: Approval BPMN process definition
+      summary: BPMN 2.0 process definition describing an approval workflow and a direct termination flow used as test data.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/mock/SimpleTaskRepositoryBase.java
+versions:
+  - header:
+      type: test
+      title: SimpleTaskRepositoryBase
+      summary: Abstract base class extending CRNK ResourceRepositoryBase to support the SimpleTask repository hierarchy.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSPrimitiveType.java
+versions:
+  - header:
+      type: source
+      title: TSPrimitiveType class
+      summary: Class representing TypeScript primitive types such as string, number and boolean.

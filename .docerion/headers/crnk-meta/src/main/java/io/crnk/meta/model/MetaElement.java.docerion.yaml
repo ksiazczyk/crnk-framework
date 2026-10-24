@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaElement.java
+versions:
+  - header:
+      type: source
+      title: MetaElement
+      summary: Root of the meta model, providing identity, name, parent and child relationships for all meta elements.

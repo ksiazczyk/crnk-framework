@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/ProjectData.java
+versions:
+  - header:
+      type: test
+      title: ProjectData test model
+      summary: A test model class annotated as a JSON API embeddable, holding project data such as priorities, status, keywords and a due date.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-vertx/src/test/java/io/crnk/setup/vertx/suite/InformationVertxTest.java
+versions:
+  - header:
+      type: test
+      title: InformationVertxTest
+      summary: Vertx test class that runs the CRNK information access test suite against a Vert.x-backed test container.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/StandaloneQueryFactoryTest.java
+versions:
+  - header:
+      type: test
+      title: StandaloneQueryFactoryTest
+      summary: JUnit test that exercises the JpaCriteriaQueryFactory to build and execute a query with a filter, descending sort, and relation inclusion.

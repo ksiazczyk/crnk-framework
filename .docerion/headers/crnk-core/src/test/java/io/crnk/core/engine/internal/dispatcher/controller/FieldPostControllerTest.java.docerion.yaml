@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/FieldPostControllerTest.java
+versions:
+  - header:
+      type: test
+      title: FieldPostControllerTest for field resource post handling
+      summary: Tests the FieldResourcePost controller for accepting and handling field-level post requests.

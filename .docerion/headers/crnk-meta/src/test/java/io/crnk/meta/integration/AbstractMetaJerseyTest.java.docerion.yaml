@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/integration/AbstractMetaJerseyTest.java
+versions:
+  - header:
+      type: test
+      title: AbstractMetaJerseyTest
+      summary: Abstract base class that configures a CrnkJersey test application and provides client setup for the meta integration tests.

@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/Links.java
+versions:
+  - header:
+      type: source
+      title: Links.java

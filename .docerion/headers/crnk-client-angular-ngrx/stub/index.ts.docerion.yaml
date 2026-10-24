@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/stub/index.ts
+versions:
+  - header:
+      type: source
+      title: Stub barrel export
+      summary: Barrel file that re-exports the CRNK stub base module for the stub folder.

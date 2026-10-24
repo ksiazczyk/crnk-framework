@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/suite/ExceptionAccessTestBase.java
+versions:
+  - header:
+      type: source
+      title: ScheduleRepositoryImpl mock repository
+      summary: Java implementation of the ScheduleRepository mock, providing repository actions and resource handling for testing.

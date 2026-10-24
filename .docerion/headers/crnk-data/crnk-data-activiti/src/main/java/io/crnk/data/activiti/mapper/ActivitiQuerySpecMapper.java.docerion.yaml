@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/mapper/ActivitiQuerySpecMapper.java
+versions:
+  - header:
+      type: source
+      title: ActivitiQuerySpecMapper
+      summary: Maps CRnK query specifications such as filters and sorting onto Activiti query objects using reflection.

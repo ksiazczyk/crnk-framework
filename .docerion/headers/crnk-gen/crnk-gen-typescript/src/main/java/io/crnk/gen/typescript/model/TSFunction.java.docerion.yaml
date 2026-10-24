@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSFunction.java
+versions:
+  - header:
+      type: source
+      title: TSFunction model class
+      summary: Models a TypeScript function with statements, parameters, export flag and function type.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/meta/MetaEntityTest.java
+versions:
+  - header:
+      type: test
+      title: MetaEntityTest
+      summary: JUnit test covering primary keys, generated keys and generics handling on mapped superclasses and subclasses.

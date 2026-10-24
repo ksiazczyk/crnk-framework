@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/app/browse/browse.service.ts
+versions:
+  - header:
+      type: source
+      title: Browse service
+      summary: Angular services for browsing API data, persisting user preferences, and suggesting query parameters.

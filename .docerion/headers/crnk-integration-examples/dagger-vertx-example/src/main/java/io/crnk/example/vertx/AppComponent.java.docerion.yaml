@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dagger-vertx-example/src/main/java/io/crnk/example/vertx/AppComponent.java
+versions:
+  - header:
+      type: source
+      title: AppComponent Dagger component interface
+      summary: Dagger component interface that wires together the application module and exposes the AppServer for dependency injection.

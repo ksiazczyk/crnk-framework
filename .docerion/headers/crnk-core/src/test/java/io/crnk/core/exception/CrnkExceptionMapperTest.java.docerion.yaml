@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/exception/CrnkExceptionMapperTest.java
+versions:
+  - header:
+      type: test
+      title: CrnkExceptionMapper test
+      summary: JUnit test verifying that CrnkExceptionMapper maps various exceptions to correct HTTP status codes and error responses.

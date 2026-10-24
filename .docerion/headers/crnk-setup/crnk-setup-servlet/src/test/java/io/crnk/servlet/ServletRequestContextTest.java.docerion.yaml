@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/ServletRequestContextTest.java
+versions:
+  - header:
+      type: test
+      title: ServletRequestContextTest
+      summary: A JUnit test that covers ServletRequestContext getters, response headers, and URL construction.

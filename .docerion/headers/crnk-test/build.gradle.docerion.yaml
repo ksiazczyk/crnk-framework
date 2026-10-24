@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration that declares the Java dependencies used to test the crnk modules.

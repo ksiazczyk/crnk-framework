@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/ResourceDeleteController.java
+versions:
+  - header:
+      type: source
+      title: ResourceDeleteController
+      summary: Controller that handles DELETE HTTP requests to remove one or more resources from a repository.

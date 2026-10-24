@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/TestException.java
+versions:
+  - header:
+      type: test
+      title: TestException
+      summary: A runtime exception used as a sample error in tests.

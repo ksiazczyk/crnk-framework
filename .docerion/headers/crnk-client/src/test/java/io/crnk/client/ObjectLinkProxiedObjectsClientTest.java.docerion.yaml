@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/ObjectLinkProxiedObjectsClientTest.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapterListener
+      summary: Interface for listeners that receive a callback when the OkHttp client is being built.

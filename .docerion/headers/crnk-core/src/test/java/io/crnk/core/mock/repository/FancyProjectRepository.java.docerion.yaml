@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/FancyProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: Fancy project repository
+      summary: Repository for FancyProject backed by a hash map that applies query specs and supports save and delete.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/tsconfig.json
+versions:
+  - header:
+      type: config
+      title: TypeScript compiler configuration
+      summary: Configures the TypeScript compiler options for the Crnk UI project.

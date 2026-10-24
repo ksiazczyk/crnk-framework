@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/utils/Prioritizable.java
+versions:
+  - header:
+      type: source
+      title: Priority interface for registered objects
+      summary: An interface defining priority for registered objects like filters and request processors, with a static method that sorts them by priority.

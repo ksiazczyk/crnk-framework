@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/information/repository/RelationshipRepositoryInformationImpl.java
+versions:
+  - header:
+      type: source
+      title: RelationshipRepositoryInformationImpl
+      summary: Implementation of the relationship repository information interface that stores the method access and relationship matcher.

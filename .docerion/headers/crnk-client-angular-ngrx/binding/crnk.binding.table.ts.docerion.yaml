@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/binding/crnk.binding.table.ts
+versions:
+  - header:
+      type: source
+      title: DataTableBinding
+      summary: A TypeScript data table binding that applies query parameters and integrates with the ngrx JSON API store.

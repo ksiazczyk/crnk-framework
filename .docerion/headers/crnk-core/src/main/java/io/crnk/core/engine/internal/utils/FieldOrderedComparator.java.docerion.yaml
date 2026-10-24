@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/FieldOrderedComparator.java
+versions:
+  - header:
+      type: source
+      title: FieldOrderedComparator orders resource fields by JSON property order
+      summary: Orders resource fields according to a declared JSON property order or alphabetically when no order is specified.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/CompareUtils.java
+versions:
+  - header:
+      type: source
+      title: CompareUtils compares two objects for equality
+      summary: Provides a null-safe equality check that treats null and equal objects as equal.

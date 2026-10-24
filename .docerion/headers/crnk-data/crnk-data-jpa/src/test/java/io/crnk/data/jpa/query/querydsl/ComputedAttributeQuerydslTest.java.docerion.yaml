@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/querydsl/ComputedAttributeQuerydslTest.java
+versions:
+  - header:
+      type: test
+      title: ComputedAttributeQuerydslTest registers a computed attribute
+      summary: Test that registers a computed attribute expression on TestEntity and runs it through the Querydsl query factory.

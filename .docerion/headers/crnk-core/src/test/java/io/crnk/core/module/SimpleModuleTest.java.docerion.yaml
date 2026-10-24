@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/module/SimpleModuleTest.java
+versions:
+  - header:
+      type: test
+      title: SimpleModuleTest
+      summary: A JUnit test that verifies SimpleModule behavior for module names, resource information providers, naming strategies, and repository information builders.
+      relations:
+        - references /crnk-core/src/test/java/io/crnk/core/module/TestResourceInformationProvider.java

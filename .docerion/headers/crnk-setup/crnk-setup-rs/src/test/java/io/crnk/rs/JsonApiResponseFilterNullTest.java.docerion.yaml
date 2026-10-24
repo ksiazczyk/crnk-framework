@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/JsonApiResponseFilterNullTest.java
+versions:
+  - header:
+      type: test
+      title: JsonApiResponseFilterNullTest
+      summary: Runs the JSON API response filter test with null response wrapping enabled.

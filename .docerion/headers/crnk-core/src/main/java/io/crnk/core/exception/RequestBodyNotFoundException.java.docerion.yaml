@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/RequestBodyNotFoundException.java
+versions:
+  - header:
+      type: source
+      title: RequestBodyNotFoundException
+      summary: Exception thrown when a request body is not found for a given HTTP method and resource name.

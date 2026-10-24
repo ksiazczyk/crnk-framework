@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/repository/querydsl/JpaEntityRepositoryQuerydslTest.java
+versions:
+  - header:
+      type: test
+      title: JpaEntityRepositoryQuerydslTest
+      summary: Test that configures the Querydsl query factory for JPA entity repositories by overriding the factory in the base test class.

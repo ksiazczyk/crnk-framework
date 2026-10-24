@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/PropertyException.java
+versions:
+  - header:
+      type: source
+      title: ResourceRepositoryFacade
+      summary: Facades a resource repository, handling query adaptation, result processing and error mapping.

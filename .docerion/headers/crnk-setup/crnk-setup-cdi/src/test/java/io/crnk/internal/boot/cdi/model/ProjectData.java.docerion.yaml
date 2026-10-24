@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/test/java/io/crnk/internal/boot/cdi/model/ProjectData.java
+versions:
+  - header:
+      type: test
+      title: ProjectData
+      summary: A simple data holder class storing a single string value used as project data.

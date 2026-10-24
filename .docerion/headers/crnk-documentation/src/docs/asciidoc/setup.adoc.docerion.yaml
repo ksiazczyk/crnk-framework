@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/setup.adoc
+versions:
+  - header:
+      type: source
+      title: NestedResourceOperation
+      summary: Base class for operations on a nested relationship of a resource.

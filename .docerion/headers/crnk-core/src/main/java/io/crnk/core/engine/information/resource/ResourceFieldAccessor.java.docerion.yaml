@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/ResourceFieldAccessor.java
+versions:
+  - header:
+      type: source
+      title: ResourceFieldAccessor interface
+      summary: Declares the interface for accessing a resource field's value and implementation class, with a default reflection-based implementation.

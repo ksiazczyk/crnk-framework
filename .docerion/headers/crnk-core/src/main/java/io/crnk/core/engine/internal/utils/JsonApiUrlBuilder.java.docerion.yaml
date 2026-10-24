@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/JsonApiUrlBuilder.java
+versions:
+  - header:
+      type: source
+      title: JsonApiUrlBuilder builds JSON API URLs for resources
+      summary: Implements the JSON API URL builder contract to construct URLs for resources, queries and relationships.

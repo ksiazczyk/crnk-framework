@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/lookup/relationid/NestedRelationIdLookupTest.java
+versions:
+  - header:
+      type: test
+      title: NestedRelationIdLookupTest
+      summary: JUnit test verifying serialization of nested relation ids and related entities in a document mapper.

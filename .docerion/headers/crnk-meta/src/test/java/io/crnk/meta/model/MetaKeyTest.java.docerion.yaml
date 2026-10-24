@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/model/MetaKeyTest.java
+versions:
+  - header:
+      type: test
+      title: MetaKeyTest for key string generation
+      summary: Test for MetaKey covering key string parsing, non-unique primary key errors and null handling.

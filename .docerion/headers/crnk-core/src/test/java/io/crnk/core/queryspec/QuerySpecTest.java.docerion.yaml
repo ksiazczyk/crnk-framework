@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/QuerySpecTest.java
+versions:
+  - header:
+      type: test
+      title: QuerySpecTest
+      summary: JUnit test covering QuerySpec creation, equality contract and string representation.

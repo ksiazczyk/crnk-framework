@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/AnnotationMappedSubtypeEntity.java
+versions:
+  - header:
+      type: test
+      title: AnnotationMappedSubtypeEntity
+      summary: JPA subtype entity extending a mapped superclass, provided as a test fixture for annotation mapping.

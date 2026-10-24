@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: versions.properties
+versions:
+  - header:
+      type: config
+      title: Dependency version properties
+      summary: Declares the versions of the third-party dependencies used across the build.

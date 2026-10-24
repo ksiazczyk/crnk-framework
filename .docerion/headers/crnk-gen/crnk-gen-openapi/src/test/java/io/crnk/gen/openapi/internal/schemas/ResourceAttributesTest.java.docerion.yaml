@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ResourceAttributesTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceAttributesTest schema test
+      summary: JUnit test verifying that the ResourceAttributes schema is an ObjectSchema wrapping a name attribute referencing the resource type name schema.

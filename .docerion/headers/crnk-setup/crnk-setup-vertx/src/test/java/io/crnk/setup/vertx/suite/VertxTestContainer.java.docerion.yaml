@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-vertx/src/test/java/io/crnk/setup/vertx/suite/VertxTestContainer.java
+versions:
+  - header:
+      type: test
+      title: VertxTestContainer
+      summary: Vert.x test container that boots a CrnkVerticle and exposes repositories and test data for the CRNK test suite.

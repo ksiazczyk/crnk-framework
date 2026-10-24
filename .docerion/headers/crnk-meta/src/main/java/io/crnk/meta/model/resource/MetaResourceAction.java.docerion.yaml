@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/resource/MetaResourceAction.java
+versions:
+  - header:
+      type: source
+      title: MetaResourceAction meta resource
+      summary: A JSON:API meta resource describing a resource action and whether it applies to a repository or resource.

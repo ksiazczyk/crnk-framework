@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/model/ProjectData.java
+versions:
+  - header:
+      type: test
+      title: ProjectData model entity
+      summary: Simple serializable data holder attached to a project, holding a single required value field.

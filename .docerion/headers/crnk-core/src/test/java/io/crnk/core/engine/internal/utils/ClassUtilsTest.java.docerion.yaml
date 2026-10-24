@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/utils/ClassUtilsTest.java
+versions:
+  - header:
+      type: test
+      title: ClassUtilsTest
+      summary: Tests ClassUtils methods for resolving raw types, class fields, getters and inheritance.

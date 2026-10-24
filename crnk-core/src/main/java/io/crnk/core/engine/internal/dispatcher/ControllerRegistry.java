@@ -1,9 +1,3 @@
-// ---docerion
-// type: source
-// title: ControllerRegistry
-// summary: Stores a list of controllers used to process incoming requests and finds the first suitable one for a given path and HTTP method.
-// ---
-
 package io.crnk.core.engine.internal.dispatcher;
 
 import io.crnk.core.engine.internal.dispatcher.controller.Controller;

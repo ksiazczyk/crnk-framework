@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/decorate/Wrapper.java
+versions:
+  - header:
+      type: source
+      title: Wrapper interface
+      summary: Marker interface exposing the wrapped object of a decorator or wrapper repository.

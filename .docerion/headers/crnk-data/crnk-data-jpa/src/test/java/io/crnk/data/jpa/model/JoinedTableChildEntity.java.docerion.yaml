@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/JoinedTableChildEntity.java
+versions:
+  - header:
+      type: test
+      title: JoinedTableChildEntity test entity
+      summary: A child JPA entity extending JoinedTableBaseEntity for testing joined inheritance.

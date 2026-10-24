@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/repository/RepositoryRequestSpecImpl.java
+versions:
+  - header:
+      type: source
+      title: RepositoryRequestSpecImpl implementation
+      summary: Implementation of the repository request spec with factory methods for find, save, delete and related operations.

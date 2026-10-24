@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/client/RestTemplateResponse.java
+versions:
+  - header:
+      type: source
+      title: RestTemplateResponse
+      summary: Wraps a Spring ResponseEntity as a CRNK HttpAdapterResponse exposing status, body and headers.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/ObjectArrayTupleImplTest.java
+versions:
+  - header:
+      type: test
+      title: Object array tuple implementation test
+      summary: Test covering the QueryDSL object array tuple implementation.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/JsonapiExceptionMapperBridge.java
+versions:
+  - header:
+      type: source
+      title: JsonapiExceptionMapperBridge
+      summary: Maps JAX-RS exceptions to JSON API error responses using the Crnk exception mapper registry.

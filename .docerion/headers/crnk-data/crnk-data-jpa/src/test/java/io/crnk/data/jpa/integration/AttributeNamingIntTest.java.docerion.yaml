@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/integration/AttributeNamingIntTest.java
+versions:
+  - header:
+      type: source
+      title: QuerydslExecutor interface
+      summary: Interface extending JpaQueryExecutor that exposes QueryDSL tuples, the underlying JPAQuery, and a setter to configure it.

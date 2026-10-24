@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/suite/BasicRepositoryAccessTestBase.java
+versions:
+  - header:
+      type: config
+      title: Gradle build configuration for the crnk-validation module
+      summary: Gradle build configuration for the crnk-validation module, declaring compile and test dependencies on crnk-core, crnk-meta, crnk-client and validation libraries.

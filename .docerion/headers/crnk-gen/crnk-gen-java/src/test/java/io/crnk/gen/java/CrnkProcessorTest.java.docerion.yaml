@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-java/src/test/java/io/crnk/gen/java/CrnkProcessorTest.java
+versions:
+  - header:
+      type: test
+      title: CrnkProcessorTest
+      summary: A JUnit test that verifies the CrnkProcessor annotation processor compiles source files and generates the expected query spec, filter, and sort code.

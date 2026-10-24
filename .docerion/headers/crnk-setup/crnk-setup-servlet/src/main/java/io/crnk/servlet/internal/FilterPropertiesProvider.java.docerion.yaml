@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/internal/FilterPropertiesProvider.java
+versions:
+  - header:
+      type: source
+      title: FilterPropertiesProvider servlet filter config
+      summary: Provides crnk properties by delegating to the init parameters of a servlet FilterConfig.

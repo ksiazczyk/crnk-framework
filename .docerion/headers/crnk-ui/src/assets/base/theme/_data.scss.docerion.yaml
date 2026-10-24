@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/theme/_data.scss
+versions:
+  - header:
+      type: source
+      title: Project to task repository
+      summary: Repository implementation that loads and manages the relationship between projects and tasks.

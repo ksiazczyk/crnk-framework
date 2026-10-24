@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/TaskToProjectRepository.java
+versions:
+  - header:
+      type: source
+      title: TaskToProjectRepository mock implementation
+      summary: Mock relationship repository linking Tasks to Projects using thread-local storage.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration for the crnk-data-activiti module, declaring compile and test dependencies on crnk-core, Activiti, Spring, and test libraries.

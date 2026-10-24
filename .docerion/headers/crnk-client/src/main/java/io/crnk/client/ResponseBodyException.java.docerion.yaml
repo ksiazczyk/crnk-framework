@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/ResponseBodyException.java
+versions:
+  - header:
+      type: source
+      title: ResponseBodyException
+      summary: Exception raised when the response body cannot be processed, carrying an optional cause.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/AbstractIncludeBehaviorTest.java
+versions:
+  - header:
+      type: test
+      title: FieldRelationshipGetControllerTest
+      summary: JUnit test that verifies FieldRelationshipGetController handles field relationship GET requests correctly.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/mock/SimpleTask.java
+versions:
+  - header:
+      type: test
+      title: SimpleTask
+      summary: JsonApi resource model for SimpleTask carrying id, name, meta and links information for mock API responses.

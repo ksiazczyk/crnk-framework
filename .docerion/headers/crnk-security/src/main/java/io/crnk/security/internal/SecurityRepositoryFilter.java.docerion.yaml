@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/internal/SecurityRepositoryFilter.java
+versions:
+  - header:
+      type: source
+      title: SecurityRepositoryFilter
+      summary: Filters repository meta information to attach resource permission data from the security module.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/TestModule.java
+versions:
+  - header:
+      type: test
+      title: TestModule
+      summary: Registers a large set of in-memory repositories and relationships used to exercise the CRNK framework in tests.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/wildfly-example/src/main/webapp/index.html
+versions:
+  - header:
+      type: source
+      title: Example app landing page
+      summary: Landing page for the example app that welcomes visitors and links to the API endpoint.

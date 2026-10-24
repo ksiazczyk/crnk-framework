@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/internal/JpaRepositoryUtilsTest.java
+versions:
+  - header:
+      type: test
+      title: JpaRepositoryUtilsTest
+      summary: JUnit test verifying that JpaRepositoryUtils exposes a private constructor and cannot be instantiated.

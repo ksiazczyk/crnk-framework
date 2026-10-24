@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.repository.action.type.ts
+versions:
+  - header:
+      type: source
+      title: Meta primitive type definition
+      summary: Declares the MetaPrimitiveType interface, its result types, QMetaPrimitiveType path class and a factory for empty primitive type resources.

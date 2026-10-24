@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/MetaRepository.java
+versions:
+  - header:
+      type: source
+      title: MetaRepository interface
+      summary: Optional interface providing meta information about returned resources.

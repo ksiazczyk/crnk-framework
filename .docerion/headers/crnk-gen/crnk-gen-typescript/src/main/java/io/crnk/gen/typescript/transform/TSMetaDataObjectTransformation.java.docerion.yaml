@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/transform/TSMetaDataObjectTransformation.java
+versions:
+  - header:
+      type: source
+      title: TSAny TypeScript any type
+      summary: Represents the TypeScript 'any' primitive type as a singleton instance within the code generation model.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/Task.java
+versions:
+  - header:
+      type: source
+      title: Task
+      summary: JSON:API resource model for tasks with project and schedule relations plus custom meta and links information.

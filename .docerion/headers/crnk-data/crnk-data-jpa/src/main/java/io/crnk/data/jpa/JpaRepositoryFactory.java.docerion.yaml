@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/JpaRepositoryFactory.java
+versions:
+  - header:
+      type: source
+      title: JpaRepositoryFactory
+      summary: Interface that creates document and relationship repositories for the given JPA classes.

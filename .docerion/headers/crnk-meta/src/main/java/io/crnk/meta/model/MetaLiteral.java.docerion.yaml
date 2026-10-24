@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaLiteral.java
+versions:
+  - header:
+      type: source
+      title: MetaLiteral enum literal meta model
+      summary: Declares the MetaLiteral meta model class representing an enum literal as a JSON:API resource.

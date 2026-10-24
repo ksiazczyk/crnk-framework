@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/tslint.json
+versions:
+  - header:
+      type: config
+      title: TypeScript linter rules configuration
+      summary: TypeScript linter rules enforcing code style, quality, and Angular conventions for the project.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSAny.java
+versions:
+  - header:
+      type: source
+      title: TSAny TypeScript any type model
+      summary: Singleton class modeling the TypeScript 'any' type within the generated model hierarchy.

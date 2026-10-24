@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/repository/forward/RelationshipRepositoryBaseTest.java
+versions:
+  - header:
+      type: test
+      title: RelationshipRepositoryBaseTest
+      summary: Tests the deprecated RelationshipRepositoryBase constructors and accessors.

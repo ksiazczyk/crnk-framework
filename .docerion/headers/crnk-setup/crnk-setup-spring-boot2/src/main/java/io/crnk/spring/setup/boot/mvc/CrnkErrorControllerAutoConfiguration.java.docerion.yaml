@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/mvc/CrnkErrorControllerAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkErrorControllerAutoConfiguration
+      summary: Spring Boot auto-configuration that registers the Crnk JSON API error controller before the default one.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dropwizard-simple-example/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration that sets the main class and dependencies for the Dropwizard example.

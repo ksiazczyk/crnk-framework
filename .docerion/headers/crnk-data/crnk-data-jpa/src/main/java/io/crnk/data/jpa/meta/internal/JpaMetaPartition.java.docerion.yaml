@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/meta/internal/JpaMetaPartition.java
+versions:
+  - header:
+      type: source
+      title: JpaMetaPartition
+      summary: Partition that registers meta factories and discovers JPA meta elements from a set of JPA types.

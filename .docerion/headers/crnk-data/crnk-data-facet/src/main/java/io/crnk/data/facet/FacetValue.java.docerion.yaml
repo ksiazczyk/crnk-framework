@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/FacetValue.java
+versions:
+  - header:
+      type: source
+      title: FacetValue
+      summary: Embeddable facet value holding a label, value, filter spec and count, sortable by count.

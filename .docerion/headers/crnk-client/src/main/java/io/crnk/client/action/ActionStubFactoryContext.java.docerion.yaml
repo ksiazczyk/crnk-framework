@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/action/ActionStubFactoryContext.java
+versions:
+  - header:
+      type: source
+      title: ActionStubFactoryContext providing factory dependencies
+      summary: Interface exposing the service URL provider and HTTP adapter that an action stub factory relies on.

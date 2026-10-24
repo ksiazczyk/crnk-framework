@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/controller/SampleOverlayingController.java
+versions:
+  - header:
+      type: test
+      title: SampleOverlayingController
+      summary: Sample JAX-RS controller returning plain-text responses to test overlaying behavior.

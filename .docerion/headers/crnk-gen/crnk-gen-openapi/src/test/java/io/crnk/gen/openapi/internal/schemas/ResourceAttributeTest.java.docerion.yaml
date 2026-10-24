@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ResourceAttributeTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceAttributeTest
+      summary: Checks the schema produced by ResourceAttribute, including the primary key description and nullable handling.

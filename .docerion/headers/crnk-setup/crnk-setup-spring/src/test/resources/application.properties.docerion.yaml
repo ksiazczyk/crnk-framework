@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/test/resources/application.properties
+versions:
+  - header:
+      type: config
+      title: application.properties
+      summary: Test configuration file providing crnk framework settings such as resource packages, domain name, and JPA and security toggles for the Spring test suite.

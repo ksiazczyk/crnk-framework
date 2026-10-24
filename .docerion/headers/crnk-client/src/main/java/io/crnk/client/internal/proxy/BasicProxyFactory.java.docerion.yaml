@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/proxy/BasicProxyFactory.java
+versions:
+  - header:
+      type: source
+      title: BasicProxyFactory implementation
+      summary: Basic implementation of ClientProxyFactory that creates resource stubs and fully proxied, lazily loaded collections.

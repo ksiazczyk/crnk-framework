@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/nested/PostComment.java
+versions:
+  - header:
+      type: source
+      title: PostComment
+      summary: A nested JSON:API comment resource model with relations to a post and a related resource.

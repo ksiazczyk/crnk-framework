@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/parser/EnumStringMapper.java
+versions:
+  - header:
+      type: source
+      title: EnumStringMapper
+      summary: Parses enum constants from their trimmed string names.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle for the crnk-setup-spring module
+      summary: Gradle build configuration for the crnk-setup-spring module, declaring its plugins and runtime and test dependencies.

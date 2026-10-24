@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/repository/querydsl/QuerydslRepositoryFilterTest.java
+versions:
+  - header:
+      type: test
+      title: QuerydslRepositoryFilterTest
+      summary: Verifies that a Querydsl repository filter intercepts query translation when findAll is invoked on a JPA entity repository.

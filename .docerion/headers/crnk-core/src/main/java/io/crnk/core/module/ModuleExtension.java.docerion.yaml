@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/ModuleExtension.java
+versions:
+  - header:
+      type: source
+      title: ModuleExtension interface
+      summary: Base interface for a model extending a target module, identifying the module it extends and whether it is optional.

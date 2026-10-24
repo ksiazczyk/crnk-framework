@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/internal/UiHomeModuleExtensionFactory.java
+versions:
+  - header:
+      type: source
+      title: UI Home Module Extension Factory
+      summary: A factory that builds a HomeModuleExtension configured with the UI module path.

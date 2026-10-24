@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/JsonIncludeStrategy.java
+versions:
+  - header:
+      type: source
+      title: JsonIncludeStrategy enum
+      summary: A Java enum listing include strategies (DEFAULT, NOT_NULL, NON_EMPTY) that control which fields are serialized.

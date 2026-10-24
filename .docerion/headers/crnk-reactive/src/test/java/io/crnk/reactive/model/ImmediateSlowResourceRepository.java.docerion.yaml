@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/test/java/io/crnk/reactive/model/ImmediateSlowResourceRepository.java
+versions:
+  - header:
+      type: test
+      title: ImmediateSlowResourceRepository
+      summary: A test repository that extends the slow resource repository to exercise immediate, non-reactive repository behavior.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/boot/CrnkBootTest.java
+versions:
+  - header:
+      type: test
+      title: CrnkBootTest integration test
+      summary: JUnit test covering CrnkBoot lifecycle, including booting once, rejecting double boot, and configuring service discovery, URL provider, and properties provider.

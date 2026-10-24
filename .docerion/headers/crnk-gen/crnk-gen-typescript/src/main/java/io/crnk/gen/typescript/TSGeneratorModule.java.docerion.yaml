@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/TSGeneratorModule.java
+versions:
+  - header:
+      type: source
+      title: TSGeneratorModule
+      summary: Generator module that wires the TypeScript generator together, resolves its class loader and registers the configuration classes.

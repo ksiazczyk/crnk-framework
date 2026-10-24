@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/MethodNotAllowedException.java
+versions:
+  - header:
+      type: source
+      title: MethodNotAllowedException
+      summary: MethodNotAllowedException maps HTTP 405 responses for disallowed HTTP methods.

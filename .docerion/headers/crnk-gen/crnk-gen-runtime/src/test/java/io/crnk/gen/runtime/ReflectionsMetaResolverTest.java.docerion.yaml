@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/test/java/io/crnk/gen/runtime/ReflectionsMetaResolverTest.java
+versions:
+  - header:
+      type: test
+      title: ReflectionsMetaResolverTest verifies resource discovery
+      summary: JUnit test that verifies ReflectionsMetaResolver discovers MetaResource elements such as Task from the configured resource packages.

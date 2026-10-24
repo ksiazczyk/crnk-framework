@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/GenerateTypescriptTaskTest.java
+versions:
+  - header:
+      type: test
+      title: GenerateTypescriptTaskTest
+      summary: Tests the TypeScript generator by producing output for several resource formats and asserting the generated files exist and match expectations.

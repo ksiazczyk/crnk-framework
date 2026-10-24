@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/backend/querydsl/QuerydslQueryBackend.java
+versions:
+  - header:
+      type: source
+      title: QuerydslQueryBackend querydsl query backend
+      summary: Translates crnk query specs into Querydsl expressions, joins, ordering and predicates for JPA queries.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/EntityGraphBuilder.java
+versions:
+  - header:
+      type: source
+      title: JpaRepositoryConfigSupplier
+      summary: Interface contract towards JpaModule to access repository configuration, avoiding proxy issues from CDI/Weld.

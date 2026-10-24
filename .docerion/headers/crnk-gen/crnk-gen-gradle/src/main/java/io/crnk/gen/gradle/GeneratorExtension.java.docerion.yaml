@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/main/java/io/crnk/gen/gradle/GeneratorExtension.java
+versions:
+  - header:
+      type: source
+      title: GeneratorExtension exposes generator configuration
+      summary: A Gradle extension exposing generator configuration for TypeScript, Asciidoc, and OpenAPI modules.

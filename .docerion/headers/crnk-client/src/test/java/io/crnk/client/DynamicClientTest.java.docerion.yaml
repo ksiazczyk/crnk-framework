@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/DynamicClientTest.java
+versions:
+  - header:
+      type: test
+      title: CharsetTest
+      summary: Test verifying UTF-8 charset handling for the default content type on OkHttp and Apache HTTP clients.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/security/CrnkSpringSecurityAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkSpringSecurityAutoConfiguration
+      summary: Spring Boot auto-configuration that creates a SpringSecurityModule when Spring Security classes are on the classpath and none is configured.

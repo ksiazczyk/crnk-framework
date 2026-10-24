@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/test/java/io/crnk/data/PlainJsonBulkText.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonDocument
+      summary: A plain JSON document model extending the core Document class to carry data, included resources, links, meta and errors.

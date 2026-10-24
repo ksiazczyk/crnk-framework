@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/http/InMemoryHttpAdapterTest.java
+versions:
+  - header:
+      type: test
+      title: In-memory HTTP adapter test
+      summary: Runs the repository access client test suite against the in-memory HTTP adapter.

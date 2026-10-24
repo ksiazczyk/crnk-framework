@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/ResourceAction.java
+versions:
+  - header:
+      type: source
+      title: RepositoryInformationProvider interface
+      summary: Builder interface that creates RepositoryInformation instances from repositories or their classes.

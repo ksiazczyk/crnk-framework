@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/ActionElement.java
+versions:
+  - header:
+      type: source
+      title: ActionElement
+      summary: Represents a UI action with a label and an associated action object, extending a disableable element.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/layout/_compact.scss
+versions:
+  - header:
+      type: source
+      title: Compact layout styles
+      summary: SCSS partial defining styles for the compact layout variant, covering radiobutton sizing, datepicker padding, and horizontal menu positioning.

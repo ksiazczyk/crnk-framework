@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/discovery/ResourceLookup.java
+versions:
+  - header:
+      type: source
+      title: ResourceLookup
+      summary: Interface exposing the set of resource classes known to a module.

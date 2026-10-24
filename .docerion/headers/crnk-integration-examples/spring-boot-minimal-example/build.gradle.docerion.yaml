@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-minimal-example/build.gradle
+versions:
+  - header:
+      type: config
+      title: Build configuration for the minimal Spring Boot example
+      summary: Declares the Gradle plugins, main class, and dependencies required to build and run the minimal Spring Boot crnk example.

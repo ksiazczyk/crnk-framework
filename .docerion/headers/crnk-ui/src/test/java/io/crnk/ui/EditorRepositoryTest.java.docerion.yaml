@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/test/java/io/crnk/ui/EditorRepositoryTest.java
+versions:
+  - header:
+      type: config
+      title: web.xml
+      summary: Web application deployment descriptor configuring the crnk-ui servlet module for the Java EE container.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/ProxiedObjectsClientTest.java
+versions:
+  - header:
+      type: source
+      title: OkHttpResponse
+      summary: Wraps an OkHttp response and exposes its status code, body and headers.

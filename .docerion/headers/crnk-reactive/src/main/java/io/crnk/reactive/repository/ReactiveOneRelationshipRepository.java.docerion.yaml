@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/main/java/io/crnk/reactive/repository/ReactiveOneRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: ReactiveOneRelationshipRepository interface
+      summary: Interface for reactive repositories managing single-valued relationships, including finding and setting one relation.

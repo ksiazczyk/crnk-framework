@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/IncludeRelationSpec.java
+versions:
+  - header:
+      type: source
+      title: IncludeRelationSpec
+      summary: Represents a path of relations to include in a query response.

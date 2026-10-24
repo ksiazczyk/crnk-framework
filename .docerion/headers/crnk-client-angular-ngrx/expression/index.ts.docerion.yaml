@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/expression/index.ts
+versions:
+  - header:
+      type: source
+      title: Expression barrel exports
+      summary: Re-exports the expression and forms modules as a barrel file for the expression package.

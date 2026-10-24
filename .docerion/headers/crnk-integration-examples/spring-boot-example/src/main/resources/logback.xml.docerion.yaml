@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/resources/logback.xml
+versions:
+  - header:
+      type: config
+      title: logback.xml
+      summary: Logback logging configuration that defines console output and sets log levels for the example and crnk packages.

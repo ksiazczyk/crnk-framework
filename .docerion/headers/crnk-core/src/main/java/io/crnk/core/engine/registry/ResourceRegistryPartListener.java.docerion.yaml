@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/registry/ResourceRegistryPartListener.java
+versions:
+  - header:
+      type: source
+      title: ResourceRegistryPartListener
+      summary: A listener interface that receives onChanged callbacks when a ResourceRegistryPartEvent occurs in the resource registry.

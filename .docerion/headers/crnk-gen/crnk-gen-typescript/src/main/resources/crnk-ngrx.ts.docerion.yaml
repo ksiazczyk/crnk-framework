@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/resources/crnk-ngrx.ts
+versions:
+  - header:
+      type: source
+      title: crnk-ngrx.ts
+      summary: TypeScript source defining expression interfaces, classes, and query path mapping for ngrx-json-api resources.

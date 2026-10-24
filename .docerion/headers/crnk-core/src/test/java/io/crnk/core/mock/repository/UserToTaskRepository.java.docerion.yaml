@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/UserToTaskRepository.java
+versions:
+  - header:
+      type: test
+      title: UserToTaskRepository mock bulk relationship repository
+      summary: A mock bulk relationship repository that stores User-to-Task relations in an in-memory map to support CRnK testing.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/main/java/io/crnk/gen/gradle/DocletPlugin.java
+versions:
+  - header:
+      type: source
+      title: DocletPlugin creates an XML doclet task from JavaDoc
+      summary: A Gradle plugin that creates a task generating an XML doclet from JavaDoc so Asciidoc can access Java documentation.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/querydsl/QuerydslExpressionFactory.java
+versions:
+  - header:
+      type: source
+      title: QuerydslExpressionFactory interface
+      summary: Interface that produces a QueryDSL Expression from a parent and a JPAQuery for computed attribute handling.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/resources/application.properties
+versions:
+  - header:
+      type: config
+      title: application.properties
+      summary: Spring Boot configuration for the crnk integration example, setting the API path prefix, default page limit, JPA exposure, security, and Hibernate SQL logging.

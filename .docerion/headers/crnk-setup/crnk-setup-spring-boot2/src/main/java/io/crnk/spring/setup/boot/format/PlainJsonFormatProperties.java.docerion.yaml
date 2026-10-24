@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/format/PlainJsonFormatProperties.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonFormatProperties
+      summary: Configuration properties bound to the crnk.format.plain prefix that expose an enabled flag for the plain-json format.

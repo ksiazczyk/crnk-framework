@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/suite/InheritanceAccessTestBase.java
+versions:
+  - header:
+      type: test
+      title: InheritanceAccessTestBase test base class
+      summary: Abstract JUnit test base class that sets up task, project and relationship repositories to verify inheritance-based access control behavior.

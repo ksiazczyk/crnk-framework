@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/AnyTypeObject.java
+versions:
+  - header:
+      type: source
+      title: AnyTypeObject interface for anytype attributes
+      summary: Interface representing an anytype attribute, exposing its type name, value, and typed value retrieval.

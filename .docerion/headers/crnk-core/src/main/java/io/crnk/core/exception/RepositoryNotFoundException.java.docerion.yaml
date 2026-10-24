@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/RepositoryNotFoundException.java
+versions:
+  - header:
+      type: source
+      title: RepositoryNotFoundException
+      summary: Exception thrown when a repository definition for a resource cannot be found in the specified package.

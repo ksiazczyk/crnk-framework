@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/provider/MetaProviderContext.java
+versions:
+  - header:
+      type: source
+      title: MetaProviderContext interface
+      summary: Interface providing context for a meta provider, including module context and discovery execution.

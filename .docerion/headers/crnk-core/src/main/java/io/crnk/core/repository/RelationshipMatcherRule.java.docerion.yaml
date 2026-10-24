@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/RelationshipMatcherRule.java
+versions:
+  - header:
+      type: source
+      title: RelationshipRepository
+      summary: Deprecated unified interface for managing To-One and To-Many relationships between resources.

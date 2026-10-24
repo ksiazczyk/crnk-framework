@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/provider/MetaProvider.java
+versions:
+  - header:
+      type: source
+      title: MetaProvider interface
+      summary: Interface for a meta provider exposing dependencies, partitions, filters and meta types.

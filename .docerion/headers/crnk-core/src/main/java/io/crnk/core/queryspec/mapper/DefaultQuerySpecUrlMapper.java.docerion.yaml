@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/DefaultQuerySpecUrlMapper.java
+versions:
+  - header:
+      type: source
+      title: PathSpecBase
+      summary: Base class for typed path specifications, extending abstract path specs with direction and filter operator support.

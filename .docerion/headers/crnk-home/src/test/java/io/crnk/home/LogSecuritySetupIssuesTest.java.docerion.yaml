@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-home/src/test/java/io/crnk/home/LogSecuritySetupIssuesTest.java
+versions:
+  - header:
+      type: test
+      title: LogSecuritySetupIssuesTest
+      summary: Checks that the home module detects potential filter security issues after processing a request.

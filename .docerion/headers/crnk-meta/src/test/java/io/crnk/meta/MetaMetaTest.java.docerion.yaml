@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/MetaMetaTest.java
+versions:
+  - header:
+      type: source
+      title: TypedMetaElementFactoryContext
+      summary: Interface providing context to allocate meta elements and access the module context during factory initialization.

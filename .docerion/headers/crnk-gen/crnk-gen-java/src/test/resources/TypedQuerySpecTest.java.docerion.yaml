@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-java/src/test/resources/TypedQuerySpecTest.java
+versions:
+  - header:
+      type: test
+      title: TypedQuerySpecTest helper
+      summary: A helper class that builds query, filter, and sort specs using the crnk queryspec API.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/BeanInformationBase.java
+versions:
+  - header:
+      type: source
+      title: RepositoryAction interface
+      summary: Interface describing a repository or resource action and its type.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/jackson/ErrorDataSerializer.java
+versions:
+  - header:
+      type: source
+      title: ErrorDataDeserializer
+      summary: Deserializes JSON API error payloads into ErrorData objects using a builder and helper utilities.

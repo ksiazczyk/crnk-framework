@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/repository/ResourceRepositoryAdapterImpl.java
+versions:
+  - header:
+      type: source
+      title: ResourceRepositoryAdapterImpl implementation
+      summary: Implementation of the resource repository adapter that applies access checks and runs the filter chain.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/suite/NestedRepositoryAccessTestBase.java
+versions:
+  - header:
+      type: test
+      title: NestedRepositoryAccessTestBase abstract test
+      summary: Abstract test base class covering create, update, find and delete operations on nested resources.

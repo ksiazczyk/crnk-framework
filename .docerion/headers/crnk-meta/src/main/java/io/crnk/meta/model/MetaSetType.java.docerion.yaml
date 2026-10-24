@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaSetType.java
+versions:
+  - header:
+      type: source
+      title: MetaSetType set type meta model
+      summary: Declares the MetaSetType meta model class, a set collection type exposed as a JSON:API resource.

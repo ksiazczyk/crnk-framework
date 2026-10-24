@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/main/java/io/crnk/gen/runtime/RuntimeMetaResolver.java
+versions:
+  - header:
+      type: source
+      title: RuntimeMetaResolver
+      summary: Interface that supplies a MetaLookup holding application metadata and calls the runtime context to trigger code generation.

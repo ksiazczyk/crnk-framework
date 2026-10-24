@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/repository/InMemoryResourceRepositoryTest.java
+versions:
+  - header:
+      type: test
+      title: InMemoryResourceRepositoryTest.java

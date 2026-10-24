@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/AbstractJpaTest.java
+versions:
+  - header:
+      type: source
+      title: Asciidoc generator module
+      summary: Generator module that produces AsciiDoc documentation from crnk meta information.

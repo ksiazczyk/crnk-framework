@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/PerTypeIncludeBehaviorTest.java
+versions:
+  - header:
+      type: test
+      title: FieldResourceRelationshipGetControllerTestBaseTest
+      summary: JUnit test that validates the shared test base class used by field relationship GET controller tests.

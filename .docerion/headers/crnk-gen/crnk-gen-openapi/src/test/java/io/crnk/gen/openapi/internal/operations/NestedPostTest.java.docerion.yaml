@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/operations/NestedPostTest.java
+versions:
+  - header:
+      type: test
+      title: NestedPostTest
+      summary: JUnit tests for the NestedPost operation, verifying its operation type, enablement conditions, description, generated OpenAPI operation, and path.

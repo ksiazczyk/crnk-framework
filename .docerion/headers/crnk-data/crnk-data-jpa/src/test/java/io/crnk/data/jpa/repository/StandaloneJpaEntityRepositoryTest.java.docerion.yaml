@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/repository/StandaloneJpaEntityRepositoryTest.java
+versions:
+  - header:
+      type: test
+      title: StandaloneJpaEntityRepositoryTest for repository without module
+      summary: Exercises a standalone JpaEntityRepository configured without the JpaModule using a criteria query factory.

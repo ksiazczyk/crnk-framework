@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/RelationIdTestResource.java
+versions:
+  - header:
+      type: test
+      title: Resource exercising relation ID and lookup behaviors
+      summary: Resource covering relation IDs, lookups and serialization behaviors.

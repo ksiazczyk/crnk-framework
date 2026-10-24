@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaTypedElement.java
+versions:
+  - header:
+      type: source
+      title: MetaTypedElement interface
+      summary: Defines the MetaTypedElement interface requiring elements to expose their MetaType.

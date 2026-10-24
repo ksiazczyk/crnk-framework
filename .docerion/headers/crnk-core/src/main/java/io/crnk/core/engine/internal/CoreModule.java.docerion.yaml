@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/CoreModule.java
+versions:
+  - header:
+      type: source
+      title: CoreModule
+      summary: CoreModule implements the Module interface to register the default HTTP status behavior, repository adapter factory, and repository information providers during module setup.

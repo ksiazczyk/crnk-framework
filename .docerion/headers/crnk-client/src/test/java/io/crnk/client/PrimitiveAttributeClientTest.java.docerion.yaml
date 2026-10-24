@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/PrimitiveAttributeClientTest.java
+versions:
+  - header:
+      type: source
+      title: OkHttpRequest
+      summary: Builds and executes an OkHttp request while exposing its headers, body and HTTP method.

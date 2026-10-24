@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/ResourceResponseSchema.java
+versions:
+  - header:
+      type: source
+      title: ResourceResponseSchema generator
+      summary: Composes a single-resource JSON:API response combining the success envelope and resource data.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/RepositoryFilterContext.java
+versions:
+  - header:
+      type: source
+      title: RepositoryFilterContext
+      summary: Interface providing context information about Crnk and the current request for RepositoryFilter.

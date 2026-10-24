@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/security/SpringSecurityModule.java
+versions:
+  - header:
+      type: source
+      title: SpringSecurityModule Crnk module for Spring exception mappers
+      summary: A Crnk module that registers the Spring exception mappers, such as the access-denied mapper, with the Crnk framework.

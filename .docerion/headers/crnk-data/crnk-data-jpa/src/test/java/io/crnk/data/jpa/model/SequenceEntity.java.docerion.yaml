@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/SequenceEntity.java
+versions:
+  - header:
+      type: source
+      title: MethodAnnotatedEntity JPA test entity
+      summary: A JPA entity that uses method-level annotations for its id generation and string attribute.

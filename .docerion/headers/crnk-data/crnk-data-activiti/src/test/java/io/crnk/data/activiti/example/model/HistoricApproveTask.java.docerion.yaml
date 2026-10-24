@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/model/HistoricApproveTask.java
+versions:
+  - header:
+      type: source
+      title: JSON:API model class for approval task history
+      summary: Model class annotated as a JSON:API resource representing the history of an approval task.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/controller/ControllerWithPrefixTest.java
+versions:
+  - header:
+      type: test
+      title: ControllerWithPrefixTest
+      summary: Tests controller behavior when a web path prefix is configured, including requests made without the prefix.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/ControllerTestBase.java
+versions:
+  - header:
+      type: test
+      title: ControllerTestBase abstract test setup
+      summary: Abstract base class that sets up the Crnk test container, boot, and shared test fixtures used by the controller test suite.

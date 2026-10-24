@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/repository/ProcessInstanceHistoryRepositoryTest.java
+versions:
+  - header:
+      type: source
+      title: HistoricScheduleApprovalProcessInstance model class
+      summary: Historic process instance model tracking new and previous schedule approval values.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/foward/strategy/ForwardingStrategyContext.java
+versions:
+  - header:
+      type: source
+      title: ForwardingStrategyContext
+      summary: Context holding the resource registry and source type information used by forwarding strategies to build and run queries.

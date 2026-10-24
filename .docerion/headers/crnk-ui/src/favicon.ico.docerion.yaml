@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-ui/src/favicon.ico
+versions:
+  - header:
+      type: asset
+      title: favicon.ico

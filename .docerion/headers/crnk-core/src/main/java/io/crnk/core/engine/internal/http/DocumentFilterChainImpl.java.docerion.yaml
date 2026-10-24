@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/http/DocumentFilterChainImpl.java
+versions:
+  - header:
+      type: source
+      title: RelationshipsResourceUpsert controller
+      summary: Abstract controller handling upsert operations for resource relationships, dispatching to-to-many and to-one relationship processing.

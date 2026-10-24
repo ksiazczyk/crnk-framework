@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSExportedElement.java
+versions:
+  - header:
+      type: source
+      title: TSExportedElement interface
+      summary: Interface that marks TypeScript model elements as exported, exposing an isExported() check.

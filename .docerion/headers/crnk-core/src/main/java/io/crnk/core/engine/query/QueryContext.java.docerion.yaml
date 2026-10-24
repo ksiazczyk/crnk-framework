@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/query/QueryContext.java
+versions:
+  - header:
+      type: source
+      title: QueryContext
+      summary: Class holding context information about the current request such as base URL, request path, version, and attributes.

@@ -1,9 +1,3 @@
-// ---docerion
-// type: source
-// title: CrnkOperationsProperties
-// summary: Spring Boot configuration properties for crnk-operations exposing an enabled flag.
-// ---
-
 package io.crnk.spring.boot;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;

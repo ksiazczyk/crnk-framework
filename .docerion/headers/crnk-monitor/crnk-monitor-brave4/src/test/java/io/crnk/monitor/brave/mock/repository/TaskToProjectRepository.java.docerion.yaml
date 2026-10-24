@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/mock/repository/TaskToProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: Task to Project relationship repository
+      summary: Relationship repository declaring the Task to Project association for CRNK mock data handling.

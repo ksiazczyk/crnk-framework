@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/test/java/io/crnk/data/PlainTextInformationAccessClientTest.java
+versions:
+  - header:
+      type: test
+      title: PlainTextInformationAccessClientTest
+      summary: Client test for information access wired to the plain JSON test container.

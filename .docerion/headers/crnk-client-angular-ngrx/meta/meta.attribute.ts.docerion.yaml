@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.attribute.ts
+versions:
+  - header:
+      type: script
+      title: crnk-client-angular-ngrx Gradle build script
+      summary: Gradle build script defining npm-based build, unit test, lint and coverage tasks for the crnk-client-angular-ngrx module.

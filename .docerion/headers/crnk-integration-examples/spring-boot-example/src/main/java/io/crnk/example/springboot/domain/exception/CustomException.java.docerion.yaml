@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/exception/CustomException.java
+versions:
+  - header:
+      type: source
+      title: CustomException
+      summary: A custom runtime exception class used to represent application-specific errors in the CRNK Spring Boot example.

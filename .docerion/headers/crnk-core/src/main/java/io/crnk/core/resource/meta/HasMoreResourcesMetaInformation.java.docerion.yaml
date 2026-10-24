@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/meta/HasMoreResourcesMetaInformation.java
+versions:
+  - header:
+      type: source
+      title: HasMoreResourcesMetaInformation interface
+      summary: Interface to indicate whether a next page is available, triggering computation of first, previous and next pagination links.

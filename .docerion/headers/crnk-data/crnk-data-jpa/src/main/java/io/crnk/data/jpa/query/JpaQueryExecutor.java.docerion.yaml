@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/JpaQueryExecutor.java
+versions:
+  - header:
+      type: source
+      title: JpaQueryExecutor interface for executing queries
+      summary: Interface for executing a JPA query, handling paging, limits, offsets, fetching, and tuple results.

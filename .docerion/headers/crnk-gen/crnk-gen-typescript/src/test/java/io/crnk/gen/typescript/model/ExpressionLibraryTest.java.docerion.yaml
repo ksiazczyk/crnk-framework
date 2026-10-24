@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/model/ExpressionLibraryTest.java
+versions:
+  - header:
+      type: test
+      title: ExpressionLibraryTest
+      summary: JUnit tests verifying CrnkLibrary primitive expression helpers and their error handling.

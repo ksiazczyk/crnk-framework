@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/java/io/crnk/example/openliberty/microprofile/LibertyApp.java
+versions:
+  - header:
+      type: source
+      title: LibertyApp
+      summary: JAX-RS application entry point that maps the API to the /api path.

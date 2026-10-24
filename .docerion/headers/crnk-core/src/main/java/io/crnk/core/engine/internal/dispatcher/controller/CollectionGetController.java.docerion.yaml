@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/CollectionGetController.java
+versions:
+  - header:
+      type: source
+      title: ControllerRegistry manages the controller list
+      summary: Stores a list of controllers used to process incoming requests and finds the first suitable one for a given path and HTTP method.

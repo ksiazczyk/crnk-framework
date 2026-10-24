@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/lookup/relationid/MissingRelatedResourceTest.java
+versions:
+  - header:
+      type: test
+      title: MissingRelatedResourceTest
+      summary: JUnit test verifying that serializing a relation to a missing related resource raises a ResourceNotFoundException.

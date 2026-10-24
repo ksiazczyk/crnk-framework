@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/MetaLookupTest.java
+versions:
+  - header:
+      type: source
+      title: TypedMetaElementFactory
+      summary: Interface declaring factory methods to accept and create meta elements for a given reflective type.

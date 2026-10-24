@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/JpaRepositoryFilterBase.java
+versions:
+  - header:
+      type: source
+      title: JpaRepositoryFilterBase
+      summary: Default no-op implementation of the JpaRepositoryFilter interface.

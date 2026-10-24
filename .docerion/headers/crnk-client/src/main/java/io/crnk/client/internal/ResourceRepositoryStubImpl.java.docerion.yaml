@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/ResourceRepositoryStubImpl.java
+versions:
+  - header:
+      type: source
+      title: ResourceRepositoryStubImpl repository stub
+      summary: Java implementation of a CRNK resource repository stub that handles bulk create, delete and modify operations against a JSON:API transport.

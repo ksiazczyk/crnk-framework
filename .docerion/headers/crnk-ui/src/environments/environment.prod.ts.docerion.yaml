@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/environments/environment.prod.ts
+versions:
+  - header:
+      type: source
+      title: environment.prod.ts
+      summary: Production environment configuration exporting a flag that marks the build as production.

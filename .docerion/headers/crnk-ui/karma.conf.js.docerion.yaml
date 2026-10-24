@@ -1,0 +1,10 @@
+format: docerion-isolated/1
+path: crnk-ui/karma.conf.js
+versions:
+  - header:
+      type: config
+      title: Karma unit test runner configuration
+      summary: Karma configuration running unit tests with Jasmine and the Angular CLI against a Chrome browser.
+      relations:
+        - references /crnk-ui/src/test.ts
+        - references /crnk-ui/angular-cli.json

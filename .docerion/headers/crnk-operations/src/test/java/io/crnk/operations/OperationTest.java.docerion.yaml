@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationTest.java
+versions:
+  - header:
+      type: test
+      title: Operation equals and hash code test
+      summary: Checks that Operation equals and hashCode behave according to EqualsVerifier expectations.

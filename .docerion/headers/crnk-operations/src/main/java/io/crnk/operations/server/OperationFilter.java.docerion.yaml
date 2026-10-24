@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/server/OperationFilter.java
+versions:
+  - header:
+      type: source
+      title: OperationFilter
+      summary: Interface defining a filter that transforms a list of operation responses within the operations filter chain.

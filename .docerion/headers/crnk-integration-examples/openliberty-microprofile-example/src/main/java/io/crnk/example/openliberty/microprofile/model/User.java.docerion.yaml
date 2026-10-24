@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/java/io/crnk/example/openliberty/microprofile/model/User.java
+versions:
+  - header:
+      type: source
+      title: User JSON:API resource model
+      summary: A JSON:API resource model class for users with identity, profile, and interest fields plus equality logic.

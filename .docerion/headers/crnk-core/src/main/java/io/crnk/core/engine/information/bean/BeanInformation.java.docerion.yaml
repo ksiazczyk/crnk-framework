@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/bean/BeanInformation.java
+versions:
+  - header:
+      type: source
+      title: BeanInformation bean class metadata cache
+      summary: Caches and exposes reflection-based metadata about a bean class, its attributes, super type and implemented interfaces.

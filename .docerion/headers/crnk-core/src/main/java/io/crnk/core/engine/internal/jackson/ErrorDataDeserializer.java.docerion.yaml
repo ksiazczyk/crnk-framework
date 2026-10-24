@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/jackson/ErrorDataDeserializer.java
+versions:
+  - header:
+      type: source
+      title: ErrorDataSerializer
+      summary: Serializes the top-level JSON API Errors object into its wire representation including links, status, code, title, detail, source and meta.

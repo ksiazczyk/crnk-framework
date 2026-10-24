@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/dynamic/DynamicRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: DynamicRelationshipRepository
+      summary: Mock relationship repository that stores resources in a map, returns fixed targets, and asserts target IDs during tests.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/test/java/io/crnk/data/facet/setup/FacetTestSetup.java
+versions:
+  - header:
+      type: test
+      title: FacetTestSetup
+      summary: Test setup that boots CRNK with the facet and test modules and seeds sample project data for facet tests.

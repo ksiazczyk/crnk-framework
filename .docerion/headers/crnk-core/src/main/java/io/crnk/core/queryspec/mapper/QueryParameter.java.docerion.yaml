@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/QueryParameter.java
+versions:
+  - header:
+      type: source
+      title: QueryParameter
+      summary: Holds a parsed query parameter including its name, type, operator, attribute path and values.

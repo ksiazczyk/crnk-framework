@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/resources/gold/complex.yaml
+versions:
+  - header:
+      type: test
+      title: Complex golden OpenAPI specification
+      summary: Expected OpenAPI output for the complex test case, serving as a golden fixture in the crnk-gen test suite.

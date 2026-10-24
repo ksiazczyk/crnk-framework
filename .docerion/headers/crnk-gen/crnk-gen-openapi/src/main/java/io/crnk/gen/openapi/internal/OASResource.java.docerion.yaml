@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/OASResource.java
+versions:
+  - header:
+      type: source
+      title: OASResource
+      summary: Represents an OpenAPI resource by building its operations, parameters, schemas and responses from a meta resource.

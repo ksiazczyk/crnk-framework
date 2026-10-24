@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/handlers/NoAnnotationExceptionMapper.java
+versions:
+  - header:
+      type: test
+      title: NoAnnotationExceptionMapper test fixture
+      summary: Test fixture exception mapper that always rejects responses and never maps its exception to an error response.

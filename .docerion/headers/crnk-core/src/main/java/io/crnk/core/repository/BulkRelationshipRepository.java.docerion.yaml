@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/BulkRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: QuerySpecVisitor interface
+      summary: Interface that allows traversing a QuerySpec and its nested filtering, sorting, include, and paging structures.

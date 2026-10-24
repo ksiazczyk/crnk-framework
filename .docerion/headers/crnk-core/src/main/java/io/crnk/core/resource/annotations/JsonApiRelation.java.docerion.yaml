@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/JsonApiRelation.java
+versions:
+  - header:
+      type: source
+      title: JsonApiRelation
+      summary: Java annotation that indicates a relationship to a single value or collection handled by a separate relationship resource.

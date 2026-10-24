@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/theme-crnk.scss
+versions:
+  - header:
+      type: source
+      title: Theme styling for crnk UI components
+      summary: Applies theme colors and styling to PrimeFaces UI components such as tables and paginators.

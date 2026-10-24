@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/mapping/RelatedDTOMapper.java
+versions:
+  - header:
+      type: test
+      title: Related DTO mapper
+      summary: Maps the RelatedEntity to and from the RelatedDTO as a helper for DTO mapping tests.

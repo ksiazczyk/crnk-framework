@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/meta/MetaContainer.java
+versions:
+  - header:
+      type: source
+      title: MetaContainer interface
+      summary: Interface for objects that expose and accept meta information as a Jackson ObjectNode.

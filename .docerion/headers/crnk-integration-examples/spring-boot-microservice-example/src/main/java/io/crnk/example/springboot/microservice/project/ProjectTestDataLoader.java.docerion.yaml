@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-microservice-example/src/main/java/io/crnk/example/springboot/microservice/project/ProjectTestDataLoader.java
+versions:
+  - header:
+      type: source
+      title: Project test data loader
+      summary: A configuration class that seeds the repository with sample project data on startup.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/suite/RepositoryAccessReactiveTest.java
+versions:
+  - header:
+      type: test
+      title: RepositoryAccessReactiveTest
+      summary: Spring Boot test that verifies basic repository access behavior for the reactive servlet by extending BasicRepositoryAccessTestBase.

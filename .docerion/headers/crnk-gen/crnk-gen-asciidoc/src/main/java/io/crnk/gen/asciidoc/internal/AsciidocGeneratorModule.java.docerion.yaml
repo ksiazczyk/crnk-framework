@@ -1,0 +1,11 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/AsciidocGeneratorModule.java
+versions:
+  - header:
+      type: source
+      title: AsciidocGeneratorModule
+      summary: Generator module that produces Asciidoc documentation files from the crnk meta model.
+      relations:
+        - references /crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/AsciidocBuilder.java
+        - references /crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/AsciidocUtils.java
+        - references /crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/JavaDocModel.java

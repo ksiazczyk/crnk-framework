@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/internal/QuerySpecAdapterBuilder.java
+versions:
+  - header:
+      type: source
+      title: QuerySpecAdapterBuilder
+      summary: Builds a QuerySpecAdapter from URL parameters by deserializing the query spec and applying compact mode from request headers.

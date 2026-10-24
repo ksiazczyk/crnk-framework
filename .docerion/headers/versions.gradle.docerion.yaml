@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: versions.gradle
+versions:
+  - header:
+      type: config
+      title: Gradle script loading version properties
+      summary: Loads global and local version properties so that all projects can share consistent dependency versions.
+      relations:
+        - references /versions.properties

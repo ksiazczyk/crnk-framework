@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/decorate/RepositoryDecoratorFactory.java
+versions:
+  - header:
+      type: source
+      title: RepositoryDecoratorFactory interface
+      summary: Interface that lets modules intercept repository calls and apply decoration to any repository type.

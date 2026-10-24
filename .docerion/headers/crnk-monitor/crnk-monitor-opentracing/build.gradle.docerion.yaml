@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-opentracing/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration for the crnk-monitor-opentracing module, declaring compile and test dependencies on crnk-core, opentracing, and Spring.

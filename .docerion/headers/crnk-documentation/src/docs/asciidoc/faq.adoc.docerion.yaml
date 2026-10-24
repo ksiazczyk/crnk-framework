@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/faq.adoc
+versions:
+  - header:
+      type: reference
+      title: format
+      summary: AsciiDoc chapter outlining the support for formats other than JSON:API.

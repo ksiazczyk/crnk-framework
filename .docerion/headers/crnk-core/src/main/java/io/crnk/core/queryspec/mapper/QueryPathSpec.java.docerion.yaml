@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/QueryPathSpec.java
+versions:
+  - header:
+      type: source
+      title: QueryPathSpec
+      summary: Represents a resolved query path with its value type, attribute path and resource fields.

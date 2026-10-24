@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/SecurityClientModuleFactoryTest.java
+versions:
+  - header:
+      type: test
+      title: SecurityClientModuleFactory test
+      summary: JUnit test verifying that the SecurityModule is discovered and created through the ServiceLoader-based ClientModuleFactory.

@@ -1,0 +1,10 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/DefaultResourceRepositoryInformationTest.java
+versions:
+  - header:
+      type: test
+      title: Default resource repository information test
+      summary: Tests the default resource repository information provider for exposed, default and not exposed repositories.
+      relations:
+        - references /crnk-core/src/main/java/io/crnk/core/engine/information/repository/ResourceRepositoryInformation.java
+        - references /crnk-core/src/main/java/io/crnk/core/engine/information/repository/RepositoryInformationProviderContext.java

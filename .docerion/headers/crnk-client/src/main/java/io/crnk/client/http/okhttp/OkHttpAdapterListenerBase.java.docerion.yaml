@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/okhttp/OkHttpAdapterListenerBase.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapterListenerBase default listener
+      summary: Base class providing a default no-op implementation of the OkHttpAdapterListener interface.

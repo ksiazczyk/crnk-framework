@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/ServletModuleTest.java
+versions:
+  - header:
+      type: test
+      title: ServletModuleTest
+      summary: A JUnit test that checks the servlet module name and its installed security provider role checks.

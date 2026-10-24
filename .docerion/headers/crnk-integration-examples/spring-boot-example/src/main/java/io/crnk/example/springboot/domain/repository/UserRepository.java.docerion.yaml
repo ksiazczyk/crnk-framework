@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/repository/UserRepository.java
+versions:
+  - header:
+      type: source
+      title: UserRepository interface for UserEntity resources
+      summary: An interface for the User repository extending the CRNK ResourceRepository with a String id.

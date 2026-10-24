@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/RelationIdEntity.java
+versions:
+  - header:
+      type: test
+      title: Entity using JSON API relation ID
+      summary: A JPA test entity exposing a relation ID via JsonApiRelationId alongside a many-to-one link.

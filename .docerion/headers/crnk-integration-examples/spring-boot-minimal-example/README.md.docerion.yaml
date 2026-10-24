@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-minimal-example/README.md
+versions:
+  - header:
+      type: readme
+      title: spring-boot-minimal-example
+      summary: Showcases a minimal Spring Boot setup and explains how to run the example with Gradle and where the service becomes available.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/test/java/io/crnk/spring/metrics/CrnkWebMvcTagsProviderTest.java
+versions:
+  - header:
+      type: test
+      title: CrnkWebMvcTagsProviderTest
+      summary: JUnit test that verifies CrnkWebMvcTagsProvider produces correct metric tags for both CRNK resource and fallback request URLs.

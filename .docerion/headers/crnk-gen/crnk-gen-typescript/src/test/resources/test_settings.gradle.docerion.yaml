@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/resources/test_settings.gradle
+versions:
+  - header:
+      type: config
+      title: Gradle settings for test runs
+      summary: A Gradle settings file that always shows stack traces during test execution.

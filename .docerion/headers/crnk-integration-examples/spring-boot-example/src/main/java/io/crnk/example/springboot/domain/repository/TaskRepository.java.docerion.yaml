@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/repository/TaskRepository.java
+versions:
+  - header:
+      type: source
+      title: TaskRepository interface for Task resources
+      summary: An interface for the Task repository extending the CRNK ResourceRepository.

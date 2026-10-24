@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/pagingspec/CustomOffsetLimitPagingBehavior.java
+versions:
+  - header:
+      type: test
+      title: ResourceFilterDirectoryImplTest
+      summary: A JUnit test class that verifies the behavior of ResourceFilterDirectoryImpl for applying resource filters.

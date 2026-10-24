@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/RelationshipRepositoryBehavior.java
+versions:
+  - header:
+      type: source
+      title: RelationshipRepositoryBehavior enum
+      summary: A Java enum providing strategies for handling relationships, including custom, forwarding owner, and forwarding opposite implementations.

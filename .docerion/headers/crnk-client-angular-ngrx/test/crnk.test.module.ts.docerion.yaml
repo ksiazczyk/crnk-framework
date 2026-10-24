@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/test/crnk.test.module.ts
+versions:
+  - header:
+      type: source
+      title: Meta resource repository
+      summary: Defines the MetaResourceRepository model with typed relationships to resource and list types.

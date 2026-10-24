@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpMethod.java
+versions:
+  - header:
+      type: source
+      title: HttpMethod
+      summary: Enum listing the HTTP methods supported by crnk since it has no RESTful dependency to store them.

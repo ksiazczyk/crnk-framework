@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/document/mapper/IncludeRequest.java
+versions:
+  - header:
+      type: source
+      title: IncludeRequest for resolving included resources
+      summary: Holds the data and inclusion requests needed to resolve included resources during document mapping.

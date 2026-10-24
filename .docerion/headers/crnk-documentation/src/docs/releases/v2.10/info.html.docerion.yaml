@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v2.10/info.html
+versions:
+  - header:
+      type: note
+      title: v2.10 release information
+      summary: Documents v2.10 release features, including the PlainJsonFormatModule for flexible document formats and improved default settings.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/meta/JsonMetaInformation.java
+versions:
+  - header:
+      type: source
+      title: JsonMetaInformation backed by JsonNode
+      summary: Generic MetaInformation backed by a JsonNode that can be cast into a concrete meta information type via a dynamic proxy.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/QuerySpecUrlMapper.java
+versions:
+  - header:
+      type: source
+      title: QuerySpecUrlMapper
+      summary: Interface converting a query spec into URL parameters and back.

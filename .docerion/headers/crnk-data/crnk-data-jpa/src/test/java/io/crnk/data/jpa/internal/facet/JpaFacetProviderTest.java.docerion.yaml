@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/internal/facet/JpaFacetProviderTest.java
+versions:
+  - header:
+      type: test
+      title: JpaFacetProviderTest
+      summary: JUnit test that verifies the JPA facet provider returns correct facet values and counts, and rejects unknown facets.

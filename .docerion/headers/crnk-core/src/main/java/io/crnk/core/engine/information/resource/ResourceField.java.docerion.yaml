@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/ResourceField.java
+versions:
+  - header:
+      type: source
+      title: RepositoryInformationProviderContext interface
+      summary: Context passed to repository information builders, exposing resource and type builders.

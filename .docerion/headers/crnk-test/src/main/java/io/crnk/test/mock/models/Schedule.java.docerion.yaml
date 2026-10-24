@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/Schedule.java
+versions:
+  - header:
+      type: source
+      title: Schedule
+      summary: JSON:API resource model for a schedule exposing tasks, project relations, status, and custom data fields.

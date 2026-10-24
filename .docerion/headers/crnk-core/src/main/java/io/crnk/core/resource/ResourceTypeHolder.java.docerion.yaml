@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/ResourceTypeHolder.java
+versions:
+  - header:
+      type: source
+      title: ResourceTypeHolder interface
+      summary: Java interface that resources can implement to carry their resource type, typically identifying a RegistryEntry.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/ApacheHttpBraveModuleTest.java
+versions:
+  - header:
+      type: test
+      title: ApacheHttpBraveModuleTest
+      summary: Runs the Brave module integration tests against the Apache HttpClient adapter.

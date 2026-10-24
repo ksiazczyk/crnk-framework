@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/provider/FacetProviderContext.java
+versions:
+  - header:
+      type: source
+      title: FacetProviderContext interface
+      summary: Interface exposing context access to repositories, resource information, the type parser and registry entries.

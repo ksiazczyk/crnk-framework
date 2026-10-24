@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/operations/CrnkOperationsProperties.java
+versions:
+  - header:
+      type: source
+      title: CrnkOperationsProperties
+      summary: Configuration properties binding the crnk.operations settings, exposing an enabled flag to turn the operations module on or off.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/test/java/io/crnk/reactive/ReactiveTestBase.java
+versions:
+  - header:
+      type: test
+      title: ReactiveTestBase
+      summary: Abstract JUnit base class that boots a CRNK reactive module with in-memory repositories for shared test setup.

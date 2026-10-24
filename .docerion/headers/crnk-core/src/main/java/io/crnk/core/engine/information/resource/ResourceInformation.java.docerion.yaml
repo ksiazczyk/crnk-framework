@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/ResourceInformation.java
+versions:
+  - header:
+      type: source
+      title: ResourceInformation holds resource type information
+      summary: Holds information about the type of a resource, including its id field, relationship fields, meta and links fields, and version range.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/main/java/io/crnk/validation/internal/ConstraintViolationImpl.java
+versions:
+  - header:
+      type: source
+      title: ConstraintViolationImpl source code
+      summary: Implements the javax ConstraintViolation interface by reconstructing resource information, id and validation path from a JSON:API error payload.

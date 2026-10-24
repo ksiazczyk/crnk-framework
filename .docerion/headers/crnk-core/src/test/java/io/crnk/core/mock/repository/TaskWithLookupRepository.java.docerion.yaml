@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/TaskWithLookupRepository.java
+versions:
+  - header:
+      type: test
+      title: TaskWithLookupRepository mock resource repository
+      summary: A mock resource repository for TaskWithLookup resources returning a fixed resource.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/internal/repository/FormRelationshipRepository.java
+versions:
+  - header:
+      type: test
+      title: ProjectRepository
+      summary: A mock repository for Project entities that stores data in thread-local storage and defines special IDs to simulate create edge cases.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/model/TaskToProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: TaskToProjectRepository
+      summary: CRNK relationship repository wiring the many-to-one relation between tasks and projects.

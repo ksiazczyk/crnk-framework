@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/Operation.java
+versions:
+  - header:
+      type: source
+      title: Operation model class
+      summary: Java model class holding a CRnK operation with an op name, a path, and a resource value, plus equals and hashCode implementations.

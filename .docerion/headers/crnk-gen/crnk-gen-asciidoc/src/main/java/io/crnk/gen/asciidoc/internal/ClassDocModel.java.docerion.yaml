@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/ClassDocModel.java
+versions:
+  - header:
+      type: source
+      title: ClassDocModel
+      summary: Simple model holding class documentation text and named attribute comments.

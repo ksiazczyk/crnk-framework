@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/test/java/io/crnk/spring/SpringExceptionMapperTest.java
+versions:
+  - header:
+      type: test
+      title: SpringExceptionMapperTest
+      summary: JUnit test that verifies the BeanExceptionMapper unwraps Spring's BeanCreationException and maps it to a 400 Bad Request response.

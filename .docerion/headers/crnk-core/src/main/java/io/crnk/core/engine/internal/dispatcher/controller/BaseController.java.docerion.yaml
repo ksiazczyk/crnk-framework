@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/BaseController.java
+versions:
+  - header:
+      type: source
+      title: ControllerLookup returns registered controllers
+      summary: Interface that returns the set of registered controller instances used by the dispatcher.

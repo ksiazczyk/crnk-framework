@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/internal/repository/TaskRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: TaskRelationshipRepository
+      summary: A read-only relationship repository linking process instances to tasks by process instance id and task definition key.

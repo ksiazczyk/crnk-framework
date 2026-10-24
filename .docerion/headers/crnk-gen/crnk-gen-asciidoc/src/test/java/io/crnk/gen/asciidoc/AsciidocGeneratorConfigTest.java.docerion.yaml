@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/test/java/io/crnk/gen/asciidoc/AsciidocGeneratorConfigTest.java
+versions:
+  - header:
+      type: test
+      title: AsciidocGeneratorConfigTest
+      summary: JUnit test that instantiates AsciidocGeneratorConfig to verify its default configuration.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/meta/MetaComputedAttributeTest.java
+versions:
+  - header:
+      type: test
+      title: MetaComputedAttributeTest
+      summary: JUnit test asserting that MetaComputedAttribute get and set operations are unsupported.

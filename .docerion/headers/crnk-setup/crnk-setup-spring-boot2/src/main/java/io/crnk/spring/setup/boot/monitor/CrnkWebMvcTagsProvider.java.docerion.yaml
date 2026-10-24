@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/monitor/CrnkWebMvcTagsProvider.java
+versions:
+  - header:
+      type: source
+      title: CrnkWebMvcTagsProvider
+      summary: WebMvcTagsProvider that overrides uri tag recognition to produce proper uri values for crnk resources.

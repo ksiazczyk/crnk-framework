@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/utils/NullableTest.java
+versions:
+  - header:
+      type: test
+      title: NullableTest
+      summary: Tests the Nullable utility class, covering the exception thrown when an empty value is accessed and the behavior of ofNullable.

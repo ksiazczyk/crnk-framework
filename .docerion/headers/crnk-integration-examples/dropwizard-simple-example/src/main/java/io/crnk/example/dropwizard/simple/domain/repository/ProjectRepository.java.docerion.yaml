@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dropwizard-simple-example/src/main/java/io/crnk/example/dropwizard/simple/domain/repository/ProjectRepository.java
+versions:
+  - header:
+      type: source
+      title: ProjectRepository
+      summary: A CRNK resource repository for Project entities backed by an in-memory map, implementing save, delete and find-all operations.

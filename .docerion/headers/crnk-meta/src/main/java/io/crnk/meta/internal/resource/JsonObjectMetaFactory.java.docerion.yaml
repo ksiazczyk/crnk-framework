@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/resource/JsonObjectMetaFactory.java
+versions:
+  - header:
+      type: source
+      title: JsonObjectMetaFactory
+      summary: Factory that produces MetaJsonObject instances for classes annotated with @JsonApiResource and accepts any type with the lowest priority.

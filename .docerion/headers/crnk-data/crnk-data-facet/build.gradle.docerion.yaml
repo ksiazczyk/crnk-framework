@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration for the crnk-data-facet module, applying the Java plugin and declaring dependencies on crnk-core, crnk-client and crnk-test.

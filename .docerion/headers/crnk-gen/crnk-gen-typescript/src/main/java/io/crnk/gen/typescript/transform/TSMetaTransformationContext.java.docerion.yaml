@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/transform/TSMetaTransformationContext.java
+versions:
+  - header:
+      type: source
+      title: TSMetaTransformationContext interface
+      summary: Provides context and utilities used while transforming meta elements into TypeScript model elements.

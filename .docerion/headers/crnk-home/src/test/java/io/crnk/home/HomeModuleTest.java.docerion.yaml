@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-home/src/test/java/io/crnk/home/HomeModuleTest.java
+versions:
+  - header:
+      type: source
+      title: MetaDataObjectProviderBase
+      summary: Abstract base class that creates attributes and manages the factory context for typed metadata object providers.

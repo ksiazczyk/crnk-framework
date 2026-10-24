@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/ParametersDeserializationException.java
+versions:
+  - header:
+      type: source
+      title: ParametersDeserializationException
+      summary: ParametersDeserializationException is thrown when request parameters cannot be read.

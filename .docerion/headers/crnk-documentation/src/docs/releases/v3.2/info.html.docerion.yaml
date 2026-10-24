@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v3.2/info.html
+versions:
+  - header:
+      type: reference
+      title: v3.2 release information
+      summary: Release documentation page describing the incremental improvements in v3.2, including experimental versioning support and object-based links.

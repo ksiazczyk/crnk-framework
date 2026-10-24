@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/JpaRepositoryConfig.java
+versions:
+  - header:
+      type: source
+      title: JpaRepositoryConfig
+      summary: Builder-based configuration mapping a JPA entity to a JSON:API repository document.

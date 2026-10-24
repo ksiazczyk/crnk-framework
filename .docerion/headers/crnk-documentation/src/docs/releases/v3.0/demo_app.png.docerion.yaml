@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v3.0/demo_app.png
+versions:
+  - header:
+      type: asset
+      title: demo_app.png

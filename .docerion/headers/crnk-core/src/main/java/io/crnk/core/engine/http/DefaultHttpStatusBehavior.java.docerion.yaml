@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/DefaultHttpStatusBehavior.java
+versions:
+  - header:
+      type: source
+      title: DefaultHttpStatusBehavior
+      summary: Default status code behavior returning 204, 201 or 200 depending on the response document and HTTP method.

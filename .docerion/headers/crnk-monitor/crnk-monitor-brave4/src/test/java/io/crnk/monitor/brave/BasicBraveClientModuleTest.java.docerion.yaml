@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/BasicBraveClientModuleTest.java
+versions:
+  - header:
+      type: test
+      title: BasicBraveClientModuleTest
+      summary: Tests BraveClientModule construction, naming, adapter validation and tracing wiring.

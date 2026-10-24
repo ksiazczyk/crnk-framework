@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/OASUtilsTest.java
+versions:
+  - header:
+      type: test
+      title: OASUtilsTest
+      summary: Tests OASUtils.transformMetaResourceField conversions of meta types such as resources, collections, arrays and primitive types into Swagger schemas.

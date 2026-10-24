@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/inmemory/InMemoryHttpAdapter.java
+versions:
+  - header:
+      type: source
+      title: InMemoryHttpAdapter
+      summary: An in-memory HTTP adapter that connects a CRNK client to a server without HTTP communication, useful for writing performant unit tests.

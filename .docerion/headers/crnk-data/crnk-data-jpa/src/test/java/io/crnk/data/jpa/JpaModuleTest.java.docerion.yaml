@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/JpaModuleTest.java
+versions:
+  - header:
+      type: test
+      title: JpaModule configuration test
+      summary: Checks JpaModule configuration rules such as duplicate registration and invalid entity configuration.

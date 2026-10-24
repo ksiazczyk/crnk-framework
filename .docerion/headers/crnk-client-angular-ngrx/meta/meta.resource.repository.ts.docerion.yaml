@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.resource.repository.ts
+versions:
+  - header:
+      type: source
+      title: Meta resource field definition
+      summary: Defines the MetaResourceField interface with boolean attribute flags, its path class and a factory for empty resource field resources.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/main/java/io/crnk/gen/runtime/cdi/CdiRunner.java
+versions:
+  - header:
+      type: source
+      title: CDI runner that executes code generation
+      summary: Initializes a Weld CDI container and CrnkBoot, then runs code generation using the MetaModule lookup.

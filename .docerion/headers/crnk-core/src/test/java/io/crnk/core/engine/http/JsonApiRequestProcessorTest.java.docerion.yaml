@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/http/JsonApiRequestProcessorTest.java
+versions:
+  - header:
+      type: test
+      title: JsonApiRequestProcessorTest
+      summary: A JUnit test class that verifies how JsonApiRequestProcessor decides whether a request is a JSON:API request based on content type and Accept headers.

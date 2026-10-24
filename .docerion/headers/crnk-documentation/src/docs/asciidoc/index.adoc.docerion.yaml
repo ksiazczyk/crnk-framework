@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/index.adoc
+versions:
+  - header:
+      type: guide
+      title: module_development
+      summary: AsciiDoc chapter explaining how to develop Crnk modules.

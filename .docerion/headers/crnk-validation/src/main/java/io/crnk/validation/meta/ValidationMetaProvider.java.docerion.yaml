@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/main/java/io/crnk/validation/meta/ValidationMetaProvider.java
+versions:
+  - header:
+      type: source
+      title: ValidationMetaProvider
+      summary: Integrates into crnk-meta to disable nullability for attributes annotated with javax.validation.constraints.NotNull.

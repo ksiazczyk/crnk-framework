@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/tsconfig.dist.json
+versions:
+  - header:
+      type: config
+      title: TypeScript configuration for distribution build
+      summary: Extends the base tsconfig to configure the compiled output for the npm distribution build.
+      relations:
+        - references /crnk-client-angular-ngrx/tsconfig.json

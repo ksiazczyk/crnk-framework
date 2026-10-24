@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/repository/ProcessInstanceRepositoryTest.java
+versions:
+  - header:
+      type: test
+      title: ProcessInstanceRepositoryTest
+      summary: JUnit test covering process instance repository mapping, querying, and post-processing of schedule approval process instances.

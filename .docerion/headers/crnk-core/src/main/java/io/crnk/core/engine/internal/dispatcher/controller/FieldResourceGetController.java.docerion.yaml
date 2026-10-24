@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/FieldResourceGetController.java
+versions:
+  - header:
+      type: source
+      title: ResourceInformationProviderModule registers providers
+      summary: Module that registers the default and Jackson resource field information providers with the resource information provider context.

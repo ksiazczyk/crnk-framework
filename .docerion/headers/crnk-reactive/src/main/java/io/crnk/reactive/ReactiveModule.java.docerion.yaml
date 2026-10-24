@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/main/java/io/crnk/reactive/ReactiveModule.java
+versions:
+  - header:
+      type: source
+      title: ReactiveModule
+      summary: A CRnK module that wires up the reactive result factory, repository information providers, and adapter factory for the reactive extension.

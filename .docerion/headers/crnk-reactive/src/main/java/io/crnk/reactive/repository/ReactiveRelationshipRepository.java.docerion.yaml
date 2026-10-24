@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/main/java/io/crnk/reactive/repository/ReactiveRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: ReactiveRelationshipRepository interface
+      summary: Marker interface extending MatchedRelationshipRepository for reactive relationship repositories.

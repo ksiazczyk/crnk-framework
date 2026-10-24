@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/JsonApiResponseFilter.java
+versions:
+  - header:
+      type: source
+      title: JsonApiResponseFilter
+      summary: JAX-RS response filter that turns Crnk resources returned by custom actions into JSON API documents.

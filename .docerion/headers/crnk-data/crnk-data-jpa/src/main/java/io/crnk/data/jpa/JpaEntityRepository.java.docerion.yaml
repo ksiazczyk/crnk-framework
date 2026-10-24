@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/JpaEntityRepository.java
+versions:
+  - header:
+      type: source
+      title: JpaEntityRepository
+      summary: Exposes a JPA entity as a ResourceRepository by extending the JPA entity repository base class.

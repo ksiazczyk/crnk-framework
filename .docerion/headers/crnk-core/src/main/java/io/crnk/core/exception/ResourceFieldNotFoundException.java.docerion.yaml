@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/ResourceFieldNotFoundException.java
+versions:
+  - header:
+      type: source
+      title: ResourceFieldNotFoundException
+      summary: Exception thrown when a field within a resource was not found.

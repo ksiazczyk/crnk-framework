@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/main/java/io/crnk/gen/gradle/task/GeneratorTaskContract.java
+versions:
+  - header:
+      type: source
+      title: GeneratorTaskContract interface
+      summary: An interface shared by generator tasks that defines how a GeneratorModule is injected into a Gradle task.

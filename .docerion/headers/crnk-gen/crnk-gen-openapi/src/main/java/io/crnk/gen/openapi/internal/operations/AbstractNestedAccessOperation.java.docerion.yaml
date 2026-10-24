@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/operations/AbstractNestedAccessOperation.java
+versions:
+  - header:
+      type: test
+      title: FieldFilterTest
+      summary: JUnit test verifying that the FieldFilter parameter is generated with the expected name, location, description, and schema.

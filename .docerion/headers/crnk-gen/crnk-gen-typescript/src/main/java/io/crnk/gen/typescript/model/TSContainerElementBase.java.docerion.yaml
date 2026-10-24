@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSContainerElementBase.java
+versions:
+  - header:
+      type: source
+      title: TSContainerElementBase container element base
+      summary: Abstract base implementing container element storage and parent assignment.

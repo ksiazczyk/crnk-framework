@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/ErrorResponseTest.java
+versions:
+  - header:
+      type: test
+      title: ErrorResponseTest
+      summary: Checks that ErrorResponse fulfills the equals and hashCode contract.

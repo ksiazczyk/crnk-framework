@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/parameters/PageLimit.java
+versions:
+  - header:
+      type: source
+      title: Page limit query parameter generator
+      summary: Generates the page[limit] query parameter capping the number of returned items.

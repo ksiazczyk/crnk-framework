@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/main/java/io/crnk/reactive/internal/adapter/ReactiveManyRelationshipRepositoryAdapter.java
+versions:
+  - header:
+      type: source
+      title: MonoResult wraps a Reactor Mono as a Result
+      summary: A Result implementation that wraps a Reactor Mono, delegating mapping, error handling and subscription operations to the underlying reactive stream.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/repository/ProcessInstanceImmediateTerminatationTest.java
+versions:
+  - header:
+      type: test
+      title: ProcessInstanceImmediateTerminatationTest
+      summary: JUnit test verifying that an immediate termination process instance is created, ended, not suspended, and populated with expected values.

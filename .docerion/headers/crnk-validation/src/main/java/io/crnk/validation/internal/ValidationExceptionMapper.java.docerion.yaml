@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/main/java/io/crnk/validation/internal/ValidationExceptionMapper.java
+versions:
+  - header:
+      type: source
+      title: ValidationExceptionMapper source code
+      summary: Maps javax ValidationException to and from JSON:API error responses with a 422 status and a ValidationException type value.

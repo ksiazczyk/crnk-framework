@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/main/java/io/crnk/cdi/internal/CdiTransactionRunner.java
+versions:
+  - header:
+      type: source
+      title: CDI transaction runner
+      summary: Wraps transaction execution within a CDI/JEE container and unwraps transactional exceptions.

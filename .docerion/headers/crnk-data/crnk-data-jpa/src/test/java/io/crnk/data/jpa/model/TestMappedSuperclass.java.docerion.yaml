@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/TestMappedSuperclass.java
+versions:
+  - header:
+      type: test
+      title: TestMappedSuperclass
+      summary: Mapped superclass providing a shared string value and a related entity for subclass testing.

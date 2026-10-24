@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpStatusContext.java
+versions:
+  - header:
+      type: source
+      title: HttpStatusContext interface
+      summary: Context passed to status behavior implementations, exposing the response document and HTTP method.

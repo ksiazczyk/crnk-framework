@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/repository/JpaRepositoryFilterTest.java
+versions:
+  - header:
+      type: test
+      title: JpaRepositoryFilterTest for repository filter hooks
+      summary: Confirms that a repository filter is invoked for query spec, results, executor, tuples and query filtering.

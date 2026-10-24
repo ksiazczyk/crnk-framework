@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/suite/RepositoryAccessClientTest.java
+versions:
+  - header:
+      type: test
+      title: RepositoryAccessClientTest for repository access
+      summary: JUnit tests covering repository getters, interface access, resource creation, and HTTP adapter listener invocation.

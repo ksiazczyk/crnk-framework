@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/CrnkClientTest.java
+versions:
+  - header:
+      type: config
+      title: package.json
+      summary: npm package definition and scripts for building, linting and testing the Angular-ngrx client.

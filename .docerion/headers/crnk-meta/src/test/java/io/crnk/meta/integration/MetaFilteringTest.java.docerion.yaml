@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/integration/MetaFilteringTest.java
+versions:
+  - header:
+      type: test
+      title: MetaFilteringTest
+      summary: Integration test checking how resource filters affect the visibility of meta resources across HTTP methods.

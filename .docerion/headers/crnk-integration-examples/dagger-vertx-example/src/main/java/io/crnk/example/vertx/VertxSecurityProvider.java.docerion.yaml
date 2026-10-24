@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dagger-vertx-example/src/main/java/io/crnk/example/vertx/VertxSecurityProvider.java
+versions:
+  - header:
+      type: source
+      title: VertxSecurityProvider CRNK security integration
+      summary: Security provider that authenticates requests against the Vert.x AuthProvider and marks the authenticated user in the query context.

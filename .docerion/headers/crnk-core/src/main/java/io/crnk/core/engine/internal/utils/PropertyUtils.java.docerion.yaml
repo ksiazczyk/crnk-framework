@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/PropertyUtils.java
+versions:
+  - header:
+      type: source
+      title: PropertyUtils bean property access helper
+      summary: Provides reflection-based access to bean property values, classes and types, including support for navigating nested property paths.

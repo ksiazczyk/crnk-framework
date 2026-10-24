@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/test/crnk.operations.effects.spec.ts
+versions:
+  - header:
+      type: source
+      title: Meta primitive type
+      summary: Defines the MetaPrimitiveType resource model and its query result types.

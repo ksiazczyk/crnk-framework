@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/registry/ResourceRegistryAware.java
+versions:
+  - header:
+      type: source
+      title: ResourceRegistryAware
+      summary: An interface allowing repositories to obtain a ResourceRegistry instance via a setter.

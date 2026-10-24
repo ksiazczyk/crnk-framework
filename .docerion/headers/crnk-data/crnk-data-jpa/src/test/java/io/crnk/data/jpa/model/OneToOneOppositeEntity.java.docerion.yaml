@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/OneToOneOppositeEntity.java
+versions:
+  - header:
+      type: test
+      title: One-to-one opposite relationship entity
+      summary: A JPA test entity representing the opposite side of a lazy one-to-one relationship.

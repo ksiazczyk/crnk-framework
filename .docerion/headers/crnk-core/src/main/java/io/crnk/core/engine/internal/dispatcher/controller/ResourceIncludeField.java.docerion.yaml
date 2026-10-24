@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/ResourceIncludeField.java
+versions:
+  - header:
+      type: source
+      title: ResourceIncludeField
+      summary: Abstract base controller that validates the presence of a request document before processing.

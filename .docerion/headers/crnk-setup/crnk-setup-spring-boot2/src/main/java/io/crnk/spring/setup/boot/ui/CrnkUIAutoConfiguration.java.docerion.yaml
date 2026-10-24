@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/ui/CrnkUIAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkUIAutoConfiguration
+      summary: Spring Boot auto-configuration that registers a Crnk UIModule when one is on the classpath and none is already configured.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/CrnkMappableException.java
+versions:
+  - header:
+      type: source
+      title: CrnkMappableException
+      summary: CrnkMappableException holds error data and HTTP status to be returned to the end user.

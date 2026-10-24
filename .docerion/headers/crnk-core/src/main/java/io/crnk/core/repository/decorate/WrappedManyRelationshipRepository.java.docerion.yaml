@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/decorate/WrappedManyRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: WrappedManyRelationshipRepository decorator
+      summary: Decorator wrapping a ManyRelationshipRepository while delegating all relationship operations to the wrapped instance.

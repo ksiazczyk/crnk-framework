@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/links/SelfLinksInformation.java
+versions:
+  - header:
+      type: source
+      title: SelfLinksInformation interface
+      summary: Interface for links information exposing a self link, with a convenience string setter.

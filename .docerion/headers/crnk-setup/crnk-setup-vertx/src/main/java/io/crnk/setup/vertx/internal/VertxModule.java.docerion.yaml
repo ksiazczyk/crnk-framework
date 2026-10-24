@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-vertx/src/main/java/io/crnk/setup/vertx/internal/VertxModule.java
+versions:
+  - header:
+      type: source
+      title: VertxModule CRnK module for Vert.x
+      summary: A CRnK module class that registers the vertx module and provides its setup hook.

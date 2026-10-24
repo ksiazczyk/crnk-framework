@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/registry/ResourceRegistryImpl.java
+versions:
+  - header:
+      type: source
+      title: Resource registry implementation
+      summary: Implements the resource registry to store, cache and look up registry entries by resource class or JSON API type.

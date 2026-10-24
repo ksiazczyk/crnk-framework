@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/registry/RegistryEntryBuilder.java
+versions:
+  - header:
+      type: source
+      title: RegistryEntryBuilder
+      summary: A builder interface for constructing RegistryEntry instances from repository implementations.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/binding/crnk.binding.service.js
+versions:
+  - header:
+      type: source
+      title: NgrxPrimengBindingService
+      summary: Angular service that exposes methods to bind data tables, forms and selectors to the NGRX JSON API service.

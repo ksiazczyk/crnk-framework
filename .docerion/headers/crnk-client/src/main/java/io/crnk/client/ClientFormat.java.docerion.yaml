@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/ClientFormat.java
+versions:
+  - header:
+      type: source
+      title: ClientFormat
+      summary: Enum specifying the formats in which requests and responses are sent, such as JSON:API and plain JSON.

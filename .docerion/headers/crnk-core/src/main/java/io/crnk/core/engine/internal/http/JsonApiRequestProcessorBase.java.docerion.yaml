@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/http/JsonApiRequestProcessorBase.java
+versions:
+  - header:
+      type: source
+      title: JsonApiRequestProcessorBase
+      summary: Base class for JSON-API request processors, providing request document parsing and error response construction.

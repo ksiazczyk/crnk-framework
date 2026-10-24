@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/wildfly-example/src/main/java/io/crnk/example/wildfly/WildflyApplication.java
+versions:
+  - header:
+      type: source
+      title: WildflyApplication JAX-RS application
+      summary: A JAX-RS Application registering the CrnkFeature under the api path to enable Crnk integration.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-base/src/main/java/io/crnk/gen/base/RuntimeConfiguration.java
+versions:
+  - header:
+      type: source
+      title: RuntimeConfiguration
+      summary: Holds runtime configuration including the active configuration profile and Spring runtime settings.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSVisitorBase.java
+versions:
+  - header:
+      type: source
+      title: TSVisitorBase class
+      summary: Base visitor implementation that recursively visits model elements with default no-op behavior.

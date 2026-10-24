@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/internal/ServletRequestContext.java
+versions:
+  - header:
+      type: source
+      title: ServletRequestContext crnk HTTP request wrapper
+      summary: Wraps a servlet request and response into a crnk HTTP request context, computing request paths and base URLs.

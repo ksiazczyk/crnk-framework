@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/document/mapper/IncludePopulatedCache.java
+versions:
+  - header:
+      type: source
+      title: IncludePopulatedCache to avoid include loops
+      summary: Caches resource and field pairs that have already been populated to prevent infinite loops during include processing.

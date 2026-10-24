@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/transform/TSMetaEnumTypeTransformation.java
+versions:
+  - header:
+      type: source
+      title: TSMetaEnumTypeTransformation
+      summary: Transforms a MetaEnumType into a TypeScript enum type, wiring up its source, npm package, directory and literals during code generation.

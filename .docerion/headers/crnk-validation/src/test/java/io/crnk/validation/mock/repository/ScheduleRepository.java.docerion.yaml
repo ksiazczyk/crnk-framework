@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/mock/repository/ScheduleRepository.java
+versions:
+  - header:
+      type: test
+      title: In-memory mock repository for Schedule
+      summary: An in-memory mock repository for Schedule entities extending InMemoryResourceRepository.

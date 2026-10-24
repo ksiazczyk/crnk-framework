@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/CrnkServletTest.java
+versions:
+  - header:
+      type: test
+      title: CrnkServletTest
+      summary: A JUnit test that drives the Crnk servlet with mock HTTP requests to check collection and resource responses.

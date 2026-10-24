@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/MetaModuleConfigurer.java
+versions:
+  - header:
+      type: source
+      title: MetaModuleConfigurer interface
+      summary: Java interface that allows customizing the CRnK meta module configuration via a configure method.

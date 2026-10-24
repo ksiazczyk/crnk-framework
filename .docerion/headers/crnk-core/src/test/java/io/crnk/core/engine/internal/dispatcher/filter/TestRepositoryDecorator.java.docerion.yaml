@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/filter/TestRepositoryDecorator.java
+versions:
+  - header:
+      type: test
+      title: TestRepositoryDecorator wraps Schedule repositories
+      summary: RepositoryDecoratorFactory that wraps Schedule repositories with a decorated repository for testing.

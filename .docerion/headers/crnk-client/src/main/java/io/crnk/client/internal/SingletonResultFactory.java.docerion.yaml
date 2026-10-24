@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/SingletonResultFactory.java
+versions:
+  - header:
+      type: source
+      title: SingletonResultFactory for immediate results
+      summary: Java factory that produces immediate results and manages thread-local context for singleton responses.

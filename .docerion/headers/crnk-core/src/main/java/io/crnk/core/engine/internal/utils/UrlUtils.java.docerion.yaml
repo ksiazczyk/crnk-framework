@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/UrlUtils.java
+versions:
+  - header:
+      type: source
+      title: UrlUtils
+      summary: Manipulates URLs by adding or removing leading and trailing slashes and concatenating paths.

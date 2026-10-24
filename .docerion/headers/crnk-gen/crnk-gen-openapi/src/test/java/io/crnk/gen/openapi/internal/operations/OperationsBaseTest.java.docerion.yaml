@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/operations/OperationsBaseTest.java
+versions:
+  - header:
+      type: test
+      title: OperationsBaseTest
+      summary: Test base class that sets up a meta resource, repository and primary key.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/HttpAdapterResponse.java
+versions:
+  - header:
+      type: source
+      title: HttpAdapterResponse interface
+      summary: Declares the HttpAdapterResponse interface that exposes response status, body, and header information.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/InvalidResourceException.java
+versions:
+  - header:
+      type: source
+      title: InvalidResourceException
+      summary: InvalidResourceException signals invalid resources during initialization.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/autoconfigure/CrnkMetaAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkMetaAutoConfiguration for the Meta module
+      summary: Auto-configures the crnk Meta module, building its config, optional configurers and the server module bean.

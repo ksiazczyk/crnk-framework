@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/test/java/io/crnk/spring/cloud/sleuth/SleuthModuleTest.java
+versions:
+  - header:
+      type: test
+      title: SleuthModuleTest
+      summary: Abstract JUnit test class that verifies Sleuth span propagation and binary annotations across Crnk client and server calls.

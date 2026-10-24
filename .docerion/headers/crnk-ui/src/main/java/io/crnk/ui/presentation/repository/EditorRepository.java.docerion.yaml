@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/repository/EditorRepository.java
+versions:
+  - header:
+      type: source
+      title: EditorRepository
+      summary: CRNK resource repository that exposes EditorElement resources by delegating lookups to the PresentationManager.

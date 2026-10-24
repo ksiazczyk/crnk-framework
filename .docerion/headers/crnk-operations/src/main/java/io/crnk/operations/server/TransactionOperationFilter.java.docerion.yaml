@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/server/TransactionOperationFilter.java
+versions:
+  - header:
+      type: source
+      title: TransactionOperationFilter
+      summary: Operation filter that wraps filter execution in a transaction using the transaction runner.

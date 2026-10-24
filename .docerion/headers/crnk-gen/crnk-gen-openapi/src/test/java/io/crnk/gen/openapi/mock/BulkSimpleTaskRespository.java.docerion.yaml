@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/mock/BulkSimpleTaskRespository.java
+versions:
+  - header:
+      type: test
+      title: BulkSimpleTaskRespository
+      summary: Interface declaring a bulk repository for SimpleTask resources, used as a test fixture in OpenAPI generation tests.

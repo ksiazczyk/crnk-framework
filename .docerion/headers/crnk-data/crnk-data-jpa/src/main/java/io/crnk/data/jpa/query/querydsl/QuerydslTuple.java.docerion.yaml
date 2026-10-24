@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/querydsl/QuerydslTuple.java
+versions:
+  - header:
+      type: source
+      title: QuerydslTuple interface
+      summary: Interface combining QueryDSL's Tuple with the project's Tuple abstraction for query result tuples.

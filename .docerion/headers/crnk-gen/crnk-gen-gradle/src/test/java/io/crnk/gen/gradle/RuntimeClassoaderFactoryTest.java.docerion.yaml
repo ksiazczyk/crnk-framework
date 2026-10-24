@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/test/java/io/crnk/gen/gradle/RuntimeClassoaderFactoryTest.java
+versions:
+  - header:
+      type: test
+      title: RuntimeClassLoaderFactory Gradle test
+      summary: JUnit test verifying the runtime class loader factory isolates the caller environment and exposes bootstrap and model classes.

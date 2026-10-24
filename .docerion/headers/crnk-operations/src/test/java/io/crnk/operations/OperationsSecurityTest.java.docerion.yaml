@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationsSecurityTest.java
+versions:
+  - header:
+      type: test
+      title: Tests security filtering of operations
+      summary: Tests that resource filters can forbid or allow operations.

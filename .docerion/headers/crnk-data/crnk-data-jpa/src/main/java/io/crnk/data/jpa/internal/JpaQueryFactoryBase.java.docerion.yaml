@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/JpaQueryFactoryBase.java
+versions:
+  - header:
+      type: test
+      title: ManyToOneCrudTest
+      summary: CRUD test exercising persistence of many-to-one relationships.

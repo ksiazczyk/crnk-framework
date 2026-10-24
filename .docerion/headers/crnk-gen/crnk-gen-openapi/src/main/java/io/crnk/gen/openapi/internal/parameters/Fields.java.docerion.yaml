@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/parameters/Fields.java
+versions:
+  - header:
+      type: source
+      title: Fields query parameter generator
+      summary: Generates the fields query parameter selecting which resource attributes to include.

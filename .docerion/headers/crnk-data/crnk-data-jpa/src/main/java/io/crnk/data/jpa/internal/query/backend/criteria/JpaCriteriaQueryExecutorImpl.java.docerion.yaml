@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/backend/criteria/JpaCriteriaQueryExecutorImpl.java
+versions:
+  - header:
+      type: source
+      title: JpaCriteriaQueryExecutorImpl query executor
+      summary: Executes JPA criteria queries, computing total row counts and converting results into tuples.

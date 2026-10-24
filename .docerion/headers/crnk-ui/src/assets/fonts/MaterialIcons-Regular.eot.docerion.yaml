@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/fonts/MaterialIcons-Regular.eot
+versions:
+  - header:
+      type: asset
+      title: MaterialIcons-Regular.eot

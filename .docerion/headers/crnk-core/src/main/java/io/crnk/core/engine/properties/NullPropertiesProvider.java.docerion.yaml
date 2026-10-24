@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/properties/NullPropertiesProvider.java
+versions:
+  - header:
+      type: source
+      title: NullPropertiesProvider
+      summary: An empty properties provider implementation that always returns null for any key.

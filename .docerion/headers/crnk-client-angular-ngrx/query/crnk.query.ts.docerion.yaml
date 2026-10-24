@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/query/crnk.query.ts
+versions:
+  - header:
+      type: source
+      title: CRNK query parameter builder
+      summary: Generates CRNK query parameters for include and fields options, used to build API request URLs.

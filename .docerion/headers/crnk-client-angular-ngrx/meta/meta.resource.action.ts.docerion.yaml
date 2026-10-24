@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.resource.action.ts
+versions:
+  - header:
+      type: source
+      title: Meta repository action type enum
+      summary: Declares the MetaRepositoryActionType enum with repository and resource action kinds.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/OASErrors.java
+versions:
+  - header:
+      type: source
+      title: OpenAPIGeneratorConfig
+      summary: Configuration class holding settings for the OpenAPI generator such as output directories, template name, project metadata, and output format.

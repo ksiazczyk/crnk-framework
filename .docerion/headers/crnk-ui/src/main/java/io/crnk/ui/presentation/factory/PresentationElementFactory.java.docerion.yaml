@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/factory/PresentationElementFactory.java
+versions:
+  - header:
+      type: source
+      title: DefaultEditorFactory
+      summary: Factory creating editor presentation elements, excerpt truncated so details are uncertain.

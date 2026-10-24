@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/utils/PreconditionUtilTest.java
+versions:
+  - header:
+      type: test
+      title: PreconditionUtilTest
+      summary: Tests PreconditionUtil assertions for satisfied and unsatisfied precondition messages.

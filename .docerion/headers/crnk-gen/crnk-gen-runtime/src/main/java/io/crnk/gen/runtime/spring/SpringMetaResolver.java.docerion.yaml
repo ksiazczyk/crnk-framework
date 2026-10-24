@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/main/java/io/crnk/gen/runtime/spring/SpringMetaResolver.java
+versions:
+  - header:
+      type: source
+      title: SpringMetaResolver
+      summary: Java class that loads and invokes the SpringRunner to execute the runtime generation within a Spring context.

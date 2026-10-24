@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/MetaRelationshipRepositoryImpl.java
+versions:
+  - header:
+      type: source
+      title: MetaRelationshipRepositoryImpl
+      summary: Read-only relationship repository handling lookups and adjustments for CRNK meta elements.

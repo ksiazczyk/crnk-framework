@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-testkit/src/main/java/io/crnk/testkit/RandomWalkLinkChecker.java
+versions:
+  - header:
+      type: source
+      title: RandomWalkLinkChecker
+      summary: Performs a bounded random walk across an API endpoint by following JSON:API links to test endpoint connectivity.

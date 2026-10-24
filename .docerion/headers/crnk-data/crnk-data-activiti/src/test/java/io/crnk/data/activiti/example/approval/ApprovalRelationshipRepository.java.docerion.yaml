@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/approval/ApprovalRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: ApprovalRelationshipRepository models approval relationships
+      summary: Generic relationship repository that models the approval relationship between resources and process instances.

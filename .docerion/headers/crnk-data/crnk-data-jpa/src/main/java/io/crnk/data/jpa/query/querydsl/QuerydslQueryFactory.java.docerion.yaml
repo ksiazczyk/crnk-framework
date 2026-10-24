@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/querydsl/QuerydslQueryFactory.java
+versions:
+  - header:
+      type: source
+      title: QuerydslQueryFactory class
+      summary: Factory implementing JpaQueryFactory that builds QuerydslQuery instances and supports translation interceptors and computed attributes.

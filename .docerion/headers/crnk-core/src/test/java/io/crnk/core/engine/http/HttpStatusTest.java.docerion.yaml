@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/http/HttpStatusTest.java
+versions:
+  - header:
+      type: test
+      title: JsonApiRequestProcessorTest
+      summary: Tests JsonApiRequestProcessor content-type detection and request handling for various HTTP methods and accept headers.

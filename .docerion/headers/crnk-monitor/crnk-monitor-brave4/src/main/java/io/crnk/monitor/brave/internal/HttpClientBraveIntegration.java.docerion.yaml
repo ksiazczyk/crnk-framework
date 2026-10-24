@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/main/java/io/crnk/monitor/brave/internal/HttpClientBraveIntegration.java
+versions:
+  - header:
+      type: source
+      title: HttpClientBraveIntegration
+      summary: Integrates Brave HTTP tracing into the Apache HttpClient adapter by providing a tracing HTTP client builder.

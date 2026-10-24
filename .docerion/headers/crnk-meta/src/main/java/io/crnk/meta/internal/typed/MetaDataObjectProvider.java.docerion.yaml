@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/typed/MetaDataObjectProvider.java
+versions:
+  - header:
+      type: source
+      title: MetaDataObjectProvider
+      summary: Abstract class that creates MetaDataObject elements from Java types and wires up attribute types during initialization.

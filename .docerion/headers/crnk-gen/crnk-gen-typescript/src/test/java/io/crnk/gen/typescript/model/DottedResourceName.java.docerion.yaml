@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/model/DottedResourceName.java
+versions:
+  - header:
+      type: test
+      title: DottedResourceName test fixture
+      summary: A minimal JSON:API resource class used as a test fixture for TypeScript code generation.

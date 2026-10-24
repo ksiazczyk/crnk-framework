@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/operations/OASOperation.java
+versions:
+  - header:
+      type: config
+      title: crnk-gen-base build configuration
+      summary: Gradle build configuration for the crnk-gen-base module that applies the Java plugin and declares project dependencies.

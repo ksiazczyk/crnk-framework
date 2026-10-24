@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/resource/RawResourceFieldAccessorTest.java
+versions:
+  - header:
+      type: test
+      title: Raw Resource Field Accessor Test
+      summary: JUnit test exercising the RawResourceFieldAccessor for attributes, ids, relationships, meta and links.

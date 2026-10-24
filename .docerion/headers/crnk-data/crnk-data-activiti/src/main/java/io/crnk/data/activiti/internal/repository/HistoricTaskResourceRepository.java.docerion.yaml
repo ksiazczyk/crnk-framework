@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/internal/repository/HistoricTaskResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: HistoricTaskResourceRepository
+      summary: A repository exposing historic task instances from Activiti's history service in a read-only manner.

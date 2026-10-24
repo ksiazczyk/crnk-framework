@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/capture/AsciidocCaptureConfig.java
+versions:
+  - header:
+      type: source
+      title: AsciidocCaptureConfig
+      summary: Configuration class holding settings for the AsciiDoc capture module, including the output directory, section base depth, and optional host and port overrides.

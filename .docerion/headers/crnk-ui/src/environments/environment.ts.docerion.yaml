@@ -1,0 +1,10 @@
+format: docerion-isolated/1
+path: crnk-ui/src/environments/environment.ts
+versions:
+  - header:
+      type: source
+      title: environment.ts
+      summary: Development environment configuration exporting the production flag and frontend and backend ports.
+      relations:
+        - references /crnk-ui/src/environments/environment.prod.ts
+        - references /crnk-ui/angular-cli.json

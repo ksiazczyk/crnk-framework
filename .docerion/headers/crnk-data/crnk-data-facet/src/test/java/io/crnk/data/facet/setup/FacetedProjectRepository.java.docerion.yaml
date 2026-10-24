@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/test/java/io/crnk/data/facet/setup/FacetedProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: FacetedProjectRepository
+      summary: In-memory repository backing the FacetedProject resource in the test setup.

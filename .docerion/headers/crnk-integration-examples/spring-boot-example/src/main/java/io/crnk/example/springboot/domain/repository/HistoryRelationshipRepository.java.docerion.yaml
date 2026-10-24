@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/repository/HistoryRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: HistoryRelationshipRepository provides a generic history relationship
+      summary: A generic relationship repository that introduces a history relationship for project and task resources without touching those resources.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/MatchedRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: MatchedRelationshipRepository interface
+      summary: Interface exposing the relationship matcher used by relationship repositories.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/SingleTableBaseEntity.java
+versions:
+  - header:
+      type: source
+      title: SingleTableBaseEntity inheritance test entity
+      summary: Base entity configured for single-table inheritance, exposing an id and string value.

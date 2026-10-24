@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/PostResourceDataTest.java
+versions:
+  - header:
+      type: test
+      title: PostResourceData schema test
+      summary: Verifies that the PostResourceData schema uses a post resource reference with an optional id plus post attributes.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/test/java/io/crnk/reactive/WorkerRepositoryAdapterTest.java
+versions:
+  - header:
+      type: test
+      title: WorkerRepositoryAdapterTest
+      summary: JUnit test that verifies WorkerResourceRepositoryAdapter and WorkerRelationshipRepositoryAdapter delegate operations to the underlying adapters on an immediate scheduler.

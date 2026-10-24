@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/ResourcePatchAttributes.java
+versions:
+  - header:
+      type: source
+      title: ResourcePatchAttributes schema generator
+      summary: Generates the OpenAPI schema for the attributes object of a PATCH request, mapping patchable attributes.

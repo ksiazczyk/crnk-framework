@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/ReactiveStressTest.java
+versions:
+  - header:
+      type: test
+      title: ReactiveStressTest
+      summary: Ignored Spring Boot stress test exercising concurrent resource and relationship access under a thread pool.

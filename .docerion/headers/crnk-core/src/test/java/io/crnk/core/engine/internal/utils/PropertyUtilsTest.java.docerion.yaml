@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/utils/PropertyUtilsTest.java
+versions:
+  - header:
+      type: test
+      title: PropertyUtils test
+      summary: Tests property retrieval, class resolution and generic type resolution for beans and methods in PropertyUtils.

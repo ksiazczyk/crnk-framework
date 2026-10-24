@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/TableColumnsElement.java
+versions:
+  - header:
+      type: source
+      title: TableColumnsElement source class
+      summary: A presentation element that manages a resizable collection of TableColumnElement instances.

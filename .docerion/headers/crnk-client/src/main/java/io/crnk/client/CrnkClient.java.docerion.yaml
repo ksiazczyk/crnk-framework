@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/CrnkClient.java
+versions:
+  - header:
+      type: source
+      title: CrnkClient
+      summary: Main client class that builds proxies, manages modules, and coordinates requests with the CRNK framework.

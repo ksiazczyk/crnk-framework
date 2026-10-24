@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/test/java/io/crnk/data/facet/setup/FacetedTaskRepository.java
+versions:
+  - header:
+      type: test
+      title: FacetedTaskRepository
+      summary: In-memory repository for FacetedTask that is marked not exposed to test unexposed repositories.

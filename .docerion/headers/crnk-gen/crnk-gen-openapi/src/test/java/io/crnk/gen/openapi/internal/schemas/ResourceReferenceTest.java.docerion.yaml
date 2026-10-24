@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ResourceReferenceTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceReference schema test
+      summary: Tests that the ResourceReference schema is an ObjectSchema exposing id and type properties marked as required.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/ResourceEqualsContractTest.java
+versions:
+  - header:
+      type: test
+      title: Resource equals contract test
+      summary: Verifies the equals and hashCode contract for ResourceIdentifier and Resource using EqualsVerifier.

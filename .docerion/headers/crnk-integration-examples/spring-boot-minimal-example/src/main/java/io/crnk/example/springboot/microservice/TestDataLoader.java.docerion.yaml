@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-minimal-example/src/main/java/io/crnk/example/springboot/microservice/TestDataLoader.java
+versions:
+  - header:
+      type: source
+      title: Test data loader
+      summary: Loads a few sample Project records into the repository when the application starts.

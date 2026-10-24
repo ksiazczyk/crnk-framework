@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/MetaLookup.java
+versions:
+  - header:
+      type: source
+      title: MetaLookup interface
+      summary: Java interface declaring methods to look up meta elements by type, id, or implementation class.

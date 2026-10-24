@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/SingularValueElement.java
+versions:
+  - header:
+      type: source
+      title: SingularValueElement source class
+      summary: A presentation element holding a single value with a PathSpec attribute path and its accessors.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: .gitignore
+versions:
+  - header:
+      type: config
+      title: .gitignore
+      summary: Lists file and directory patterns that Git should ignore, including build artifacts, IDE settings, and temporary files.

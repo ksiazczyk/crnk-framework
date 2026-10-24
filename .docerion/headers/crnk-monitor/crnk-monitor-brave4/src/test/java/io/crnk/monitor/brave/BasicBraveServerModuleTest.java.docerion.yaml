@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/BasicBraveServerModuleTest.java
+versions:
+  - header:
+      type: test
+      title: BasicBraveServerModuleTest
+      summary: Tests BraveServerModule construction, naming and tracing wiring.

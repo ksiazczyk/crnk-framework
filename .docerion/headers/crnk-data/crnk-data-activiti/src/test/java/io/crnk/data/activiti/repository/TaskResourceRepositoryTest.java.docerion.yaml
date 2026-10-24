@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/repository/TaskResourceRepositoryTest.java
+versions:
+  - header:
+      type: test
+      title: TaskResourceRepositoryTest
+      summary: JUnit test for the task repository resource mapping, filtering and update behavior.

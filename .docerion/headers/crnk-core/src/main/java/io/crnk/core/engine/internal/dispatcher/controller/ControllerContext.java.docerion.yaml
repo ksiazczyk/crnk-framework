@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/ControllerContext.java
+versions:
+  - header:
+      type: source
+      title: ResourceInformationProviderContext supplies provider context
+      summary: Interface providing context such as type parser, information builder and object mapper to a ResourceInformationProvider.

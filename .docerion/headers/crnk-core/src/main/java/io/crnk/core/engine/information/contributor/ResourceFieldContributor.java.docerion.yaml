@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/contributor/ResourceFieldContributor.java
+versions:
+  - header:
+      type: source
+      title: ResourceFieldContributor
+      summary: An interface that relationship repositories implement to contribute additional relationship fields to a resource without modifying its source.

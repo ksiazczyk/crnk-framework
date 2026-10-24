@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/JaxrsModuleTest.java
+versions:
+  - header:
+      type: test
+      title: JaxrsModuleTest
+      summary: Verifies JaxrsModule registration, module name, and security provider wiring.

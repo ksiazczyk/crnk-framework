@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/test/crnk.expression.spec.ts
+versions:
+  - header:
+      type: source
+      title: Meta primary key
+      summary: Defines the MetaPrimaryKey resource model and its query result types.

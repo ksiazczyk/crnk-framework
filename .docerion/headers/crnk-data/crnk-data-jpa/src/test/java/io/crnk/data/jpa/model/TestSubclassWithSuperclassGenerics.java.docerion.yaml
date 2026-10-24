@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/TestSubclassWithSuperclassGenerics.java
+versions:
+  - header:
+      type: test
+      title: TestSubclassWithSuperclassGenerics
+      summary: Entity subclass extending a generic mapped superclass with a long primary key.

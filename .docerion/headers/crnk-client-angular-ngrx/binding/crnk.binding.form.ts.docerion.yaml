@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/binding/crnk.binding.form.ts
+versions:
+  - header:
+      type: source
+      title: CrnkBindingService for Angular bindings
+      summary: Angular service that creates table, form and selector bindings against the NGRX JSON API store.

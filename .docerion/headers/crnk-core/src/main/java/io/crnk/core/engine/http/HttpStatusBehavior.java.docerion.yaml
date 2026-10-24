@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpStatusBehavior.java
+versions:
+  - header:
+      type: source
+      title: HttpStatusBehavior interface
+      summary: Interface for computing HTTP status codes for responses, with implementations registered through a module context.

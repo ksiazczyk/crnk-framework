@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/querydsl/QuerydslTranslationInterceptor.java
+versions:
+  - header:
+      type: source
+      title: QuerydslTranslationInterceptor interface
+      summary: Interface for intercepting QueryDSL query translation, invoked with the query and its translation context.

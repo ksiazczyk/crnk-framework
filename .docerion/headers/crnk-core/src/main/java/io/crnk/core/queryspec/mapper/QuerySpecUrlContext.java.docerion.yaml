@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/QuerySpecUrlContext.java
+versions:
+  - header:
+      type: source
+      title: QuerySpecUrlContext
+      summary: Interface providing the registry, type parser, object mapper and URL builder used by query spec mapping.

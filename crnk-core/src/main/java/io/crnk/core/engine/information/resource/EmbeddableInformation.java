@@ -1,9 +1,3 @@
-// ---docerion
-// type: source
-// title: RepositoryInformation interface
-// summary: Interface holding information about the type of a repository, exposing its method access.
-// ---
-
 package io.crnk.core.engine.information.resource;
 
 import io.crnk.core.exception.InvalidResourceException;

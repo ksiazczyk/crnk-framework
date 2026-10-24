@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/src/gen/java/io/crnk/client/ngrx/gen/GeneratorExecutor.java
+versions:
+  - header:
+      type: source
+      title: GeneratorExecutor
+      summary: Java entry point that configures and runs the crnk TypeScript generator to produce the Angular ngrx client code.

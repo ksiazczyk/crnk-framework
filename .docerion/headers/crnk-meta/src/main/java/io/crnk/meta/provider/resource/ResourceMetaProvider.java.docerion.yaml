@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/provider/resource/ResourceMetaProvider.java
+versions:
+  - header:
+      type: source
+      title: ResourceMetaProvider
+      summary: Java class that provides resource metadata, wiring together partitioning, filtering and ID mapping for CRNK meta resources.

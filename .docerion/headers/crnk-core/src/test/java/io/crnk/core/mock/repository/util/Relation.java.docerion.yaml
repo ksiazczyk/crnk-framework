@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/util/Relation.java
+versions:
+  - header:
+      type: test
+      title: Relation
+      summary: Generic relation class used in tests to model a source-to-target relationship identified by a field name.

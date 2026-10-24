@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/decorate/WrappedOneManyRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: WrappedOneManyRelationshipRepository decorator
+      summary: Decorator combining one and many relationship repositories to decorate a repository implementing both interfaces.

@@ -1,8 +1,3 @@
-# ---docerion
-# type: config
-# title: Docerion graph configuration
-# summary: Scope, vocabulary and mapping rules of the documentation graph of this repository.
-# ---
 format: docerion/1
 vocab:
   node_types:

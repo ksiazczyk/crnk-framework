@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/User.java
+versions:
+  - header:
+      type: source
+      title: User JsonApiResource model with relations and meta
+      summary: JsonApiResource model with eager project and task relations plus meta and links information.

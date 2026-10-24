@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/DocumentFilter.java
+versions:
+  - header:
+      type: source
+      title: DocumentFilter
+      summary: Interface to intercept and modify incoming requests and responses at a low level.

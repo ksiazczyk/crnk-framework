@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/operations/crnk.operations.effects.ts
+versions:
+  - header:
+      type: source
+      title: Operations effects for applying pending changes
+      summary: NgRx effects class that turns pending store changes into JSON Patch HTTP requests and dispatches success or fail actions.

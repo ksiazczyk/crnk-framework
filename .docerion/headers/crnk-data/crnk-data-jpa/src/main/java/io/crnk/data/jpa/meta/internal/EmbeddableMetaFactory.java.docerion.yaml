@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/meta/internal/EmbeddableMetaFactory.java
+versions:
+  - header:
+      type: source
+      title: EmbeddableMetaFactory
+      summary: Creates the meta model for a JPA Embeddable type, wiring up its attributes and super type relationships.

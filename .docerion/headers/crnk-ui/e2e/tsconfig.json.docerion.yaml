@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/e2e/tsconfig.json
+versions:
+  - header:
+      type: config
+      title: TypeScript configuration for e2e tests
+      summary: TypeScript compiler options for building the end-to-end tests.

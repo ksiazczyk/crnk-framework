@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/rxjs-operators.ts
+versions:
+  - header:
+      type: source
+      title: RxJS operator imports
+      summary: Imports commonly used RxJS operators to extend the Observable prototype for the Angular ngrx client.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/HeadersTest.java
+versions:
+  - header:
+      type: test
+      title: CrnkClientTest
+      summary: Test verifying object mapper configuration and repository access on the CrnkClient.

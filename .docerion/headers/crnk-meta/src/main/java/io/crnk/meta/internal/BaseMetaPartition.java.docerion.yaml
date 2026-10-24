@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/BaseMetaPartition.java
+versions:
+  - header:
+      type: source
+      title: MetaDataObjectProvider abstract class
+      summary: Abstract class providing metadata object access for CRNK meta resources while implementing the MetaFilter interface.

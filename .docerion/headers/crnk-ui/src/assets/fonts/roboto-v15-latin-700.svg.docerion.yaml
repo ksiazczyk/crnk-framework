@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/fonts/roboto-v15-latin-700.svg
+versions:
+  - header:
+      type: source
+      title: Common theme styles
+      summary: SCSS partial defining common styling for jQuery UI widgets, including colors, fonts, borders, states and corner radii.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/TaskSubtypeRepository.java
+versions:
+  - header:
+      type: source
+      title: TaskSubtypeRepository mock implementation
+      summary: Mock repository that filters TaskSubType entities from an underlying TaskRepository.

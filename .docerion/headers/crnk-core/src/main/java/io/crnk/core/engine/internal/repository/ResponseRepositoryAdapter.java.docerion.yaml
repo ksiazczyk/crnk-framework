@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/repository/ResponseRepositoryAdapter.java
+versions:
+  - header:
+      type: source
+      title: ResponseRepositoryAdapter abstract adapter
+      summary: Abstract adapter providing a common layer between controllers and repositories with filtering and response handling.

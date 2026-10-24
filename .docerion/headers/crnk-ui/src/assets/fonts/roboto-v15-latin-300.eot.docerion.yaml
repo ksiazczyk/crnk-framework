@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/fonts/roboto-v15-latin-300.eot
+versions:
+  - header:
+      type: asset
+      title: roboto-v15-latin-300.eot

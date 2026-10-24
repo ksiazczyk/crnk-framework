@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaPrimitiveType.java
+versions:
+  - header:
+      type: source
+      title: MetaPrimitiveType primitive type meta model
+      summary: Declares the MetaPrimitiveType meta model class with constants for base primitive type identifiers.

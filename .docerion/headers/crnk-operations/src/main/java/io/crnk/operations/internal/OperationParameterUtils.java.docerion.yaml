@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/internal/OperationParameterUtils.java
+versions:
+  - header:
+      type: source
+      title: Utility for parsing request paths and query parameters
+      summary: Parses request URLs into a path and a map of decoded query parameters, wrapping failures in a common exception handler.

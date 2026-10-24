@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/ResourceFieldAccessTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceFieldAccessTest
+      summary: Tests the equals contract and the and operation of the ResourceFieldAccess class using EqualsVerifier and JUnit assertions.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/criteria/JoinedTableInheritanceCriteriaTest.java
+versions:
+  - header:
+      type: test
+      title: JoinedTableInheritanceCriteriaTest for joined-table inheritance
+      summary: Tests JPA criteria queries against entities mapped with joined-table inheritance.

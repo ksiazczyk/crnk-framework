@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.enum.literal.ts
+versions:
+  - header:
+      type: source
+      title: Meta enum literal model and query path
+      summary: Meta model and query path for an enum literal resource in the CRNK meta schema.

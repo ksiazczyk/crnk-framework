@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/GraphUtilsTest.java
+versions:
+  - header:
+      type: source
+      title: Operations module
+      summary: CRnK module that applies a set of operations, manages filters, ordering strategies and response handling.

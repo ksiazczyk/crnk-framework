@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/SampleCrnkFilter.java
+versions:
+  - header:
+      type: source
+      title: SampleCrnkFilter
+      summary: A sample servlet filter extending CrnkFilter that overrides initCrnk for user configuration.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/internal/typed/TypedQuerySpec.java
+versions:
+  - header:
+      type: source
+      title: TypedQuerySpec typed query spec builder
+      summary: Typed query spec builder offering fluent sort, filter, include and field methods that bind results back to the base path.

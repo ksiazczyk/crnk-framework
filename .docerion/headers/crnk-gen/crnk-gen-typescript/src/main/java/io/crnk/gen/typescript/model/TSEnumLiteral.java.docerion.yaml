@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSEnumLiteral.java
+versions:
+  - header:
+      type: source
+      title: TSEnumLiteral enum literal model
+      summary: Class holding a single enum literal value in the TypeScript model.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/mock/repository/TestConstraintViolation.java
+versions:
+  - header:
+      type: test
+      title: Stub ConstraintViolation for tests
+      summary: A stub ConstraintViolation implementation used to simulate validation failures in tests.

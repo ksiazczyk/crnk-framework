@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/AnyResourceFieldAccessor.java
+versions:
+  - header:
+      type: source
+      title: RelationshipRepositoryInformation interface
+      summary: Interface holding information about the type of a relationship repository, exposing its matcher.

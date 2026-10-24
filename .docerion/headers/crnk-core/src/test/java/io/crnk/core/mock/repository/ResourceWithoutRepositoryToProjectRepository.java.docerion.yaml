@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/ResourceWithoutRepositoryToProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: ResourceWithoutRepositoryToProjectRepository
+      summary: A relationship repository linking resources without their own repository to projects.

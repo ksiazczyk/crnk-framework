@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/main/java/io/crnk/validation/ValidationModule.java
+versions:
+  - header:
+      type: source
+      title: ValidationModule
+      summary: A CRNK module that configures bean validation by registering exception mappers and an optional repository filter for resource validation.

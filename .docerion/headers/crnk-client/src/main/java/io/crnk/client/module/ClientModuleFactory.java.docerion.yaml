@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/module/ClientModuleFactory.java
+versions:
+  - header:
+      type: source
+      title: ClientModuleFactory
+      summary: An interface used by CrnkClient.findModules and ServiceLoader to automatically detect client modules.

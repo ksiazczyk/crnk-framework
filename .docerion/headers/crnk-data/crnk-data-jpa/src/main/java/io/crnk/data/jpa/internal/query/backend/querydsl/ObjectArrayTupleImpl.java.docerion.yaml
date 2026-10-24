@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/backend/querydsl/ObjectArrayTupleImpl.java
+versions:
+  - header:
+      type: source
+      title: CriteriaTupleImpl criteria query tuple
+      summary: Implements the Tuple interface for the JPA criteria query backend, exposing selected columns by alias or index.

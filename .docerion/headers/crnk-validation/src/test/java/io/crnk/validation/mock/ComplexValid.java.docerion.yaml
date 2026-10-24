@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/mock/ComplexValid.java
+versions:
+  - header:
+      type: test
+      title: ComplexValid constraint annotation
+      summary: Defines a Bean Validation constraint annotation that delegates validation to ComplexValidator.

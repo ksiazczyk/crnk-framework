@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/LabelElement.java
+versions:
+  - header:
+      type: source
+      title: LabelElement
+      summary: A plain text label element carrying label attributes and a viewer id.

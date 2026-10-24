@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/criteria/JpaCriteriaQueryExecutor.java
+versions:
+  - header:
+      type: source
+      title: JpaCriteriaQueryExecutor interface
+      summary: Interface for executing a JPA criteria query, exposing result tuples and the underlying criteria query.

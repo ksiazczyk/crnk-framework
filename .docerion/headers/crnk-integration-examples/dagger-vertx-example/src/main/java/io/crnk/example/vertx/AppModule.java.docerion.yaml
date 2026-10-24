@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dagger-vertx-example/src/main/java/io/crnk/example/vertx/AppModule.java
+versions:
+  - header:
+      type: source
+      title: AppModule Dagger dependency module
+      summary: Dagger module that provides the project repository, home and security modules, and the Vert.x authentication and security providers.

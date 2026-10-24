@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/http/HttpHeaderTest.java
+versions:
+  - header:
+      type: test
+      title: RepositoryFilterTest
+      summary: Tests repository-level filtering behavior using mock repositories, query specs, and request specs across scenarios.

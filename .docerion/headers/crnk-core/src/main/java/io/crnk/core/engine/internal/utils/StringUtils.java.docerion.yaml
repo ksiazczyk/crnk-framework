@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/StringUtils.java
+versions:
+  - header:
+      type: source
+      title: StringUtils
+      summary: Provides string helpers for joining, blank checks, empty-to-null conversion and name capitalization.

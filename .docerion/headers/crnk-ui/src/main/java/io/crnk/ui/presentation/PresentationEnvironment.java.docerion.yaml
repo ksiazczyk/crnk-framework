@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/PresentationEnvironment.java
+versions:
+  - header:
+      type: source
+      title: PresentationEnvironment class
+      summary: Holds mutable state for a presentation context, including the meta element, type, attribute path, editability, and references to the manager and service.

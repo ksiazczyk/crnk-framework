@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/types/ProjectData.java
+versions:
+  - header:
+      type: source
+      title: ProjectData model class
+      summary: A Java data model class defining a project entity with fields for data, keywords, custom data, due date, and an image, along with their accessors.

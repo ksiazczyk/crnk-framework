@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-base/src/main/java/io/crnk/gen/base/GeneratorModule.java
+versions:
+  - header:
+      type: source
+      title: GeneratorModule
+      summary: Interface defining the contract for generator modules that produce code from metadata.

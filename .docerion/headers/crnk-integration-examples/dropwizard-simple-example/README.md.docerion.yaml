@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dropwizard-simple-example/README.md
+versions:
+  - header:
+      type: readme
+      title: dropwizard-simple-example
+      summary: README explaining how to run the Dropwizard example with Gradle and where the service is available.

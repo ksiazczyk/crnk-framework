@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/internal/JaxrsModule.java
+versions:
+  - header:
+      type: source
+      title: JAX-RS module building repository actions from annotations
+      summary: A JAX-RS module that registers an exception mapper and security provider and derives repository actions from annotated methods.

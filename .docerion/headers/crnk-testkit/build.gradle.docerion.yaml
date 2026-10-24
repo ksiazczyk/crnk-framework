@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-testkit/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration for the crnk-testkit module, declaring compile and test dependencies on crnk-core, crnk-client, crnk-test, and crnk-home projects.

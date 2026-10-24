@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/operations/NestedPost.java
+versions:
+  - header:
+      type: source
+      title: NestedPost
+      summary: Nested post operation that creates a relationship to a related resource and documents the OpenAPI path.

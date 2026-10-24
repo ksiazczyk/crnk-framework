@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/pagingspec/PagingSpecUrlBuilderTest.java
+versions:
+  - header:
+      type: test
+      title: PagingSpecUrlBuilderTest
+      summary: A JUnit test verifying URL building for paging spec self and related links.

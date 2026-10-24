@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/model/VoteEntity.java
+versions:
+  - header:
+      type: test
+      title: VoteEntity JPA entity
+      summary: A JPA entity representing a vote, storing a generated id and a number of stars.

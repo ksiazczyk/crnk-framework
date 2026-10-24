@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/mock/ComplexValidator.java
+versions:
+  - header:
+      type: test
+      title: ComplexValidator for the ComplexValid constraint
+      summary: Implements the ConstraintValidator for ComplexValid, rejecting Project and Task objects named invalid.

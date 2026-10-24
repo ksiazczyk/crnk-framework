@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-java/src/test/resources/UserEntity.java
+versions:
+  - header:
+      type: test
+      title: UserEntity test fixture
+      summary: A JSON:API resource and JPA entity fixture that relates to an address and a set of projects.

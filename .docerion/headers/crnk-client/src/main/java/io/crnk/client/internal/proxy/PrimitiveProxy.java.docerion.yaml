@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/proxy/PrimitiveProxy.java
+versions:
+  - header:
+      type: source
+      title: PrimitiveProxy interface
+      summary: Marker interface for primitive proxies in the client proxy package.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSSource.java
+versions:
+  - header:
+      type: source
+      title: TSSource class
+      summary: Class modeling a TypeScript source file with imports, exports and package metadata.

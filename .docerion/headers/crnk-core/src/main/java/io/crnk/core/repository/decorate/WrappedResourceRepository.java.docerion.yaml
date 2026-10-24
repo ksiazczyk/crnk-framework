@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/decorate/WrappedResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: WrappedResourceRepository decorator
+      summary: Wraps another resource repository so the wrapper remains a repository and is treated as such by the framework.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/README.md
+versions:
+  - header:
+      type: config
+      title: Gradle settings for project modules
+      summary: Declares the subprojects and modules included in the Gradle build for the crnk framework.

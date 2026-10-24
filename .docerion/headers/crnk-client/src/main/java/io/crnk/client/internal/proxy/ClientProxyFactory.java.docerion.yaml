@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/proxy/ClientProxyFactory.java
+versions:
+  - header:
+      type: source
+      title: ClientProxyFactory interface
+      summary: Interface used to create stubs for resources, collections and interfaces in the CRNK client proxy layer.

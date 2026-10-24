@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/links/LinkParams.java
+versions:
+  - header:
+      type: source
+      title: LinkParams marker interface
+      summary: Marker interface for link parameters attached to a link.

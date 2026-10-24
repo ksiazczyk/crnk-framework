@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/webapp/WEB-INF/web.xml
+versions:
+  - header:
+      type: config
+      title: web.xml
+      summary: A Java web application deployment descriptor that configures the Crnk web application and sets its display name.

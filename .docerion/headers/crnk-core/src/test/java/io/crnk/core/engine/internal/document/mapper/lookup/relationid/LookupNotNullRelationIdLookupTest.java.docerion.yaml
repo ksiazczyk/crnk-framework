@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/lookup/relationid/LookupNotNullRelationIdLookupTest.java
+versions:
+  - header:
+      type: source
+      title: JsonApiId annotation for resource identifier field
+      summary: Annotation defining a field used as the identifier of a resource, requiring Serializable and a parseable value.

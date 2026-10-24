@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/test/java/io/crnk/reactive/model/ReactiveTaskToProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: ReactiveTaskToProjectRepository
+      summary: A test repository managing the one-to-many relationship between reactive tasks and their project.

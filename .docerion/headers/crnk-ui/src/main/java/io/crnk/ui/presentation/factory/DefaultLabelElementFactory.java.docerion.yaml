@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/factory/DefaultLabelElementFactory.java
+versions:
+  - header:
+      type: source
+      title: TableColumnsElement
+      summary: Container managing a collection of table columns with add, remove, id lookup and resize support.

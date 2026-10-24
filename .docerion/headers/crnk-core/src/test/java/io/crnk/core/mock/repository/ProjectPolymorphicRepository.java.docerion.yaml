@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/ProjectPolymorphicRepository.java
+versions:
+  - header:
+      type: test
+      title: ProjectPolymorphicRepository
+      summary: A mock in-memory repository for polymorphic project resources used in tests.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/model/TSWriterTest.java
+versions:
+  - header:
+      type: test
+      title: TSWriterTest
+      summary: JUnit tests verifying TypeScript code generation for arrays, classes, enums and index signatures.

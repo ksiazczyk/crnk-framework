@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/query/QueryAdapterBuilder.java
+versions:
+  - header:
+      type: source
+      title: QueryAdapterBuilder
+      summary: Interface that builds query adapters from parameters, producing either a queryParams or querySpec adapter.

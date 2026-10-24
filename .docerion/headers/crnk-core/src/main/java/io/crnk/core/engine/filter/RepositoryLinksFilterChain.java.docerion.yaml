@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/RepositoryLinksFilterChain.java
+versions:
+  - header:
+      type: source
+      title: RepositoryLinksFilterChain
+      summary: Interface managing the chain of repository filters to resolve links information.

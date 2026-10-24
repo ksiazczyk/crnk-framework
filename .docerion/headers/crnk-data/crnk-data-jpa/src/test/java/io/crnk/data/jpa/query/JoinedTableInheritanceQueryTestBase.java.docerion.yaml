@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/JoinedTableInheritanceQueryTestBase.java
+versions:
+  - header:
+      type: test
+      title: Joined table inheritance query test base
+      summary: Abstract base class testing joined table inheritance queries.

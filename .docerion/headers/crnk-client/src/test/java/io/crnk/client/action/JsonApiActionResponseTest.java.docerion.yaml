@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/action/JsonApiActionResponseTest.java
+versions:
+  - header:
+      type: test
+      title: JsonApiActionResponseTest
+      summary: JUnit test verifying JSON API action responses, including repository actions and resource results returned in JSON API format.

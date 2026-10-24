@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/app/app.module.ts
+versions:
+  - header:
+      type: source
+      title: Application module
+      summary: Angular module that declares components, imports libraries, and configures providers and routing.

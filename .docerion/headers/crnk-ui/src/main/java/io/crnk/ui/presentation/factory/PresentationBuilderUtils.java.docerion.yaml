@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/factory/PresentationBuilderUtils.java
+versions:
+  - header:
+      type: source
+      title: DataTableElement
+      summary: Presentation element building a data table with pagination, columns and editability, excerpt truncated.

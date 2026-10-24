@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/ResourceIdNotFoundException.java
+versions:
+  - header:
+      type: source
+      title: ResourceIdNotFoundException
+      summary: A resource exception thrown when a class does not contain a field annotated with JsonApiId.

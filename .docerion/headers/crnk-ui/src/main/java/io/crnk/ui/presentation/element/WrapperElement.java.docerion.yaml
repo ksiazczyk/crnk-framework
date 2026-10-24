@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/WrapperElement.java
+versions:
+  - header:
+      type: source
+      title: WrapperElement source class
+      summary: A wrapper element that holds a nested PresentationElement component.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/document/DocumentTest.java
+versions:
+  - header:
+      type: test
+      title: DocumentTest for the Document class
+      summary: Tests the Document class equals contract, collection data handling, and JSON serialization of the jsonapi server info field.

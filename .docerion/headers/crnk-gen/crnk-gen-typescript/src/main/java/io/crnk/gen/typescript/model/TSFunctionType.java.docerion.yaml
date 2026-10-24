@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSFunctionType.java
+versions:
+  - header:
+      type: source
+      title: TSFunctionType enum
+      summary: "Enum listing the kinds of TypeScript function types: default, getter and setter."

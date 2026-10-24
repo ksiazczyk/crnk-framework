@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/BadRequestException.java
+versions:
+  - header:
+      type: source
+      title: BadRequestException
+      summary: BadRequestException maps HTTP 400 responses to end users with a BAD_REQUEST title.

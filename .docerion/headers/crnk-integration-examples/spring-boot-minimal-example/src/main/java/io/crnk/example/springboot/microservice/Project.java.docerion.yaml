@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-minimal-example/src/main/java/io/crnk/example/springboot/microservice/Project.java
+versions:
+  - header:
+      type: source
+      title: Project JSON:API resource model
+      summary: Data model for a Project resource with an id and name, annotated for JSON:API serialization.

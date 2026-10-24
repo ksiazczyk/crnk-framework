@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/typed/TypedMetaPartitionBase.java
+versions:
+  - header:
+      type: source
+      title: TypedMetaPartitionBase
+      summary: Abstract base for meta partitions that registers typed element factories and dispatches element allocation.

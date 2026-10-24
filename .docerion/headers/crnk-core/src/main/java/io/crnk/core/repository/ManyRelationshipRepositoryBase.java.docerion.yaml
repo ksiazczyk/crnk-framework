@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/ManyRelationshipRepositoryBase.java
+versions:
+  - header:
+      type: source
+      title: ManyRelationshipRepositoryBase
+      summary: Read-only base implementation that rejects relation updates.

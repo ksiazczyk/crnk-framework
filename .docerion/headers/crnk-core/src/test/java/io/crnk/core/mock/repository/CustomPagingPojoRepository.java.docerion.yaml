@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/CustomPagingPojoRepository.java
+versions:
+  - header:
+      type: test
+      title: Custom paging Pojo repository
+      summary: In-memory repository for CustomPagingPojo used to exercise custom paging behavior.

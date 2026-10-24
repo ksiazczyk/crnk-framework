@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/contributor/ResourceFieldContributorContext.java
+versions:
+  - header:
+      type: source
+      title: ResourceFieldContributorContext
+      summary: An interface providing the context for a resource field contributor, exposing the resource information and the information builder.

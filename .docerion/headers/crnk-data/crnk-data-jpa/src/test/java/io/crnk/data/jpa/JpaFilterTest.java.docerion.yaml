@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/JpaFilterTest.java
+versions:
+  - header:
+      type: test
+      title: JPA filter test
+      summary: Verifies that the JPA criteria repository filter builds a criteria query for a repository call.

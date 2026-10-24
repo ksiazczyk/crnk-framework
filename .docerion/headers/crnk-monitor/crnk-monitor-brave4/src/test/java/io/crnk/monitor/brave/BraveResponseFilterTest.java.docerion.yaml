@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/BraveResponseFilterTest.java
+versions:
+  - header:
+      type: test
+      title: BraveResponseFilterTest
+      summary: Tests the BraveRepositoryFilter status code annotation behavior, currently ignored due to Brave final class changes.

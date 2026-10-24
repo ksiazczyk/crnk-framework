@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/test/java/io/crnk/spring/app/model/PersonEntity.java
+versions:
+  - header:
+      type: test
+      title: PersonEntity test fixture for crnk setup
+      summary: A JPA entity class used as a test fixture in the crnk Spring Boot setup, defining a person with id, name and birthYear fields.

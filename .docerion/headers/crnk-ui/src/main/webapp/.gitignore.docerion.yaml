@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/webapp/.gitignore
+versions:
+  - header:
+      type: config
+      title: .gitignore
+      summary: Ignores generated and static assets such as JavaScript, HTML, CSS, images and fonts from version control.

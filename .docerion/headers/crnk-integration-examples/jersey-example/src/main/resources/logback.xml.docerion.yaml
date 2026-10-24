@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/jersey-example/src/main/resources/logback.xml
+versions:
+  - header:
+      type: config
+      title: Logback logging configuration
+      summary: Logback logging configuration that routes WARN-level messages to the console using a formatted timestamp, level, thread and logger pattern.

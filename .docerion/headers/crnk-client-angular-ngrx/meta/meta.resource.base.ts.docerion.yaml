@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.resource.base.ts
+versions:
+  - header:
+      type: source
+      title: Meta resource action definition
+      summary: Defines the MetaResourceAction interface, its result types, QMetaResourceAction path class and a factory for empty resource action resources.

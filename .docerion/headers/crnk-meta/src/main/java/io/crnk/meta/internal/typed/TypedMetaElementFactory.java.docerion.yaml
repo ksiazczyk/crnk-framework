@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/typed/TypedMetaElementFactory.java
+versions:
+  - header:
+      type: source
+      title: TypedMetaElementFactory
+      summary: Interface defining factory methods to accept, initialize and create meta elements for a given Java type.

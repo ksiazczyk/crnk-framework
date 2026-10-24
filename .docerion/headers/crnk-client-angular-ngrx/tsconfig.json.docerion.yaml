@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/tsconfig.json
+versions:
+  - header:
+      type: config
+      title: TypeScript compiler configuration
+      summary: Configures TypeScript compiler options such as decorators, strict null checks, and module resolution for the module.

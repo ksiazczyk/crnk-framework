@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/backend/querydsl/QuerydslUtils.java
+versions:
+  - header:
+      type: source
+      title: QuerydslUtils querydsl query helpers
+      summary: Provides helper methods for accessing Querydsl Q classes, entity paths and join type conversion.

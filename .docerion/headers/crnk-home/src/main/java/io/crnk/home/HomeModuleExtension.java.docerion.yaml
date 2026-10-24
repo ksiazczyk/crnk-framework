@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-home/src/main/java/io/crnk/home/HomeModuleExtension.java
+versions:
+  - header:
+      type: source
+      title: HomeModuleExtension for customizing trigger paths
+      summary: Extension of HomeModule that lets callers customize which request paths the home module should trigger.

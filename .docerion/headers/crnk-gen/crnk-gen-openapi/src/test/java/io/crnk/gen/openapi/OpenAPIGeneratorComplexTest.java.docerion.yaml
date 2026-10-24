@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/OpenAPIGeneratorComplexTest.java
+versions:
+  - header:
+      type: test
+      title: OpenAPIGeneratorComplexTest
+      summary: JUnit test that generates an OpenAPI document from a complex Crnk module and compares the output against a gold reference file.

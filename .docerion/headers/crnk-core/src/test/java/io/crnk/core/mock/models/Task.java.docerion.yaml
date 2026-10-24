@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/Task.java
+versions:
+  - header:
+      type: source
+      title: Task JsonApiResource model with relations and fields
+      summary: Comprehensive JsonApiResource model exercising many annotations, relations and field behaviors.

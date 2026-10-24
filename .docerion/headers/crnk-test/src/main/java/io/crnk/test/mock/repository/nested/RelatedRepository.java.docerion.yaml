@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/nested/RelatedRepository.java
+versions:
+  - header:
+      type: source
+      title: RelatedRepository
+      summary: In-memory mock repository that supplies NestedRelatedResource resources used as nested relationship targets.

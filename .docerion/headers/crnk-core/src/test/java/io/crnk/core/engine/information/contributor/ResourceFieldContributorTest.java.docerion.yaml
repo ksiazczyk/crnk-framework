@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/information/contributor/ResourceFieldContributorTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceFieldContributor test
+      summary: JUnit test that verifies the ResourceFieldContributor adds contributed fields to resource information and supports inclusion on request.

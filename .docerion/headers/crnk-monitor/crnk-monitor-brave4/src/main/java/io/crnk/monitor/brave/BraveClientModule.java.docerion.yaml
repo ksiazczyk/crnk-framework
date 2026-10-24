@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/main/java/io/crnk/monitor/brave/BraveClientModule.java
+versions:
+  - header:
+      type: source
+      title: BraveClientModule traces crnk-client requests with brave HTTP tracing
+      summary: A crnk module that traces all client requests by wiring brave HTTP tracing into OkHttp and Apache HttpClient adapters.

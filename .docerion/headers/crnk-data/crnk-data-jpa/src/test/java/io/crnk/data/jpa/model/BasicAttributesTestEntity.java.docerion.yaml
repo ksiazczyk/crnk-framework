@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/BasicAttributesTestEntity.java
+versions:
+  - header:
+      type: test
+      title: BasicAttributesTestEntity
+      summary: JPA entity holding basic attribute types such as long, boolean, enum and offset datetime for test coverage.

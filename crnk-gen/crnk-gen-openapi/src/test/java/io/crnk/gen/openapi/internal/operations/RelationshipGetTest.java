@@ -1,9 +1,3 @@
-// ---docerion
-// type: test
-// title: RelationshipGetTest
-// summary: Tests the RelationshipGet operation type, enablement, description, path and responses.
-// ---
-
 package io.crnk.gen.openapi.internal.operations;
 
 import io.crnk.gen.openapi.internal.OperationType;

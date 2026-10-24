@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpResponse.java
+versions:
+  - header:
+      type: source
+      title: HttpResponse
+      summary: Class holding the HTTP response status code, headers and body with helpers for setting content type.

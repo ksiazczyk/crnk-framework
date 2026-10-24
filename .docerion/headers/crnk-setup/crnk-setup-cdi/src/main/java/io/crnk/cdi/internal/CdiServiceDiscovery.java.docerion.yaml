@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/main/java/io/crnk/cdi/internal/CdiServiceDiscovery.java
+versions:
+  - header:
+      type: source
+      title: CDI-based service discovery implementation
+      summary: Implements CDI-based service discovery by using a BeanManager to resolve beans by type or annotation.

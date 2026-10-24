@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpRequestContextProvider.java
+versions:
+  - header:
+      type: source
+      title: HttpRequestContextProvider
+      summary: Provides and manages the thread-local HTTP request context and its lifecycle across traditional and reactive settings.

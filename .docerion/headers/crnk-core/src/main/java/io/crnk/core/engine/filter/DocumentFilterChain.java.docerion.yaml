@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/DocumentFilterChain.java
+versions:
+  - header:
+      type: source
+      title: DocumentFilterChain
+      summary: Interface managing the chain of filters and their application to a request.

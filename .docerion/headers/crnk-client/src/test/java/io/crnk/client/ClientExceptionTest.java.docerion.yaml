@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/ClientExceptionTest.java
+versions:
+  - header:
+      type: config
+      title: Karma test configuration
+      summary: Karma configuration that runs Jasmine unit tests with karma-typescript for the Angular client.

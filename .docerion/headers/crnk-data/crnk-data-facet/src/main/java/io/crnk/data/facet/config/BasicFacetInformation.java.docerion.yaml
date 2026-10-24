@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/config/BasicFacetInformation.java
+versions:
+  - header:
+      type: source
+      title: BasicFacetInformation
+      summary: BasicFacetInformation extends FacetInformation to associate a facet with a query PathSpec.

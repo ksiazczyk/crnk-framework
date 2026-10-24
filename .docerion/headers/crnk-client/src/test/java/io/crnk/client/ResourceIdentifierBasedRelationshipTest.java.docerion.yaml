@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/ResourceIdentifierBasedRelationshipTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceIdentifierBasedRelationshipTest
+      summary: JUnit test verifying that ResourceIdentifier with @JsonRelationId carries both type information and id for one and many relationships.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/main/java/io/crnk/format/plainjson/internal/PlainJsonDocumentSerializer.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonDocumentSerializer
+      summary: Jackson serializer that writes a PlainJsonDocument back to plain JSON, handling data, included resources, errors and jsonapi fields.

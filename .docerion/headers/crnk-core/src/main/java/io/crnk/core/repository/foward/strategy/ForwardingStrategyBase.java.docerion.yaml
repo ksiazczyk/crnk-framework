@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/foward/strategy/ForwardingStrategyBase.java
+versions:
+  - header:
+      type: source
+      title: ForwardingStrategyBase
+      summary: Base class providing context initialization and collection creation helpers for forwarding strategies.

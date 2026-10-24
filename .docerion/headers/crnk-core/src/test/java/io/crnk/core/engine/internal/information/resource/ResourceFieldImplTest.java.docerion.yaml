@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/information/resource/ResourceFieldImplTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceFieldImplTest
+      summary: JUnit test that verifies the toString output of ResourceFieldImpl using Mockito-mocked ResourceInformation.

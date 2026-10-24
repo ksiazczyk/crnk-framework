@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-microservice-example/src/test/java/io/crnk/example/springboot/simple/MicroServiceApplicationTest.java
+versions:
+  - header:
+      type: test
+      title: MicroServiceApplicationTest
+      summary: A JUnit test that starts the project and task microservices and verifies remote resource inclusion, link exposure, and random-walk link checking.

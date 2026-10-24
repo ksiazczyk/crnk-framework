@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/pagingspec/PagingSpecUrlBuilder.java
+versions:
+  - header:
+      type: source
+      title: PagingSpecUrlBuilder paging URL builder
+      summary: Java class building paging URLs from a query adapter using the module registry URL builder.

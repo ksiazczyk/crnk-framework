@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/fonts/roboto-v15-latin-regular.svg
+versions:
+  - header:
+      type: asset
+      title: Roboto Latin regular font
+      summary: SVG font file defining the Roboto Latin regular typeface with glyph outlines and metrics.

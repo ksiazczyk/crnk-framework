@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/FacetModule.java
+versions:
+  - header:
+      type: source
+      title: FacetModule
+      summary: Main module class that sets up the facet repository, collects resource information, and initializes facet providers during module setup.

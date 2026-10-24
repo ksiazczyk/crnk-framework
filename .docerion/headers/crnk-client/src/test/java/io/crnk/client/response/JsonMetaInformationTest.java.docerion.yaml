@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/response/JsonMetaInformationTest.java
+versions:
+  - header:
+      type: test
+      title: JsonMetaInformationTest
+      summary: JUnit test covering JsonMetaInformation, verifying node conversion, parsing into model classes, interface proxies, and parse error handling.

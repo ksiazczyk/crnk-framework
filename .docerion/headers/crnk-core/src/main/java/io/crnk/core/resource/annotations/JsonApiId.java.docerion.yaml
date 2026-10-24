@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/JsonApiId.java
+versions:
+  - header:
+      type: source
+      title: JsonApiId
+      summary: Java annotation that marks a field as the identifier of a resource, requiring a Serializable and parseable value.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/core/CrnkBootConfigurer.java
+versions:
+  - header:
+      type: source
+      title: CrnkBootConfigurer
+      summary: Java interface allowing customizers to configure a CrnkBoot instance during Spring Boot application startup.

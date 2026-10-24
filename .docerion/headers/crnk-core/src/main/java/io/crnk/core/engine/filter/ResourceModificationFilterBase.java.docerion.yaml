@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/ResourceModificationFilterBase.java
+versions:
+  - header:
+      type: source
+      title: ResourceModificationFilterBase class
+      summary: Base class for ResourceModificationFilter that passes through attribute and relationship values unchanged.

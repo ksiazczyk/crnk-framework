@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/test/java/io/crnk/data/facet/AuthorizedFacetTest.java
+versions:
+  - header:
+      type: test
+      title: AuthorizedFacetTest
+      summary: JUnit test verifying that a resource filter can authorize or forbid facet results based on the configured FilterBehavior.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/binding/index.ts
+versions:
+  - header:
+      type: source
+      title: CRNK binding barrel exports
+      summary: Re-exports all CRNK binding modules through a single barrel entry point for the binding package.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/repository/RepositoryAdapterUtils.java
+versions:
+  - header:
+      type: source
+      title: RepositoryAdapterUtils for enriching link information
+      summary: Utility methods that enrich link information, including paging links, for repository responses.

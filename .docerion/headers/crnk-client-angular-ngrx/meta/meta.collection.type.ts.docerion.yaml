@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.collection.type.ts
+versions:
+  - header:
+      type: source
+      title: Meta collection type model and query path
+      summary: Meta model and query path for a collection type resource in the CRNK meta schema.

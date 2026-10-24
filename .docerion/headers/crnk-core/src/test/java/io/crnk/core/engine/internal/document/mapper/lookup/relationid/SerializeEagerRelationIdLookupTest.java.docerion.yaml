@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/lookup/relationid/SerializeEagerRelationIdLookupTest.java
+versions:
+  - header:
+      type: test
+      title: SerializeEagerRelationIdLookupTest for eager serialization
+      summary: Test covering eager serialization of relation ids without requiring an include query.

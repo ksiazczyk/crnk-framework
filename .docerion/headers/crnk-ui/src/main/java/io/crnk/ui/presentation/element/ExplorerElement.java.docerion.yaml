@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/ExplorerElement.java
+versions:
+  - header:
+      type: source
+      title: ExplorerElement
+      summary: Defines a UI explorer resource with a data table, base query, actions, and full-text search paths.

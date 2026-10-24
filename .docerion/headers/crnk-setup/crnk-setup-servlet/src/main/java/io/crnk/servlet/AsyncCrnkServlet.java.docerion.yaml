@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/AsyncCrnkServlet.java
+versions:
+  - header:
+      type: source
+      title: AsyncCrnkServlet for Crnk integration
+      summary: Async servlet that integrates Crnk with a servlet container, bootstrapping Crnk and streaming reactive HTTP responses with a configurable timeout.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/mvc/internal/SpringMvcHomeModuleExtensionFactory.java
+versions:
+  - header:
+      type: source
+      title: SpringMvcHomeModuleExtensionFactory
+      summary: A factory that builds a HomeModuleExtension by scanning Spring MVC request mappings and registering their URL patterns, applying a path prefix and skipping error or wildcard routes.

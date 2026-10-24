@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/CrnkOperationsProperties.java
+versions:
+  - header:
+      type: source
+      title: CrnkOperationsProperties
+      summary: Spring Boot configuration properties for crnk-operations exposing an enabled flag.
