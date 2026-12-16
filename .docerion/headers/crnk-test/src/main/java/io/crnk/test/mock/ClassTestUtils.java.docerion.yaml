@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/ClassTestUtils.java
+versions:
+  - header:
+      type: test
+      title: ClassTestUtils
+      summary: Helper methods that assert whether a class exposes a private or protected constructor and instantiate it to ensure coverage.

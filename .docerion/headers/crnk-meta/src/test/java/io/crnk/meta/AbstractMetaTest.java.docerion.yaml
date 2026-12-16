@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/AbstractMetaTest.java
+versions:
+  - header:
+      type: config
+      title: ClientModuleFactory service loader registration
+      summary: Registers the MetaClientModuleFactory implementation for the ClientModuleFactory service through Java's ServiceLoader mechanism.

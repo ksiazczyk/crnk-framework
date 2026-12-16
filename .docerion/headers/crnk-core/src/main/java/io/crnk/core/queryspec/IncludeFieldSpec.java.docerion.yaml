@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/IncludeFieldSpec.java
+versions:
+  - header:
+      type: source
+      title: IncludeFieldSpec
+      summary: Represents a path of fields to include in a query response.

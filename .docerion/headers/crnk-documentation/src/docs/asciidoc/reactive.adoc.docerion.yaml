@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/reactive.adoc
+versions:
+  - header:
+      type: source
+      title: NestedGet
+      summary: Implements the GET operation to retrieve related resources scoped to a parent resource.

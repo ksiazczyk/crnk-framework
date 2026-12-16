@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/pagingspec/PagingBehavior.java
+versions:
+  - header:
+      type: source
+      title: PagingBehavior paging behavior interface
+      summary: Java interface describing serialization, deserialization and paging link building behavior for paging specs.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/FormElement.java
+versions:
+  - header:
+      type: source
+      title: FormElement
+      summary: A wrapper element representing a form with a label and an editable flag.

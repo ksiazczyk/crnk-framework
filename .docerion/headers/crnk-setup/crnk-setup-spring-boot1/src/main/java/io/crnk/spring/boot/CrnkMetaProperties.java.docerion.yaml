@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/CrnkMetaProperties.java
+versions:
+  - header:
+      type: source
+      title: CrnkMetaProperties
+      summary: Spring Boot configuration properties for crnk-meta controlling the enabled and list resources options.

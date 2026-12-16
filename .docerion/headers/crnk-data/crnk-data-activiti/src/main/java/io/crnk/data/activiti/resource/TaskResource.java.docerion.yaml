@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/resource/TaskResource.java
+versions:
+  - header:
+      type: source
+      title: TaskResource JSON:API model
+      summary: Defines a JSON:API resource model for Activiti tasks with assignment, priority, timing, and form fields.

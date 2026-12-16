@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/approval/ApprovalManager.java
+versions:
+  - header:
+      type: source
+      title: ApprovalManager coordinates Activiti approval workflows
+      summary: Coordinates Activiti approval workflows by starting process instances and completing approval tasks for scheduled changes.

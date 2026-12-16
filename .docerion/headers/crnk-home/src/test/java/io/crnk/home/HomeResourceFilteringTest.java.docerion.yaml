@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-home/src/test/java/io/crnk/home/HomeResourceFilteringTest.java
+versions:
+  - header:
+      type: test
+      title: HomeResourceFilteringTest
+      summary: Tests whether resource filtering is applied to the home resource response depending on the configured filter behavior.

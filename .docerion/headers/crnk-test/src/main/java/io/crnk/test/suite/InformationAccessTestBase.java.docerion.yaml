@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/suite/InformationAccessTestBase.java
+versions:
+  - header:
+      type: source
+      title: ScheduleStatusRepositoryImpl mock repository
+      summary: In-memory mock repository implementation for the ScheduleStatus resource type.

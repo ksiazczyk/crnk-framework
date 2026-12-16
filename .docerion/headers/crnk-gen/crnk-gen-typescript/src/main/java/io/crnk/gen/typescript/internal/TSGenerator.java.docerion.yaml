@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/internal/TSGenerator.java
+versions:
+  - header:
+      type: source
+      title: TSGenerator
+      summary: Generates TypeScript source files from CRnK meta data by running meta transformations, processors and writers according to the configured output format.

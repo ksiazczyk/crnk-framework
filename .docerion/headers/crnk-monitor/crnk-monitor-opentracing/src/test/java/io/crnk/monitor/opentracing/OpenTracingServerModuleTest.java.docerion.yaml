@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-opentracing/src/test/java/io/crnk/monitor/opentracing/OpenTracingServerModuleTest.java
+versions:
+  - header:
+      type: test
+      title: OpenTracingServerModuleTest
+      summary: JUnit test that verifies the OpenTracing server module records spans with correct operation names for requests with and without an active span.

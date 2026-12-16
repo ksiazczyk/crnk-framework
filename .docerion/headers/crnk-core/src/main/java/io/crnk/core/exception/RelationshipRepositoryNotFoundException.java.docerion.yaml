@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/RelationshipRepositoryNotFoundException.java
+versions:
+  - header:
+      type: source
+      title: RelationshipRepositoryNotFoundException
+      summary: Exception thrown when a relationship repository for a resource type and field cannot be found in the configured package.

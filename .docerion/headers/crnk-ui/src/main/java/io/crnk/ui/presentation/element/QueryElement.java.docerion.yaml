@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/QueryElement.java
+versions:
+  - header:
+      type: source
+      title: QueryElement
+      summary: A query element describing resource type, pagination, filtering, sorting and inclusions.

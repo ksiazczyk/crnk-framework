@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/CrnkMatchingException.java
+versions:
+  - header:
+      type: source
+      title: CrnkMatchingException
+      summary: CrnkMatchingException marks exceptions that are part of method matching and should be logged rather than returned.

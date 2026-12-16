@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/model/MetaDataObjectTest.java
+versions:
+  - header:
+      type: test
+      title: MetaDataObjectTest
+      summary: A JUnit test class that verifies path resolution and attribute lookup behavior for meta data objects and resources.

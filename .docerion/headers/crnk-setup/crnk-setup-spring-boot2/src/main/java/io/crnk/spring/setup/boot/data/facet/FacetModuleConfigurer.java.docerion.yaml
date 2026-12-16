@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/data/facet/FacetModuleConfigurer.java
+versions:
+  - header:
+      type: source
+      title: FacetModuleConfigurer
+      summary: Interface that lets customizers adjust the crnk FacetModuleConfig bean during auto-configuration.

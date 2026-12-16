@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/test/crnk.operations.spec.mock.ts
+versions:
+  - header:
+      type: source
+      title: Meta repository action type
+      summary: Enumerates the repository and resource meta action types.

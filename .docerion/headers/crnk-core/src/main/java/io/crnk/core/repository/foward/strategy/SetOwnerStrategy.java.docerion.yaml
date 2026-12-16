@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/foward/strategy/SetOwnerStrategy.java
+versions:
+  - header:
+      type: source
+      title: SetOwnerStrategy
+      summary: Forwarding strategy that sets owner relations by updating the source resource through its repository adapter.

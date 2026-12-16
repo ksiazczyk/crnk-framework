@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/SecurityModuleIntTest.java
+versions:
+  - header:
+      type: test
+      title: SecurityModule integration test
+      summary: Integration test exercising the security module against a Jersey server with authentication and authorization scenarios.

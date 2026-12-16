@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/model/MetaElementTest.java
+versions:
+  - header:
+      type: test
+      title: MetaElementTest for key cast validation
+      summary: Test asserting that casting a MetaKey to a data object or type throws an IllegalStateException.

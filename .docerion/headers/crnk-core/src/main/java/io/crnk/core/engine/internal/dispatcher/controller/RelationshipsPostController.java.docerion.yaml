@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/RelationshipsPostController.java
+versions:
+  - header:
+      type: source
+      title: RelationshipsPostController adds relationships
+      summary: Controller handling POST requests that add or set relationships, applying modification filters before persisting.

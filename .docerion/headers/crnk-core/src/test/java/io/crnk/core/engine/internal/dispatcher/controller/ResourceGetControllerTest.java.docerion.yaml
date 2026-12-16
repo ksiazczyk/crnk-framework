@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/ResourceGetControllerTest.java
+versions:
+  - header:
+      type: test
+      title: ResponseTest for Response equality and hashing
+      summary: Tests hashCode and equals behavior of the Response class used by the dispatcher.

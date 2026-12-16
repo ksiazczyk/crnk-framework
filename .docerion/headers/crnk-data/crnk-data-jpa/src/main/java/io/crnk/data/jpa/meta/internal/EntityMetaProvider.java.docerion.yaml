@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/meta/internal/EntityMetaProvider.java
+versions:
+  - header:
+      type: source
+      title: EntityMetaProvider
+      summary: Accepts JPA Entity types and produces MetaEntity instances for the CRNK meta model.

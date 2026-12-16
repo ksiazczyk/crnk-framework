@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/reactive/ReactiveProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: ReactiveProjectRepository
+      summary: A reactive project repository extending the in-memory base that adds meta and link information to query results.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/http/HttpRequestContextAwareTest.java
+versions:
+  - header:
+      type: test
+      title: HttpRequestContextProviderTest
+      summary: Tests the HttpRequestContextProvider lifecycle for starting and finishing requests and tracking the thread request context.

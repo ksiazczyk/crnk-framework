@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/ModuleExtensionAware.java
+versions:
+  - header:
+      type: source
+      title: ModuleExtensionAware interface
+      summary: Interface for modules that receive extensions from other modules before initialization completes.

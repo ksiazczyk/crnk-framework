@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/internal/repository/FormResourceRepository.java
+versions:
+  - header:
+      type: test
+      title: ProjectToProjectEagerRepository
+      summary: A mock relationship repository implementing eager one-to-one relationships between Project resources.

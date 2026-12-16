@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/internal/TypescriptUtils.java
+versions:
+  - header:
+      type: source
+      title: TypescriptUtils
+      summary: Utility class providing helper methods for copying files, type checks and building nested TypeScript modules and interfaces.

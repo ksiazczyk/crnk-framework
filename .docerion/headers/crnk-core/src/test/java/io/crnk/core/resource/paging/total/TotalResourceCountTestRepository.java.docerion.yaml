@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/paging/total/TotalResourceCountTestRepository.java
+versions:
+  - header:
+      type: test
+      title: TotalResourceCountTestRepository
+      summary: In-memory test repository that supplies a fixed total resource count for paging tests.

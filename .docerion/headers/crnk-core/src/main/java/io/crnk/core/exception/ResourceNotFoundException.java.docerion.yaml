@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/ResourceNotFoundException.java
+versions:
+  - header:
+      type: source
+      title: ResourceNotFoundException
+      summary: An exception mapped to HTTP 404 thrown when a resource for a type cannot be found.

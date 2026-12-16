@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/registry/DefaultResourceRegistryPartTest.java
+versions:
+  - header:
+      type: test
+      title: DefaultResourceRegistryPartTest
+      summary: A JUnit test using Mockito to verify listener events, listener add and remove behavior, and latest version computation for DefaultResourceRegistryPart.

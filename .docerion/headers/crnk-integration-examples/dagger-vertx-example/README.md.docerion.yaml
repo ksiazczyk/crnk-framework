@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dagger-vertx-example/README.md
+versions:
+  - header:
+      type: readme
+      title: dagger-vertx-example
+      summary: README for the dagger-vertx-example, explaining how to run the crnk integration example with Vert.x, Docker and ProGuard.

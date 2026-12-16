@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/test/java/io/crnk/gen/runtime/SpringMetaResolverTest.java
+versions:
+  - header:
+      type: test
+      title: SpringMetaResolverTest verifies Spring-based resource discovery
+      summary: JUnit test that verifies SpringMetaResolver discovers MetaResource elements using a Spring configuration with a CrnkCoreAutoConfiguration.

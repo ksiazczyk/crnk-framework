@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/meta/MetaEmbeddableTest.java
+versions:
+  - header:
+      type: test
+      title: MetaEmbeddableTest
+      summary: JUnit test verifying discovery of embeddable meta elements and their base classes through the JPA meta provider.

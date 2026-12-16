@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/repository/RelationshipRepositoryAdapterImpl.java
+versions:
+  - header:
+      type: source
+      title: ExceptionMapperRegistry for locating exception mappers
+      summary: Finds the closest exception mapper for a given exception class or error response by distance and super type count.

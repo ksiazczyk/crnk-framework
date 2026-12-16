@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/repository/ResourceRepositoryBaseTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceRepositoryBase test
+      summary: JUnit test that verifies ResourceRepositoryBase behavior, including throwing exceptions when a resource is not found and when save, create, or delete operations are not supported.

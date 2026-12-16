@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/inheritance/resources/cyclic/CyclicResourceASub1.java
+versions:
+  - header:
+      type: test
+      title: Cyclic resource A sub type 1
+      summary: Subclass of CyclicResourceA declaring a JSON:API sub type with a relation to CyclicResourceB.

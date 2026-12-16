@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/DataRoomFilterContext.java
+versions:
+  - header:
+      type: source
+      title: DataRoomFilterContext interface
+      summary: Java interface defining the context passed to security filters, exposing the current query spec and HTTP method.

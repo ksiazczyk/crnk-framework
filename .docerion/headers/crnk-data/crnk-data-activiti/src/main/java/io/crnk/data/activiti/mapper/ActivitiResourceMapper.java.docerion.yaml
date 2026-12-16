@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/mapper/ActivitiResourceMapper.java
+versions:
+  - header:
+      type: source
+      title: ActivitiResourceMapper
+      summary: Converts between Activiti engine objects and CRnK resources, copying process variables and task local variables.

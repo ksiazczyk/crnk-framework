@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/internal/GraphUtils.java
+versions:
+  - header:
+      type: source
+      title: Graph utility for topological sorting
+      summary: Implements a topological sort over a graph of nodes and edges, including Node and Edge helper classes for building the graph.

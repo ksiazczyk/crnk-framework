@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/mapping/JpaMapper.java
+versions:
+  - header:
+      type: source
+      title: JpaMapper
+      summary: Interface mapping a JPA tuple to a DTO and a DTO back to a managed entity, including QuerySpec translation.

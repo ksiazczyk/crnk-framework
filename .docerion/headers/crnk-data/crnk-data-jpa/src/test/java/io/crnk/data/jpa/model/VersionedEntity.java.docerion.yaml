@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/VersionedEntity.java
+versions:
+  - header:
+      type: test
+      title: VersionedEntity JPA test model with optimistic locking
+      summary: A JPA entity with an optimistic-locking version field, used as a test model for the CRNK JPA module.

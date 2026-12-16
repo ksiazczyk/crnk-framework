@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/PresentationElement.java
+versions:
+  - header:
+      type: source
+      title: PresentationElement
+      summary: The base presentation element providing an id and a component id.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/foward/strategy/SetOppositeStrategy.java
+versions:
+  - header:
+      type: source
+      title: SetOppositeStrategy
+      summary: Forwarding strategy that sets relations by updating the opposite relationship on the target resources.

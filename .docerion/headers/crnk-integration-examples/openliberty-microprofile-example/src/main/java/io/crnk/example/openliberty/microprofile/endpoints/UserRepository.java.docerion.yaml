@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/java/io/crnk/example/openliberty/microprofile/endpoints/UserRepository.java
+versions:
+  - header:
+      type: source
+      title: UserRepository
+      summary: CRNK repository that stores and manages User records in an in-memory map, generating UUIDs for new users.

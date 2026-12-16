@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/AbstractClientTest.java
+versions:
+  - header:
+      type: source
+      title: ClientModule
+      summary: A Crnk module that registers default resource and relationship repository information builders for the client.

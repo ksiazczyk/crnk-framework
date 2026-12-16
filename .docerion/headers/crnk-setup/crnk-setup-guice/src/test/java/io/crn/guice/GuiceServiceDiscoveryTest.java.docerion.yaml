@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-guice/src/test/java/io/crn/guice/GuiceServiceDiscoveryTest.java
+versions:
+  - header:
+      type: test
+      title: GuiceServiceDiscoveryTest
+      summary: A JUnit test verifying that GuiceServiceDiscovery discovers repositories and exception mappers registered in a Guice injector.

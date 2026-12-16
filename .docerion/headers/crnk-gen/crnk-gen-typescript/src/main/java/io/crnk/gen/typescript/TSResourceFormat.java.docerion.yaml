@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/TSResourceFormat.java
+versions:
+  - header:
+      type: source
+      title: TSResourceFormat
+      summary: Enum describing the available JSON:API data formats the generator can produce, including the deprecated ngrx-crnk option.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/okhttp/OkHttpAdapterProvider.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapterProvider adapter factory
+      summary: Provider that detects the presence of the OkHttp library and creates OkHttpAdapter instances.

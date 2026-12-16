@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/binding/crnk.binding.utils.ts
+versions:
+  - header:
+      type: source
+      title: CrnkBindingUtils
+      summary: Utility functions and an Angular service for building query paths, resource identifiers, and applying query parameters.

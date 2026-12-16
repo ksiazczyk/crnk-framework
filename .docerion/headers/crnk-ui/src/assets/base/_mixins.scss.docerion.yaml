@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/_mixins.scss
+versions:
+  - header:
+      type: source
+      title: base mixins
+      summary: Provides reusable SCSS mixins for border radius, gradients, transitions, shadows, opacity and icon overrides.

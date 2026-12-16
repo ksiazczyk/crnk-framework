@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/parameters/FieldsTest.java
+versions:
+  - header:
+      type: test
+      title: Fields parameter test
+      summary: JUnit test verifying that the Fields parameter exposes the fields query parameter with a default value listing resource fields.

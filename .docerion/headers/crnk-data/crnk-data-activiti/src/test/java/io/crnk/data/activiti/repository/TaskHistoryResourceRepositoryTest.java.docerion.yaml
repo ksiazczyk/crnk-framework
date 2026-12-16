@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/repository/TaskHistoryResourceRepositoryTest.java
+versions:
+  - header:
+      type: test
+      title: TaskHistoryResourceRepositoryTest
+      summary: JUnit test verifying historic task repository filtering, completed task visibility, and assignee matching for Activiti tasks.

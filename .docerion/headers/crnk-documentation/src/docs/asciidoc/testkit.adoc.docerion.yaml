@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/testkit.adoc
+versions:
+  - header:
+      type: source
+      title: NestedResourceRepositoryOperation
+      summary: Repository-level operation for a nested relationship of a resource.

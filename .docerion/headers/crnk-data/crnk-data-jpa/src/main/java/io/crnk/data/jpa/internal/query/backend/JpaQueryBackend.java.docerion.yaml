@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/backend/JpaQueryBackend.java
+versions:
+  - header:
+      type: source
+      title: JpaQueryBackend interface
+      summary: Java interface defining the abstraction contract for a JPA query backend that translates query specs into JPA criteria operations.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/dataaccess.adoc
+versions:
+  - header:
+      type: guide
+      title: examples
+      summary: AsciiDoc chapter listing the example applications that demonstrate Crnk integration into various frameworks.

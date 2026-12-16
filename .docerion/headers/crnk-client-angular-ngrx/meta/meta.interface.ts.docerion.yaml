@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.interface.ts
+versions:
+  - header:
+      type: source
+      title: Meta interface model and query path
+      summary: Meta model and query path for an interface resource extending a data object in the CRNK meta schema.

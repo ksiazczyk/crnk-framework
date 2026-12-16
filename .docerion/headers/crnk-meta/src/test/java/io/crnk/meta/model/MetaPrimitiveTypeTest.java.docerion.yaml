@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/model/MetaPrimitiveTypeTest.java
+versions:
+  - header:
+      type: test
+      title: MetaPrimitiveTypeTest for primitive type metadata
+      summary: Test covering MetaPrimitiveType for JSON nodes and primitive Java types such as String, Integer and UUID.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/client/RestTemplateAdapterProvider.java
+versions:
+  - header:
+      type: source
+      title: RestTemplateAdapterProvider
+      summary: Provides RestTemplateAdapter instances and detects whether Spring's RestTemplate class is on the classpath.

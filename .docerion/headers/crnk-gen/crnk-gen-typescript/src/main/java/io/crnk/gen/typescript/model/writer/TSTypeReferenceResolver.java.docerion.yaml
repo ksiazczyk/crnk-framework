@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/writer/TSTypeReferenceResolver.java
+versions:
+  - header:
+      type: source
+      title: TypeScript Type Reference Resolver
+      summary: Walks TypeScript model elements to collect all type references used across interfaces, classes, and fields.

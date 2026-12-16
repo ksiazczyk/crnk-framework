@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/jackson/DocumentDataDeserializer.java
+versions:
+  - header:
+      type: source
+      title: HttpRequestContextBaseAdapter
+      summary: Adapts an HttpRequestContextBase to the HttpRequestContext interface, deriving the request version from the accept header or URL parameter and wiring up the query context.

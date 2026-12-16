@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/repository/ExplorerRepository.java
+versions:
+  - header:
+      type: source
+      title: ExplorerRepository
+      summary: CRNK resource repository that exposes ExplorerElement resources by delegating lookups to the PresentationManager.

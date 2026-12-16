@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/jackson/mock/models/ClassB.java
+versions:
+  - header:
+      type: test
+      title: ClassB test model with ClassC and ClassA relations
+      summary: A JsonApiResource model exposing relations to ClassC and ClassA for exercising include lookups.

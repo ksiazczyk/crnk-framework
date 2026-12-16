@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/information/repository/ResourceRepositoryInformationImpl.java
+versions:
+  - header:
+      type: source
+      title: ResourceRepositoryInformationImpl
+      summary: Implementation of the resource repository information interface that stores resource details, path, actions, access and exposure.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/provider/FacetProviderBase.java
+versions:
+  - header:
+      type: source
+      title: FacetProviderBase abstract class
+      summary: Abstract base class implementing FacetProvider that stores the provider context and sorts facet values into a list.

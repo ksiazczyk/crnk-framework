@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/wildfly-example/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Configures the Gradle build for the Wildfly example WAR and declares the project dependencies used at compile time.

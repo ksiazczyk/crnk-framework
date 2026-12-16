@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/JpaEntityRepositoryBase.java
+versions:
+  - header:
+      type: source
+      title: JpaEntityRepositoryBase
+      summary: Base class that exposes a JPA entity as a ResourceRepository and can be inherited to set up repositories.

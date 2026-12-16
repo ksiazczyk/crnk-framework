@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: secring.gpg
+versions:
+  - header:
+      type: asset
+      title: secring.gpg

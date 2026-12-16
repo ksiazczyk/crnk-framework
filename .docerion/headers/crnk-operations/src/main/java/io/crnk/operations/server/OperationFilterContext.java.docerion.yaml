@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/server/OperationFilterContext.java
+versions:
+  - header:
+      type: source
+      title: OperationFilterContext
+      summary: Interface providing context such as ordered operations, service discovery, and query context to operation filters.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/paging/next/HasNextPageTestRepository.java
+versions:
+  - header:
+      type: test
+      title: HasNextPageTestRepository
+      summary: In-memory test repository backing the HasNextPageResource for paging tests.

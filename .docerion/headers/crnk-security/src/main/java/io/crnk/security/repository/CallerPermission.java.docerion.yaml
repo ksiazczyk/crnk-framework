@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/repository/CallerPermission.java
+versions:
+  - header:
+      type: source
+      title: CallerPermission
+      summary: JsonApiResource model representing a caller's permission for a resource type, including a data room filter.

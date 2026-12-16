@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/webapp/index.html
+versions:
+  - header:
+      type: source
+      title: Eclipse MicroProfile demo
+      summary: Landing page for the Eclipse MicroProfile demo that links to the Crnk API endpoints.

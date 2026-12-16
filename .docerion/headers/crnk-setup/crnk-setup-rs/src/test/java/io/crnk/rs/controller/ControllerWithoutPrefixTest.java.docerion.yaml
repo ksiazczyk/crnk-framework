@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/controller/ControllerWithoutPrefixTest.java
+versions:
+  - header:
+      type: test
+      title: ControllerWithoutPrefixTest
+      summary: Tests controller behavior without a web path prefix, including ignoring non-JSON-API calls.

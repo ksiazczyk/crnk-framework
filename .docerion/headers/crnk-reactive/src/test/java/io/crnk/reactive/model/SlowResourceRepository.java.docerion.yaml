@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/test/java/io/crnk/reactive/model/SlowResourceRepository.java
+versions:
+  - header:
+      type: test
+      title: SlowResourceRepository
+      summary: A test resource repository that adds a delay in findAll to simulate slow, thread-context-aware requests.

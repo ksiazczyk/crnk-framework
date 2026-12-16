@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/polyfills.ts
+versions:
+  - header:
+      type: source
+      title: Browser polyfills
+      summary: Imports core-js and zone.js polyfills so the app runs on older browsers.

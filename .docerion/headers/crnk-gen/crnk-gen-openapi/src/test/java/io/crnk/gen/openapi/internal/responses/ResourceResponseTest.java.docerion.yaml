@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/responses/ResourceResponseTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceResponseTest for the resource response
+      summary: Tests that the ResourceResponse returns an OK response referencing the resource schema.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/resource/MetaResourceField.java
+versions:
+  - header:
+      type: source
+      title: MetaResourceField meta resource
+      summary: A JSON:API meta resource describing a field of a resource with its type and version range.

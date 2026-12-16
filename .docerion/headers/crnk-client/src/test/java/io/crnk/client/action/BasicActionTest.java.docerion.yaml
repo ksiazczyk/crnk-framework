@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/action/BasicActionTest.java
+versions:
+  - header:
+      type: test
+      title: BasicActionTest
+      summary: JUnit test covering basic action handling in the CRNK client, including repository actions, stub factory initialization, and CRUD operations.

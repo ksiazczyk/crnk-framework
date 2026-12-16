@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/MetaModuleTest.java
+versions:
+  - header:
+      type: source
+      title: TypedMetaPartitionBase
+      summary: Abstract base class that manages typed meta element factories and allocates meta elements by delegating to them.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/ApprovalTestApplication.java
+versions:
+  - header:
+      type: test
+      title: ApprovalTestApplication test setup for the approval example
+      summary: Test application that wires up the CRNK and Activiti modules, deploys the approval BPMN process, and configures the approval module for the example tests.

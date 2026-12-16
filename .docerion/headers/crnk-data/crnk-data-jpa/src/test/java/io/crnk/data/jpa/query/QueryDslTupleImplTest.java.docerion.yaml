@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/QueryDslTupleImplTest.java
+versions:
+  - header:
+      type: test
+      title: QueryDSL tuple implementation test
+      summary: Test covering the QueryDSL tuple implementation with Mockito mocks.

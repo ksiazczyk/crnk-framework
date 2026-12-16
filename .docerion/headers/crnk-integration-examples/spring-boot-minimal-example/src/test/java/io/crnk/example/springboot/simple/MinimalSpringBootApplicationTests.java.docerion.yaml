@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-minimal-example/src/test/java/io/crnk/example/springboot/simple/MinimalSpringBootApplicationTests.java
+versions:
+  - header:
+      type: test
+      title: MinimalSpringBootApplicationTests test cases
+      summary: Test class extending BaseTest that demonstrates both RestAssured and CrnkClient based test cases for the minimal Spring Boot example.

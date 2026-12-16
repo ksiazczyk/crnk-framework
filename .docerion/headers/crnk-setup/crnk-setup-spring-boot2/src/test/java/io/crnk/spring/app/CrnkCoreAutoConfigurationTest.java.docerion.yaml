@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/test/java/io/crnk/spring/app/CrnkCoreAutoConfigurationTest.java
+versions:
+  - header:
+      type: test
+      title: CrnkCoreAutoConfiguration test
+      summary: JUnit test that boots CrnkCoreAutoConfiguration and asserts on the resolved properties, URL mapper, service URL provider, and security provider.

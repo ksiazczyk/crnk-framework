@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/PrimitiveAttributeRepository.java
+versions:
+  - header:
+      type: test
+      title: Historic task repository
+      summary: In-memory repository for historic task resources.

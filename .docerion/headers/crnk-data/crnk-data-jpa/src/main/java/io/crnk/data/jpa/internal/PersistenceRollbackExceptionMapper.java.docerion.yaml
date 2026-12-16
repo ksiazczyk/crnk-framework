@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/PersistenceRollbackExceptionMapper.java
+versions:
+  - header:
+      type: source
+      title: PersistenceRollbackExceptionMapper
+      summary: Maps a JPA RollbackException to an error response by extending the shared JPA exception mapper base class.

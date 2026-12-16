@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v3.0/asciidoc_graph.png
+versions:
+  - header:
+      type: asset
+      title: asciidoc_graph.png

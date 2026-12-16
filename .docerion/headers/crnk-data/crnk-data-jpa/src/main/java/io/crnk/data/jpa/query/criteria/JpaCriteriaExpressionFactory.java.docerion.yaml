@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/criteria/JpaCriteriaExpressionFactory.java
+versions:
+  - header:
+      type: source
+      title: JpaCriteriaExpressionFactory interface
+      summary: Interface that produces a JPA Criteria expression for a parent entity within a criteria query.

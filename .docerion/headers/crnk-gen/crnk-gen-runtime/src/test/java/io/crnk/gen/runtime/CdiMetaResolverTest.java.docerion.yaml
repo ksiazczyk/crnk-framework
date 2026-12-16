@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/test/java/io/crnk/gen/runtime/CdiMetaResolverTest.java
+versions:
+  - header:
+      type: test
+      title: CdiMetaResolverTest verifies missing MetaModule handling
+      summary: JUnit test that verifies CdiMetaResolver fails with a helpful message when no MetaModule is registered in the CDI setup.

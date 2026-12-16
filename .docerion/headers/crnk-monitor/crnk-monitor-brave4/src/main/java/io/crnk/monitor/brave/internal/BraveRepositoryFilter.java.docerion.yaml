@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/main/java/io/crnk/monitor/brave/internal/BraveRepositoryFilter.java
+versions:
+  - header:
+      type: source
+      title: BraveRepositoryFilter
+      summary: Repository filter that creates a Brave span for each repository call, tagging it with status, query, and result count.

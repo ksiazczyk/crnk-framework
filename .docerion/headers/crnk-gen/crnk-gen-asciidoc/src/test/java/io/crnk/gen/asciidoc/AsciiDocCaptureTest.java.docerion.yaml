@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/test/java/io/crnk/gen/asciidoc/AsciiDocCaptureTest.java
+versions:
+  - header:
+      type: test
+      title: AsciiDocCaptureTest
+      summary: JUnit test that exercises the AsciidocCaptureModule by performing create, read, update and delete operations through a Crnk client.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/test/java/io/crnk/spring/security/SpringSecurityModuleTest.java
+versions:
+  - header:
+      type: test
+      title: SpringSecurityModuleTest
+      summary: Verifies that the SpringSecurityModule reports the expected module name of spring.security.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/repository/RolePermission.java
+versions:
+  - header:
+      type: source
+      title: RolePermission
+      summary: JsonApiResource model linking a role to a resource type, its permission and a data room filter.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/dynamic/DynamicResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: DynamicResourceRepository
+      summary: Mock resource repository that keeps resources in a map and supports find, create, save and delete operations.

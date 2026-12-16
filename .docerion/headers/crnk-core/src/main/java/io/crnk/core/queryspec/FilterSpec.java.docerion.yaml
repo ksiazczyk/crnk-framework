@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/FilterSpec.java
+versions:
+  - header:
+      type: source
+      title: FilterSpec
+      summary: Represents a filter condition with an operator, value and optional expressions for query specification.

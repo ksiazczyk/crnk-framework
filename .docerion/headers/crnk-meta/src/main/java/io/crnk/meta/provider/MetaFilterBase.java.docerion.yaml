@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/provider/MetaFilterBase.java
+versions:
+  - header:
+      type: source
+      title: MetaFilterBase class
+      summary: Default no-op implementation of the MetaFilter interface.

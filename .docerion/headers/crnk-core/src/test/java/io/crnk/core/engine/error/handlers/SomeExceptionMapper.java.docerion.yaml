@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/handlers/SomeExceptionMapper.java
+versions:
+  - header:
+      type: test
+      title: SomeExceptionMapper test fixture
+      summary: Test fixture exception mapper that maps a custom runtime exception to a 500 error response with a title.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/server/order/DependencyOrderStrategy.java
+versions:
+  - header:
+      type: source
+      title: Dependency order strategy for operations
+      summary: Orders operations by building a dependency graph from resource relationships and moving delete operations to the end.

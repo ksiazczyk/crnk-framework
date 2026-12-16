@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/JsonApiRelationId.java
+versions:
+  - header:
+      type: source
+      title: JsonApiRelationId
+      summary: Java annotation that marks a field holding a single or collection of ids of a relationship for efficient serialization and updates.

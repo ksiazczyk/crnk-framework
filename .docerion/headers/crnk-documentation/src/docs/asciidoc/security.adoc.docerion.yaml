@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/security.adoc
+versions:
+  - header:
+      type: source
+      title: NestedPut
+      summary: Implements the PUT operation to replace a nested relationship to a related resource.

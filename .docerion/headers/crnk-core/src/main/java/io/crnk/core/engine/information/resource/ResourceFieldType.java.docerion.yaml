@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/ResourceFieldType.java
+versions:
+  - header:
+      type: source
+      title: ResourceFieldType enum
+      summary: Enum classifying resource fields as ID, attribute, relationship or information, with a filter helper.

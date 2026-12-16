@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/repository/forward/ImplicitRelationshipRepositoryTestBase.java
+versions:
+  - header:
+      type: test
+      title: ImplicitRelationshipRepositoryTestBase
+      summary: Empty base class for tests of implicit forwarding relationship repositories.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/operations/crnk.operations.module.ts
+versions:
+  - header:
+      type: source
+      title: Angular module registering operations effects
+      summary: Angular feature module that registers the operations effects with the store, effects and JSON API modules.

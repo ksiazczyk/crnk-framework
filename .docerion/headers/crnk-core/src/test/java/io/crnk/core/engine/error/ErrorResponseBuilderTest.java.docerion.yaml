@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/ErrorResponseBuilderTest.java
+versions:
+  - header:
+      type: test
+      title: ErrorResponseBuilderTest
+      summary: Tests that ErrorResponse.builder() sets the HTTP status and holds a single or collection of ErrorData.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/model/NgrxJsonApiLibraryTest.java
+versions:
+  - header:
+      type: test
+      title: NgrxJsonApiLibraryTest
+      summary: JUnit test asserting that NgrxJsonApiLibrary exposes a private constructor.

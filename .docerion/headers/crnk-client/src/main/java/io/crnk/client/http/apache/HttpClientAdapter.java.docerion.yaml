@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/apache/HttpClientAdapter.java
+versions:
+  - header:
+      type: source
+      title: HttpClientAdapter Apache HTTP client adapter
+      summary: Implements the HttpAdapter interface using the Apache HttpClient, managing listeners and building the underlying client.

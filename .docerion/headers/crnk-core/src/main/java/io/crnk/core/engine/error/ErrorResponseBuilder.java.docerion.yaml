@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/error/ErrorResponseBuilder.java
+versions:
+  - header:
+      type: source
+      title: ErrorResponseBuilder for constructing error responses
+      summary: Builder that assembles an ErrorResponse from a collection or single error data and a status code.

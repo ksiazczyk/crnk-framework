@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/approval/HistoricApprovalProcessInstance.java
+versions:
+  - header:
+      type: source
+      title: HistoricApprovalProcessInstance abstract historic resource
+      summary: Abstract resource representing a historic approval process instance with resource identifiers and values.

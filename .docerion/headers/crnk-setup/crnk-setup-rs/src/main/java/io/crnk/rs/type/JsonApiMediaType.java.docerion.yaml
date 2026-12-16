@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/type/JsonApiMediaType.java
+versions:
+  - header:
+      type: source
+      title: JsonApiMediaType utility class
+      summary: A utility class holding constants for the JSON API media type, both as a string and as a JAX-RS MediaType.

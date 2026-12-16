@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/foward/strategy/ForwardingSetStrategy.java
+versions:
+  - header:
+      type: source
+      title: ForwardingSetStrategy
+      summary: Interface declaring set, add and remove relation operations for forwarding strategies in the CRNK repository layer.

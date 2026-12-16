@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-java/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration for the crnk-gen-java module, declaring Java dependencies and test dependencies.

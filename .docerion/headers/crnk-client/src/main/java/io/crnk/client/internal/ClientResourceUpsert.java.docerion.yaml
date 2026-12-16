@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/ClientResourceUpsert.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapterListenerBase default implementation
+      summary: Base implementation of OkHttpAdapterListener with a no-op onBuild method for subclasses to extend.

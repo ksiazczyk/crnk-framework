@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationsPostTest.java
+versions:
+  - header:
+      type: test
+      title: Tests for post operations
+      summary: Tests posting operations, verifying atomicity on failure and bulk post behavior.

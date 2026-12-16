@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/PatchResourceTest.java
+versions:
+  - header:
+      type: test
+      title: PatchResource schema test
+      summary: Verifies that the PatchResource schema wraps a resource reference and patch relationships under a data property.

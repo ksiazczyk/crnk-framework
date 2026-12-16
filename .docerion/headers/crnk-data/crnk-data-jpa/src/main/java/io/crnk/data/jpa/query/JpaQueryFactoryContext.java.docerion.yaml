@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/JpaQueryFactoryContext.java
+versions:
+  - header:
+      type: source
+      title: JpaQueryFactoryContext for factory initialization
+      summary: Interface providing context with the entity manager and meta partition to a JpaQueryFactory.

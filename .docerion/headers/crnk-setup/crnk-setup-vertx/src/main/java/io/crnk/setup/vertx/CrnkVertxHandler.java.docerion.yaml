@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-vertx/src/main/java/io/crnk/setup/vertx/CrnkVertxHandler.java
+versions:
+  - header:
+      type: source
+      title: CrnkVertxHandler
+      summary: Vert.x HTTP handler that boots CRnK, runs configured request interceptors, and dispatches incoming requests.

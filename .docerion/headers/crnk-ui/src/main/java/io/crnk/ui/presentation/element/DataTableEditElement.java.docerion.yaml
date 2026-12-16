@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/DataTableEditElement.java
+versions:
+  - header:
+      type: source
+      title: DataTableEditElement
+      summary: Configures data table editing with a new resource template, relationships, and deletion or insertion permissions.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/internal/typed/ResourcePathSpec.java
+versions:
+  - header:
+      type: source
+      title: ResourcePathSpec abstract resource path spec
+      summary: Abstract base class for typed resource path specs extending PathSpecBase.

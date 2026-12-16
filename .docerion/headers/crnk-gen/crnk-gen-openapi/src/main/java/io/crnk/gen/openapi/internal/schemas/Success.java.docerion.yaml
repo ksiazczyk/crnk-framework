@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/Success.java
+versions:
+  - header:
+      type: source
+      title: Success JSON:API document schema
+      summary: Defines the top-level success JSON:API document with jsonapi, included, meta and links sections.

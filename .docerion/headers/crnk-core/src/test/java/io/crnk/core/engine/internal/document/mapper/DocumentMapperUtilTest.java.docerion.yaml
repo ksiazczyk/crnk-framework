@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/DocumentMapperUtilTest.java
+versions:
+  - header:
+      type: source
+      title: FieldResourceGetControllerInterface
+      summary: Interface declaring the contract implemented by field resource GET controllers.

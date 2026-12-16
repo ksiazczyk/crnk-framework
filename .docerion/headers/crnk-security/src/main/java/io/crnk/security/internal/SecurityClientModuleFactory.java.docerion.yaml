@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/internal/SecurityClientModuleFactory.java
+versions:
+  - header:
+      type: source
+      title: SecurityClientModuleFactory
+      summary: Creates the client-side SecurityModule for the crnk security client integration.

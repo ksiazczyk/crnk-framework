@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/RenamedIdResource.java
+versions:
+  - header:
+      type: test
+      title: RenamedIdResource
+      summary: A JSON API resource using a non-default attribute name as its identifier.

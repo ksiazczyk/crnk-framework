@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/suite/RelationIdAccessTestBase.java
+versions:
+  - header:
+      type: test
+      title: RelationIdAccessTestBase abstract test
+      summary: Abstract test base class checking support for @JsonApiRelationId and relationship handling.

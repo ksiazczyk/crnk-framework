@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/links/LinksInformation.java
+versions:
+  - header:
+      type: source
+      title: LinksInformation marker interface
+      summary: Marker interface that every class storing links information in top-level JSON must implement.

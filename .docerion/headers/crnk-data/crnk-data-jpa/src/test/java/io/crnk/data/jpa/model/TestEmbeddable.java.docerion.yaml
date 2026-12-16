@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/TestEmbeddable.java
+versions:
+  - header:
+      type: source
+      title: TestEmbeddable embeddable with nested attributes
+      summary: Embeddable holding string, nested, and any-type attributes with column overrides.

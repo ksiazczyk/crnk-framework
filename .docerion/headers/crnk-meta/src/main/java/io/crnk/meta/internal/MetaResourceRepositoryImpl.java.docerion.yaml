@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/MetaResourceRepositoryImpl.java
+versions:
+  - header:
+      type: source
+      title: MetaResourceRepositoryImpl
+      summary: Read-only resource repository that resolves and filters CRNK meta elements by type.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/ResourceRepositoryBase.java
+versions:
+  - header:
+      type: source
+      title: UntypedRelationshipRepository
+      summary: Deprecated interface replaced by RelationshipRepository.getMatcher() for relationship matching.

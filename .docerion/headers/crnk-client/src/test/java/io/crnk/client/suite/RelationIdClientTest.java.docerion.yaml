@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/suite/RelationIdClientTest.java
+versions:
+  - header:
+      type: test
+      title: RelationIdClientTest for relation ID access
+      summary: JUnit test that validates relation ID access through the CRNK client.

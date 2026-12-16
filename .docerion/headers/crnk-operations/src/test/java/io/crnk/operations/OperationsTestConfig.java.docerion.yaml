@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationsTestConfig.java
+versions:
+  - header:
+      type: config
+      title: Spring test configuration
+      summary: Provides Spring beans, data source and transaction configuration for the operations tests.

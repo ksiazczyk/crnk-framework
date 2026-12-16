@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/ReadOnlyAnnotatedEntity.java
+versions:
+  - header:
+      type: test
+      title: Read-only annotated test entity
+      summary: A JPA test entity marked read-only through JsonApiResource annotations.

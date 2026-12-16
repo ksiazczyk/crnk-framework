@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/internal/DataRoomResourceFilter.java
+versions:
+  - header:
+      type: source
+      title: DataRoomResourceFilter
+      summary: Wraps a resource repository to enforce data room access checks on find, save, create and delete operations.

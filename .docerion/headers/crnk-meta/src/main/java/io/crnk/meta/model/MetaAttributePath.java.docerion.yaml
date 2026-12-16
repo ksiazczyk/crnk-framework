@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaAttributePath.java
+versions:
+  - header:
+      type: source
+      title: TypedMetaElementFactoryContext
+      summary: Source file whose excerpt actually contains the MetaAttributePath class rather than the named factory context.

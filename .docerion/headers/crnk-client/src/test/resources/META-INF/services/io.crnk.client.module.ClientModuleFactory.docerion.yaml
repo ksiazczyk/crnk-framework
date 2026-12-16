@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/resources/META-INF/services/io.crnk.client.module.ClientModuleFactory
+versions:
+  - header:
+      type: test
+      title: ClientModuleFactory service registration
+      summary: A Java ServiceLoader registration file that maps the ClientModuleFactory service to the test implementation for the crnk client module.

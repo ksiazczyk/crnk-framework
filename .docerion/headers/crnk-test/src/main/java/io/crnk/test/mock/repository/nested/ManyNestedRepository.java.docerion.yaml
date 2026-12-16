@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/nested/ManyNestedRepository.java
+versions:
+  - header:
+      type: source
+      title: ManyNestedRepository
+      summary: In-memory mock repository that supplies PostComment resources for exercising nested many relationships in the crnk test suite.

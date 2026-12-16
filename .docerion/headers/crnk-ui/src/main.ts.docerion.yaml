@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main.ts
+versions:
+  - header:
+      type: source
+      title: Angular application bootstrap
+      summary: Bootstraps the Angular AppModule in the browser and enables production mode when the environment requires it.
+      relations:
+        - references /crnk-ui/src/polyfills.ts

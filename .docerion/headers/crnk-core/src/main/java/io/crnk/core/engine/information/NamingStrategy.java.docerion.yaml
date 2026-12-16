@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/NamingStrategy.java
+versions:
+  - header:
+      type: source
+      title: NamingStrategy
+      summary: Experimental interface for customizing resource paths and other namings in the engine.

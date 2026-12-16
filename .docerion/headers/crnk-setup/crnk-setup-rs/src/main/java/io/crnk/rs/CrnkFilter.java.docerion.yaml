@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/CrnkFilter.java
+versions:
+  - header:
+      type: source
+      title: CrnkFilter
+      summary: Pre-matching JAX-RS container request filter that dispatches JSON API requests through the Crnk engine.

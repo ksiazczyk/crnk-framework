@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/latest/info.html
+versions:
+  - header:
+      type: note
+      title: Latest crnk release information
+      summary: Documents the features and changes included in the latest crnk release, such as JSON:API support, JDK bootstrap, and JPA sorting behavior.

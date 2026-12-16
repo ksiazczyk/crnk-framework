@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/parser/TypeParser.java
+versions:
+  - header:
+      type: source
+      title: TypeParser
+      summary: Parses strings into instances of supported classes and maps values back to strings.

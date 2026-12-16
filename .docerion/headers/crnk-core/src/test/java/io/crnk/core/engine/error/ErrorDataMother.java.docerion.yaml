@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/ErrorDataMother.java
+versions:
+  - header:
+      type: test
+      title: ErrorDataMother
+      summary: Provides constants and builder helpers that produce fully populated ErrorData instances for use in tests.

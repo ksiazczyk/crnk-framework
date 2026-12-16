@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/CountryEntity.java
+versions:
+  - header:
+      type: test
+      title: CountryEntity
+      summary: JPA country entity with a one-to-many relationship to translations, used as a test fixture.

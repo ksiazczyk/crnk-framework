@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/apache/HttpClientResponse.java
+versions:
+  - header:
+      type: source
+      title: HttpClientResponse response implementation
+      summary: Wraps an Apache HTTP response, exposing status, body and headers through the HttpAdapterResponse interface.

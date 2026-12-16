@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-vertx/src/main/java/io/crnk/setup/vertx/internal/VertxRequestContext.java
+versions:
+  - header:
+      type: source
+      title: VertxRequestContext for Vert.x HTTP requests
+      summary: Wraps a Vert.x HTTP server request to expose headers, parameters, path and body to the CRnK request context.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/ResourceReferencesResponseSchema.java
+versions:
+  - header:
+      type: source
+      title: ResourceReferencesResponseSchema generator
+      summary: Wraps an array of resource references inside a JSON:API response data property.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/ProjectToTaskRepository.java
+versions:
+  - header:
+      type: test
+      title: Project repository
+      summary: Resource, meta and links repository for project resources backed by a thread-local store.

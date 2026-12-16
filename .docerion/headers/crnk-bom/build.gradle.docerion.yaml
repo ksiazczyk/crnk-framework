@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-bom/build.gradle
+versions:
+  - header:
+      type: config
+      title: Crnk extensions BOM build configuration
+      summary: Configures publishing of the Crnk extensions BOM as a Maven publication, adding all sibling subprojects as managed dependencies in the generated POM.

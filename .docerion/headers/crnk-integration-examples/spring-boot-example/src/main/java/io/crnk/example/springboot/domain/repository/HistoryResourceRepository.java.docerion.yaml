@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/repository/HistoryResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: HistoryResourceRepository serves History resources
+      summary: A resource repository for the History model that returns fixed test data for lookups.

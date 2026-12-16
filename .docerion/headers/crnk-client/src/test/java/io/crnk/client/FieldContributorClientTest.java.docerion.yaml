@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/FieldContributorClientTest.java
+versions:
+  - header:
+      type: test
+      title: ClientExceptionTest
+      summary: Test verifying ClientException error data status and message handling.

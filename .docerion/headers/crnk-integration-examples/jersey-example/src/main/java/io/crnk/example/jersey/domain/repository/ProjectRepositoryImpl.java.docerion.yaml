@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/jersey-example/src/main/java/io/crnk/example/jersey/domain/repository/ProjectRepositoryImpl.java
+versions:
+  - header:
+      type: source
+      title: ProjectRepositoryImpl
+      summary: In-memory implementation of ProjectRepository that stores projects in a map and seeds sample data.

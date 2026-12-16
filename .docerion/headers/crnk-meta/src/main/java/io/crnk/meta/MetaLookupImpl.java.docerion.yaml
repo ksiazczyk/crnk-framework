@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/MetaLookupImpl.java
+versions:
+  - header:
+      type: source
+      title: MetaLookupImpl implementation
+      summary: Java implementation of MetaLookup that manages meta partitions, providers, filters and element discovery.

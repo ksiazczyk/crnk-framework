@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/test/java/io/crnk/spring/app/model/ScheduleEntity.java
+versions:
+  - header:
+      type: source
+      title: ScheduleEntity JPA model
+      summary: A JPA entity class defining a Schedule model with an id and name field, provided as test support code in the test source tree.

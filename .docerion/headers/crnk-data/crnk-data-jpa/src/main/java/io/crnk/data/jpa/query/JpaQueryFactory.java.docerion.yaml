@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/JpaQueryFactory.java
+versions:
+  - header:
+      type: source
+      title: JpaQueryFactory interface for building queries
+      summary: Interface for the JPA module to build queries for entity classes and their relations, exposing the entity manager.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/WriteOnlyAttributeTestEntity.java
+versions:
+  - header:
+      type: test
+      title: WriteOnlyAttributeTestEntity JPA test model
+      summary: A JPA entity exposing a write-only attribute, used as a test model for the CRNK JPA module.

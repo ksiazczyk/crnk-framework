@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/exception/TimeoutExceptionMapper.java
+versions:
+  - header:
+      type: source
+      title: TimeoutExceptionMapper.java

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/test/java/io/crnk/reactive/model/ReactiveTask.java
+versions:
+  - header:
+      type: test
+      title: ReactiveTask
+      summary: A JSON:API resource model representing a reactive task with an id, name, meta, links and a project relationship.

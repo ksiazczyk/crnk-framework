@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/PaginationElement.java
+versions:
+  - header:
+      type: source
+      title: PaginationElement
+      summary: A pagination element controlling enabled state, offset and limit.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/main/java/io/crnk/gen/runtime/cdi/CdiMetaResolver.java
+versions:
+  - header:
+      type: source
+      title: CDI meta resolver that triggers code generation
+      summary: Implements RuntimeMetaResolver by loading and reflecting on the CDI runner class to trigger code generation.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/BulkInMemoryRepository.java
+versions:
+  - header:
+      type: config
+      title: crnk-validation build configuration
+      summary: Gradle build configuration for the crnk-validation module, declaring compile and test dependencies on crnk-core, hibernate-validator and Spring.

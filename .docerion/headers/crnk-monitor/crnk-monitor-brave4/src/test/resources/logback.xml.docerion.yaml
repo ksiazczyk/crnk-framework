@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/resources/logback.xml
+versions:
+  - header:
+      type: config
+      title: Logback logging configuration
+      summary: Configures Logback logging output to the console at WARN level for the test suite.

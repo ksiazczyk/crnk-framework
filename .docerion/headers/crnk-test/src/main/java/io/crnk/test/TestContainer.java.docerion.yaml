@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/TestContainer.java
+versions:
+  - header:
+      type: test
+      title: TestContainer
+      summary: Test container that boots Crnk, wires up request and query contexts, and exposes registry and mapper accessors for tests.

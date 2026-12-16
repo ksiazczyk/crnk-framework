@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/resource/model/Task.java
+versions:
+  - header:
+      type: source
+      title: Task resource model
+      summary: JSON:API resource model for a task linked to a project.

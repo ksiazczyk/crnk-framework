@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/MetaResourceBaseTest.java
+versions:
+  - header:
+      type: test
+      title: MetaResourceBaseTest
+      summary: Base test class that builds a sample MetaResource with a primary key, fields and a relationship for use by other tests.

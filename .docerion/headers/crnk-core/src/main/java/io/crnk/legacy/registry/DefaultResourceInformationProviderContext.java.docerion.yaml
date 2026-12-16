@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/legacy/registry/DefaultResourceInformationProviderContext.java
+versions:
+  - header:
+      type: source
+      title: DefaultResourceInformationProviderContext
+      summary: Default implementation of ResourceInformationProviderContext that delegates resource type resolution, type parsing and object mapping to injected collaborators.

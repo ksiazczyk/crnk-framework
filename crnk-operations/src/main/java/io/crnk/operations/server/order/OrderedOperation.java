@@ -1,9 +1,3 @@
-// ---docerion
-// type: source
-// title: Ordered operation wrapper
-// summary: Wraps an operation with an ordinal index and an optional JSON path used during ordering.
-// ---
-
 package io.crnk.operations.server.order;
 
 import io.crnk.core.engine.internal.dispatcher.path.JsonPath;

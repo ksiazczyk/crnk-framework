@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/provider/MetaProviderBase.java
+versions:
+  - header:
+      type: source
+      title: MetaProviderBase class
+      summary: Default base implementation of the MetaProvider interface returning empty collections.

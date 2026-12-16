@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/internal/repository/ActivitiRepositoryBase.java
+versions:
+  - header:
+      type: test
+      title: ProjectPolymorphicRepository
+      summary: A mock in-memory repository for the ProjectPolymorphic resource, used to exercise polymorphic resource handling in tests.

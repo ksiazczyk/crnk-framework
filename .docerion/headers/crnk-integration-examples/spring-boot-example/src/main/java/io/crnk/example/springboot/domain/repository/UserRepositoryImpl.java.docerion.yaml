@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/repository/UserRepositoryImpl.java
+versions:
+  - header:
+      type: source
+      title: UserRepositoryImpl wraps UserEntity with JPA
+      summary: A JPA entity repository for UserEntity backed by the CRNK JPA base class.

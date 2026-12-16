@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/suite/ExceptionTest.java
+versions:
+  - header:
+      type: test
+      title: ExceptionTest for exception handling
+      summary: JUnit tests covering transport exceptions on invalid URLs and repository access through proxy and interface.

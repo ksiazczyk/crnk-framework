@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/ActionContainerElement.java
+versions:
+  - header:
+      type: source
+      title: ActionContainerElement
+      summary: Holds a list of action IDs and a map of ActionElement instances for a container of UI actions.

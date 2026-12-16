@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-microservice-example/README.md
+versions:
+  - header:
+      type: readme
+      title: spring-boot-microservice-example
+      summary: Documents a Spring Boot microservice example that demonstrates a JSON:API relationship spanning two services and explains how to run it with Gradle.

@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: crnk-ui/src/index.html
+versions:
+  - header:
+      type: source
+      title: Crnk UI HTML entry point
+      summary: HTML entry point that loads the Angular application and renders the app-root component with a splash screen.
+      relations:
+        - references /crnk-ui/src/favicon.ico

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/test/java/io/crnk/internal/boot/cdi/CdiTransactionRunnerTest.java
+versions:
+  - header:
+      type: test
+      title: CdiTransactionRunnerTest
+      summary: JUnit test covering CdiTransactionRunner transaction execution, exception unwrapping, and constructor availability.

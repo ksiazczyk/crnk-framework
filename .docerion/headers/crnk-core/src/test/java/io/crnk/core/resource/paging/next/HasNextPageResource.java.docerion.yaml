@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/paging/next/HasNextPageResource.java
+versions:
+  - header:
+      type: test
+      title: HasNextPageResource
+      summary: Test resource model annotated as a JSON API tasks resource used by the HasNext paging tests.

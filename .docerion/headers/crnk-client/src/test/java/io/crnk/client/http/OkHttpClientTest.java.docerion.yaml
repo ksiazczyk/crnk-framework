@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/http/OkHttpClientTest.java
+versions:
+  - header:
+      type: test
+      title: OkHttp client adapter test
+      summary: Tests the OkHttp adapter by verifying that its listener receives the build callback during a repository query.

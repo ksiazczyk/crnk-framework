@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/model/Task.java
+versions:
+  - header:
+      type: test
+      title: Task model entity
+      summary: CRNK JSON:API model entity for a task with a name, a project relation and meta and links information.

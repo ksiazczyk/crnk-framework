@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/client/RestTemplateAdapterListenerBase.java
+versions:
+  - header:
+      type: source
+      title: RestTemplateAdapterListenerBase
+      summary: Base class providing a default no-op implementation of the RestTemplateAdapterListener interface.

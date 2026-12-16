@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/resource/MetaResource.java
+versions:
+  - header:
+      type: source
+      title: MetaResource meta resource
+      summary: A JSON:API meta resource describing a resource with its type, path, repository and version range.

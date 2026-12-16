@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/suite/InformationClientTest.java
+versions:
+  - header:
+      type: test
+      title: InformationClientTest for information access
+      summary: JUnit test that exercises information access through the CRNK client by extending the information access test base.

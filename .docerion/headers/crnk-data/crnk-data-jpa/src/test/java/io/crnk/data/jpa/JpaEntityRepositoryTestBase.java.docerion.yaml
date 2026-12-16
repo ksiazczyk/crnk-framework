@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/JpaEntityRepositoryTestBase.java
+versions:
+  - header:
+      type: test
+      title: JPA entity repository test base class
+      summary: Abstract base class providing tests for JPA entity repository operations such as find, filter and sort.

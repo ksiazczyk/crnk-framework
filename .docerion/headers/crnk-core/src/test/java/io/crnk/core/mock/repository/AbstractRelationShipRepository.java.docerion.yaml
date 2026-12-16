@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/AbstractRelationShipRepository.java
+versions:
+  - header:
+      type: test
+      title: Abstract relation ship repository
+      summary: Abstract base class providing helper methods to add, remove and manage relations between mock resources in a concurrent map.

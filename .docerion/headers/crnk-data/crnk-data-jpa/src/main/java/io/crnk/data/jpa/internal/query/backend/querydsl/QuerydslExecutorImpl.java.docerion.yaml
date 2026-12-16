@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/backend/querydsl/QuerydslExecutorImpl.java
+versions:
+  - header:
+      type: source
+      title: JpaCriteriaQueryBackend criteria query backend
+      summary: Builds and executes JPA criteria queries for the crnk data JPA module.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dagger-vertx-example/src/main/java/logback.xml
+versions:
+  - header:
+      type: config
+      title: Logback logging configuration
+      summary: Configures the Logback logging framework with a console appender, a formatted logging pattern, and DEBUG-level logging for the io.crnk package.

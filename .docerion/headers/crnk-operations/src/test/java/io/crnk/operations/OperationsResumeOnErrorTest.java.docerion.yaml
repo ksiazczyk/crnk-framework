@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationsResumeOnErrorTest.java
+versions:
+  - header:
+      type: test
+      title: Tests resume on error behavior
+      summary: Tests whether operations roll back or resume when a validation error occurs.

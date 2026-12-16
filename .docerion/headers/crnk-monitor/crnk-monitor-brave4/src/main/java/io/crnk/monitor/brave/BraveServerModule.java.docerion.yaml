@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/main/java/io/crnk/monitor/brave/BraveServerModule.java
+versions:
+  - header:
+      type: source
+      title: BraveServerModule traces repository accesses with a brave filter
+      summary: A crnk module that traces repository accesses by registering a brave repository filter during module setup.

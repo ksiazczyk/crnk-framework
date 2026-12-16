@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/JsonApiField.java
+versions:
+  - header:
+      type: source
+      title: JsonApiField
+      summary: Java annotation that configures the supported features of a field, such as sorting, filtering, and read, write, or delete operations.

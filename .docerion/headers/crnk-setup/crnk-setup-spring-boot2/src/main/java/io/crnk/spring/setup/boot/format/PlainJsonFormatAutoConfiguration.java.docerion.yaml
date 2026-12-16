@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/format/PlainJsonFormatAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonFormatAutoConfiguration
+      summary: Spring Boot auto-configuration that registers a PlainJsonFormatModule bean when the plain-json format module is on the classpath and none is already configured.

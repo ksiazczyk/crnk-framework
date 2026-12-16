@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/annotations/OASAnnotations.java
+versions:
+  - header:
+      type: source
+      title: OASAnnotations applies model annotations to OpenAPI schemas
+      summary: Singleton that applies Swagger model annotations onto OpenAPI schemas, caching parsed models and merging derived schema properties.

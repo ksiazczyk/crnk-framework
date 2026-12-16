@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/RepositoryFilterBase.java
+versions:
+  - header:
+      type: source
+      title: RepositoryFilterBase
+      summary: Base class for RepositoryFilter implementations that forwards calls to the next filter.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/parameters/PageNumber.java
+versions:
+  - header:
+      type: source
+      title: Page number query parameter generator
+      summary: Generates the page[number] query parameter for the requested page index.

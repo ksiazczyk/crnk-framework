@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/BulkTask.java
+versions:
+  - header:
+      type: test
+      title: ClassTestUtils
+      summary: Test helper providing methods to assert that a class has a private or protected constructor.

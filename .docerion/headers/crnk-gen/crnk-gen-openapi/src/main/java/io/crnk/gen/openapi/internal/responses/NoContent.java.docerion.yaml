@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/responses/NoContent.java
+versions:
+  - header:
+      type: source
+      title: No content response generator
+      summary: Generates an OpenAPI response describing a 204 No Content result.

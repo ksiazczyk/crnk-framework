@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/jackson/JacksonModule.java
+versions:
+  - header:
+      type: source
+      title: JacksonModule
+      summary: A Jackson module that registers Crnk serializers and deserializers such as ErrorDataSerializer and LinksInformationSerializer onto an ObjectMapper.

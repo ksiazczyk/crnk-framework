@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/layout/_splash.scss
+versions:
+  - header:
+      type: source
+      title: Splash screen styles
+      summary: SCSS styles for the splash screen with a centered container and an animated loading bar.

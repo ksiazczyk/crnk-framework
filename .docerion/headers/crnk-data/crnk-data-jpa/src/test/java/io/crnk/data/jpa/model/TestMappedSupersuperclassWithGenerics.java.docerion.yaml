@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/TestMappedSupersuperclassWithGenerics.java
+versions:
+  - header:
+      type: test
+      title: TestMappedSupersuperclassWithGenerics
+      summary: Generic mapped superclass with generic fields and element collections for inheritance tests.

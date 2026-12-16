@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/test/java/io/crnk/internal/boot/cdi/model/TaskRepository.java
+versions:
+  - header:
+      type: test
+      title: TaskRepository
+      summary: An in-memory task repository providing save, find, delete and query operations for task entities.

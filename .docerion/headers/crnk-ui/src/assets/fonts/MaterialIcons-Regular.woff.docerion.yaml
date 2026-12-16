@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/fonts/MaterialIcons-Regular.woff
+versions:
+  - header:
+      type: asset
+      title: MaterialIcons-Regular.woff

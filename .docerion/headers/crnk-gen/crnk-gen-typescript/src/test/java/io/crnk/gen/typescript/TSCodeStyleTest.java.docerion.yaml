@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/TSCodeStyleTest.java
+versions:
+  - header:
+      type: test
+      title: TSCodeStyleTest
+      summary: Verifies the TSCodeStyle indentation and line separator defaults and setters.

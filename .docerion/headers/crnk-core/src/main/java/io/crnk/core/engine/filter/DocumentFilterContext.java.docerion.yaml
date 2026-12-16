@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/DocumentFilterContext.java
+versions:
+  - header:
+      type: source
+      title: DocumentFilterContext
+      summary: Interface providing request information to DocumentFilter implementations.

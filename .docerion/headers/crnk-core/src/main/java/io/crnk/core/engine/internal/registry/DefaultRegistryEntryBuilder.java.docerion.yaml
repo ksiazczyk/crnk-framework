@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/registry/DefaultRegistryEntryBuilder.java
+versions:
+  - header:
+      type: source
+      title: Default registry entry builder
+      summary: Implements the RegistryEntryBuilder to construct registry entries from resource information, repositories and relationship repositories.

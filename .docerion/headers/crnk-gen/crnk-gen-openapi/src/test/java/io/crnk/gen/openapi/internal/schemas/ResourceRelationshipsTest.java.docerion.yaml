@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ResourceRelationshipsTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceRelationships schema test
+      summary: Tests that ResourceRelationships builds a relationships object with a composed data oneOf referencing related resource references.

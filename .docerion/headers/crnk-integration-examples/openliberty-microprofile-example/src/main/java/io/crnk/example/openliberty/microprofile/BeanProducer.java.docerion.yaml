@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/java/io/crnk/example/openliberty/microprofile/BeanProducer.java
+versions:
+  - header:
+      type: source
+      title: BeanProducer
+      summary: Produces CDI beans that supply the EntityManager and the CRNK JPA and Home modules for the Open Liberty example.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/repository/ActivitiResourceMapperTest.java
+versions:
+  - header:
+      type: source
+      title: ApproveTask model class
+      summary: Java model class for an approval task with relations to a form and a schedule approval process instance.

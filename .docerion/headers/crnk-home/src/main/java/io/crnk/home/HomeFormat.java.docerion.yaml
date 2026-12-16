@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-home/src/main/java/io/crnk/home/HomeFormat.java
+versions:
+  - header:
+      type: source
+      title: HomeFormat enum of supported output formats
+      summary: Java enum declaring the output formats JSON_HOME and JSON_API supported by the home module.

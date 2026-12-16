@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/responses/ResourceReferenceResponse.java
+versions:
+  - header:
+      type: source
+      title: Resource reference response generator
+      summary: Generates an OpenAPI response for a single JSON:API resource reference.

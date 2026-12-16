@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/TaskWithPagingBehaviorToProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: TaskWithPagingBehaviorToProjectRepository mock relationship repository
+      summary: A mock relationship repository for TaskWithPagingBehavior to Project relationships.

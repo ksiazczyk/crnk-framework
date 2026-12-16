@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/result/ImmediateResultFactory.java
+versions:
+  - header:
+      type: source
+      title: ImmediateResultFactory
+      summary: Factory that creates immediate results and executes all operators on the current thread, with thread-local context management.

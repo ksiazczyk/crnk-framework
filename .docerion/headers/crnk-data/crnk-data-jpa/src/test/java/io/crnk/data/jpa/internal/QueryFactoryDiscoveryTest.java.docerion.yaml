@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/internal/QueryFactoryDiscoveryTest.java
+versions:
+  - header:
+      type: test
+      title: QueryFactoryDiscoveryTest
+      summary: JUnit test checking that QueryFactoryDiscovery resolves QueryDSL and Criteria API factories and integrates with JpaModuleConfig.

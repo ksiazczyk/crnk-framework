@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/path/ResourcePath.java
+versions:
+  - header:
+      type: source
+      title: ResourcePath for resource parts of a path
+      summary: Represents the resource segment of a JSON API path, such as /resource/1, extending JsonPath.

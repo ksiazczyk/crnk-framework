@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/document/ResourceIdentifierTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceIdentifierTest for the ResourceIdentifier class
+      summary: Verifies the equals contract of the ResourceIdentifier class using EqualsVerifier.

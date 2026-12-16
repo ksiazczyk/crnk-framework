@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/document/ResourceIdentifier.java
+versions:
+  - header:
+      type: source
+      title: Resource document object
+      summary: Represents a resource object in a JSON API document with attributes, relationships, links and meta, extending ResourceIdentifier.

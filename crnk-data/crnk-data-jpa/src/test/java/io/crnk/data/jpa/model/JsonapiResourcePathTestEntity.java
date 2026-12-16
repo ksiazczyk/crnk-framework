@@ -1,9 +1,3 @@
-// ---docerion
-// type: test
-// title: JsonapiResourcePathTestEntity test entity
-// summary: A JPA test entity overriding the JSON:API resource type and path via annotation.
-// ---
-
 package io.crnk.data.jpa.model;
 
 import io.crnk.core.resource.annotations.JsonApiResource;

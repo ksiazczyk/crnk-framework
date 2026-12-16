@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/test/java/io/crnk/internal/boot/cdi/model/Task.java
+versions:
+  - header:
+      type: test
+      title: Task
+      summary: A JSON:API resource model representing a task with relations to projects and meta and links information.

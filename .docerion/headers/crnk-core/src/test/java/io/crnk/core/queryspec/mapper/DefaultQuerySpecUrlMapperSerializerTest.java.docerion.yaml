@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/mapper/DefaultQuerySpecUrlMapperSerializerTest.java
+versions:
+  - header:
+      type: test
+      title: ProjectToProjectEagerRepository
+      summary: Eager one-to-one relationship repository mapping Project instances to ProjectEager targets for tests.

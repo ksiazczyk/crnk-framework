@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/module/HttpAdapterAware.java
+versions:
+  - header:
+      type: source
+      title: HttpAdapterAware
+      summary: An interface that modules can implement to gain access to the HttpAdapter implementation.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/mock/models/Task.java
+versions:
+  - header:
+      type: test
+      title: Task mock model
+      summary: JsonApiResource model with multiple Project relations and meta and links information, used for validation.

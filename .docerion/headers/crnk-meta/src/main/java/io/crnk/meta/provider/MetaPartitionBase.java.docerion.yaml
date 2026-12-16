@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/provider/MetaPartitionBase.java
+versions:
+  - header:
+      type: source
+      title: MetaPartitionBase class
+      summary: Abstract base class implementing MetaPartition with type mapping, discovery and allocation of meta elements.

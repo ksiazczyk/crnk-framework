@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/CountryTranslationPK.java
+versions:
+  - header:
+      type: test
+      title: CountryTranslationPK
+      summary: Embeddable composite primary key linking a country and a language for country translation entities.

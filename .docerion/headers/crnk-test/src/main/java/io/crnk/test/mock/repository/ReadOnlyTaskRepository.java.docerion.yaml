@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/ReadOnlyTaskRepository.java
+versions:
+  - header:
+      type: test
+      title: Project to task relationship repository
+      summary: Relationship repository managing project-to-task relationships in a thread-local map.

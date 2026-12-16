@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/test/java/io/crnk/data/PlainJsonTestContainer.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonDocumentDeserializer
+      summary: Jackson deserializer that parses a JSON document tree into a PlainJsonDocument, resolving resources, relationships and errors.

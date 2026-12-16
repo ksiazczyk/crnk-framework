@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/OneToOneTestEntity.java
+versions:
+  - header:
+      type: test
+      title: One-to-one relationship test entity
+      summary: A JPA test entity modeling both uni- and bi-directional lazy one-to-one relationships.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/main/java/io/crnk/gen/gradle/task/ForkedGeneratorMain.java
+versions:
+  - header:
+      type: source
+      title: ForkedGeneratorMain generation entry point
+      summary: The main entry point executed by ForkedGenerateTask, which loads configuration, builds a runtime context and runs the meta resolver to generate stubs.

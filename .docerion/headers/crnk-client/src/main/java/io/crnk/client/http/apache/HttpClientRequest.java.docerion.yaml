@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/apache/HttpClientRequest.java
+versions:
+  - header:
+      type: source
+      title: HttpClientRequest request implementation
+      summary: Wraps an Apache HTTP request, mapping HTTP methods to request classes and executing them through the client.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/ResourceIdControllerTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceIdControllerTest for @JsonApiRelationId
+      summary: Tests usage of @JsonApiRelationId by exercising POST and PATCH operations on relation identifiers.

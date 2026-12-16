@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/EntityManagerProducer.java
+versions:
+  - header:
+      type: source
+      title: Ordered operation wrapper
+      summary: Wraps an operation with an ordinal index and an optional JSON path used during ordering.

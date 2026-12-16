@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/handlers/BaseExceptionMapper.java
+versions:
+  - header:
+      type: test
+      title: BaseExceptionMapper abstract test fixture
+      summary: Abstract base class providing default no-op implementations of the ExceptionMapper interface for use as a test fixture.

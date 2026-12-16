@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/error/ErrorResponse.java
+versions:
+  - header:
+      type: source
+      title: ErrorResponse holding error data and HTTP status
+      summary: Holds a collection of error data together with an HTTP status and can convert itself into a JSON API response or a server response document.

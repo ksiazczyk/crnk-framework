@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/path/PathBuilderTest.java
+versions:
+  - header:
+      type: test
+      title: PathBuilderTest
+      summary: A JUnit test that verifies PathBuilder produces correct JSON paths for empty, flat, and nested resource paths.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/JsonApiMediaTypeTest.java
+versions:
+  - header:
+      type: test
+      title: JsonApiMediaTypeTest
+      summary: Asserts that JsonApiMediaType has a private constructor.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/mock/SimpleTestModule.java
+versions:
+  - header:
+      type: test
+      title: SimpleTestModule
+      summary: CRNK module that registers the SimpleTask repository and an exception mapper for the mock test setup.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/internal/ServletPropertiesProvider.java
+versions:
+  - header:
+      type: source
+      title: ServletPropertiesProvider servlet config
+      summary: Provides crnk properties by delegating to the init parameters of a servlet ServletConfig.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/list/DefaultResourceList.java
+versions:
+  - header:
+      type: source
+      title: DefaultResourceList implementation
+      summary: Default implementation of the ResourceList interface that carries links and meta information alongside the resource list.

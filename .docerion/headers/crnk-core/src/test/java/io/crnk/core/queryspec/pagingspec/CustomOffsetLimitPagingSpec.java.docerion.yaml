@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/pagingspec/CustomOffsetLimitPagingSpec.java
+versions:
+  - header:
+      type: source
+      title: CustomOffsetLimitPagingSpec
+      summary: A helper class extending OffsetLimitPagingSpec, used as a fixture within the paging spec test suite.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/SerializerUtil.java
+versions:
+  - header:
+      type: source
+      title: SerializerUtil
+      summary: Serializes and deserializes resource links as either JSON attributes or JSON objects.

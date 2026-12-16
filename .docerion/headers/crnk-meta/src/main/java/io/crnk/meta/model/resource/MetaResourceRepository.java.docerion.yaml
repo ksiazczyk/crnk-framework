@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/resource/MetaResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: MetaResourceRepository meta resource
+      summary: A JSON:API meta resource describing a repository backing a resource, including bulk and exposed flags.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/pagingspec/NumberSizePagingSpec.java
+versions:
+  - header:
+      type: source
+      title: SortSpec sort direction specification
+      summary: Java class representing a sort specification with a path and ascending or descending direction, including factory methods and reversal support.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/test/java/io/crnk/data/PlainTextRepositoryAccessClientTest.java
+versions:
+  - header:
+      type: test
+      title: PlainTextRepositoryAccessClientTest
+      summary: Client test for basic repository access that also inspects the HTTP methods and paths issued by the client.

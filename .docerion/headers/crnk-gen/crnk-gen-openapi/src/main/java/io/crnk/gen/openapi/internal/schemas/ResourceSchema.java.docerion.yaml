@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/ResourceSchema.java
+versions:
+  - header:
+      type: source
+      title: ResourceSchema generator
+      summary: Defines a JSON:API resource schema without the enclosing top-level document.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/jackson/NullableSerializer.java
+versions:
+  - header:
+      type: source
+      title: NullableSerializer
+      summary: Serializes Nullable wrapper values, emitting a JSON null when empty or the contained object when present.

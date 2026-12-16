@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/utils/CoreClassTestUtils.java
+versions:
+  - header:
+      type: test
+      title: CoreClassTestUtils
+      summary: Provides test helpers asserting that utility classes expose private or protected constructors.

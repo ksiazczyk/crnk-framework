@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/dispatcher/Response.java
+versions:
+  - header:
+      type: source
+      title: Response class
+      summary: Class holding an HTTP status code and document, converting them into an HttpResponse with a serialized body.

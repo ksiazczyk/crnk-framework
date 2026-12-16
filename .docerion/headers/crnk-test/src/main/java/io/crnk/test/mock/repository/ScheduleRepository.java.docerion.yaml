@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/ScheduleRepository.java
+versions:
+  - header:
+      type: config
+      title: crnk-validation build configuration
+      summary: Gradle build configuration declaring compile and test dependencies for the crnk-validation module.

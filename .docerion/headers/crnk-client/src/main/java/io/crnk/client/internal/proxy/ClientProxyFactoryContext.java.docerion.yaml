@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/proxy/ClientProxyFactoryContext.java
+versions:
+  - header:
+      type: source
+      title: ClientProxyFactoryContext interface
+      summary: Context interface providing the module registry and collection factory used by the proxy factory.

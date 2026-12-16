@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/ResourcePermissionInformation.java
+versions:
+  - header:
+      type: source
+      title: ResourcePermissionInformation
+      summary: Interface that lets MetaInformation classes expose the resource permission filled in by the security module.

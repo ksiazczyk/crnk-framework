@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ResourceResponseSchemaTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceResponseSchema test
+      summary: Tests that ResourceResponseSchema composes Success with a data property referencing ResourceTypeResourceSchema.

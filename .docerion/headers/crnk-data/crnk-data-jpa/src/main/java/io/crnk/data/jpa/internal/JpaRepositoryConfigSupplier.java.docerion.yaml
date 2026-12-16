@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/JpaRepositoryConfigSupplier.java
+versions:
+  - header:
+      type: source
+      title: JpaModule
+      summary: CRNK module that registers JPA repositories, providers, and configuration.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/model/MetaInterfaceTest.java
+versions:
+  - header:
+      type: test
+      title: MetaInterfaceTest for interface instantiation
+      summary: Test that instantiates a MetaInterface, with a placeholder for future meaningful assertions.

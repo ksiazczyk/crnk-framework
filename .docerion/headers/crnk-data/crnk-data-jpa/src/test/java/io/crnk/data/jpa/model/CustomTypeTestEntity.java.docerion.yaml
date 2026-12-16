@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/CustomTypeTestEntity.java
+versions:
+  - header:
+      type: test
+      title: CustomTypeTestEntity
+      summary: JPA entity storing a custom non-embeddable serializable type to test custom attribute handling.

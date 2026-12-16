@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/test/java/io/crnk/data/PlainTextFormatIntTest.java
+versions:
+  - header:
+      type: test
+      title: PlainTextFormatIntTest
+      summary: A JUnit integration test that exercises the plain JSON format module through a Jersey test server, verifying GET, JSON API access, and CRUD operations on tasks and projects.

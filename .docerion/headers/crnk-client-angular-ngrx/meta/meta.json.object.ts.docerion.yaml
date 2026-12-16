@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.json.object.ts
+versions:
+  - header:
+      type: source
+      title: Meta JSON object model and query path
+      summary: Meta model and query path for a JSON object resource extending a data object in the CRNK meta schema.

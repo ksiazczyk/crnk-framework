@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/registry/HierarchicalResourceRegistryPart.java
+versions:
+  - header:
+      type: source
+      title: HierarchicalResourceRegistryPart
+      summary: A hierarchical ResourceRegistryPart that organizes child parts by path prefix and delegates lookups accordingly.

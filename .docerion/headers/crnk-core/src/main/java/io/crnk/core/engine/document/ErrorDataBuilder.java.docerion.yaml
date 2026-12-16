@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/document/ErrorDataBuilder.java
+versions:
+  - header:
+      type: source
+      title: Response value object
+      summary: Holds an HTTP status code and a document, and converts them into an HttpResponse with a serialized JSON body.

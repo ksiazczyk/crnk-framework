@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/ErrorDataTest.java
+versions:
+  - header:
+      type: test
+      title: ErrorDataTest
+      summary: Verifies the ErrorData equals and hashCode contract, JSON serialization round-trip, and toString output.

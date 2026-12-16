@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/BulkResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: BulkResourceRepository interface
+      summary: Java interface extending ResourceRepository to modify multiple resources simultaneously, supporting bulk save, create and delete operations for performance with bulk imports.

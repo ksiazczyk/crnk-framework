@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/e2e/app.e2e-spec.ts
+versions:
+  - header:
+      type: test
+      title: End-to-end test for the movie management app
+      summary: Protractor Jasmine end-to-end test that navigates to the app and asserts the welcome message displays.

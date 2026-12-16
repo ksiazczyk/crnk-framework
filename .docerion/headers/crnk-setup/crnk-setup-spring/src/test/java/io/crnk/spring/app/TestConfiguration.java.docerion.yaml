@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/test/java/io/crnk/spring/app/TestConfiguration.java
+versions:
+  - header:
+      type: test
+      title: TestConfiguration for Crnk Spring integration tests
+      summary: Spring test configuration that wires up CrnkBoot, service discovery, query spec mapping, paging behavior, and a servlet module for integration tests.

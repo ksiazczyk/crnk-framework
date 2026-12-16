@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/mapper/JsonFilterSpecMapperTest.java
+versions:
+  - header:
+      type: test
+      title: DefaultQuerySpecUrlMapperSerializerTest
+      summary: Verifies that query specs serialize into correctly formed resource URLs with expected query parameters.

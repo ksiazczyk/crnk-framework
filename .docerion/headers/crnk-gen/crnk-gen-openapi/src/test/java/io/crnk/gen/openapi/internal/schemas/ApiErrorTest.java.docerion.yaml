@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/ApiErrorTest.java
+versions:
+  - header:
+      type: test
+      title: ApiError schema test
+      summary: Verifies that the ApiError schema is an object schema exposing the id, links, status, code, title, detail, source and meta properties.

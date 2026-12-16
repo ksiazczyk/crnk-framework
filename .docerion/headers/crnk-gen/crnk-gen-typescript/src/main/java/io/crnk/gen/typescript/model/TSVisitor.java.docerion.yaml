@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSVisitor.java
+versions:
+  - header:
+      type: source
+      title: TSVisitor interface
+      summary: Visitor interface for traversing the TypeScript model element hierarchy.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/boot/CrnkProperties.java
+versions:
+  - header:
+      type: source
+      title: CrnkProperties
+      summary: Holds configuration property constants controlling Crnk behavior such as resource domain, include behavior, and paging.

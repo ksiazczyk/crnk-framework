@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/registry/ResourceRegistry.java
+versions:
+  - header:
+      type: source
+      title: ResourceRegistry
+      summary: A ResourceRegistryPart exposing convenience methods for finding entries and resolving resource URLs through the Module API.

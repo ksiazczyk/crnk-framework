@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/FacetResource.java
+versions:
+  - header:
+      type: source
+      title: FacetResource
+      summary: JSON:API resource representing a facet with its resource type, name, labels, grouped values and groups.

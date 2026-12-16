@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/RepositoryFilter.java
+versions:
+  - header:
+      type: source
+      title: RepositoryFilter
+      summary: Interface to intercept calls to repositories and modify requests, results and meta information.

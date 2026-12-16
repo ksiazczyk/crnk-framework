@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/RestrictedQueryParamsMembers.java
+versions:
+  - header:
+      type: source
+      title: RestrictedQueryParamsMembers enum
+      summary: Enum listing the restricted query parameter members such as filter, sort, pagination and include for collections.

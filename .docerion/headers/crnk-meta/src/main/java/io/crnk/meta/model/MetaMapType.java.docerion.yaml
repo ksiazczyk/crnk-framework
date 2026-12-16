@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaMapType.java
+versions:
+  - header:
+      type: source
+      title: MetaMapType map type meta model
+      summary: Declares the MetaMapType meta model class holding a lazily serialized key type reference.

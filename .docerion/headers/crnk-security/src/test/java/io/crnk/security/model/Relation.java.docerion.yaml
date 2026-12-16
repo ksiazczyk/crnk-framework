@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/model/Relation.java
+versions:
+  - header:
+      type: test
+      title: Relation helper class
+      summary: Generic comparable relation linking a source to a target id via a field name, used in security tests.

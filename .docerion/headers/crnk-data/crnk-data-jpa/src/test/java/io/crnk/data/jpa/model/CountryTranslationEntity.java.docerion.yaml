@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/CountryTranslationEntity.java
+versions:
+  - header:
+      type: test
+      title: CountryTranslationEntity
+      summary: JPA country translation entity holding an embedded id and text, used as a test fixture.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/parameters/ContentType.java
+versions:
+  - header:
+      type: source
+      title: Content-Type header parameter generator
+      summary: Generates the Content-Type header parameter with the CRnk JSON API media type enum.

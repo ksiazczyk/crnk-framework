@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/RelationshipsDeleteControllerTest.java
+versions:
+  - header:
+      type: test
+      title: RelationshipsDeleteControllerTest for relationship deletion
+      summary: Tests the RelationshipsDeleteController for accepting and deleting to-one relationship requests.

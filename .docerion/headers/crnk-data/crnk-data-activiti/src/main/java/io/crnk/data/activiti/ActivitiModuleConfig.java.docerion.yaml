@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/ActivitiModuleConfig.java
+versions:
+  - header:
+      type: source
+      title: ActivitiModuleConfig
+      summary: Configuration holder for the Activiti module that stores the date-time mapper and maps process instances and task repositories.

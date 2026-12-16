@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/util/EntityManagerProducer.java
+versions:
+  - header:
+      type: test
+      title: EntityManagerProducer test helper
+      summary: Test helper exposing a persistence-context EntityManager for use in JPA test cases.

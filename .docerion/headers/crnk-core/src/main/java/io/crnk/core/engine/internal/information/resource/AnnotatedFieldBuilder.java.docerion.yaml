@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/information/resource/AnnotatedFieldBuilder.java
+versions:
+  - header:
+      type: source
+      title: ExceptionMapperLookup interface
+      summary: Interface that provides the list of registered exception mappers used to build the exception handling registry.

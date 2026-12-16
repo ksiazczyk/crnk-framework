@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/apache/HttpClientBuilderFactory.java
+versions:
+  - header:
+      type: source
+      title: HttpClientBuilderFactory interface
+      summary: Deprecated interface allowing a module to contribute a custom HttpClientBuilder, kept for Brave compatibility.

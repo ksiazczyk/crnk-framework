@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/resources/logback.xml
+versions:
+  - header:
+      type: config
+      title: Logback logging configuration for tests
+      summary: Configures the Logback logging framework for test runs, sending WARN-level output to the console.

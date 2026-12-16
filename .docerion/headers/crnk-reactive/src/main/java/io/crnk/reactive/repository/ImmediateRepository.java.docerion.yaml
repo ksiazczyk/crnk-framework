@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/main/java/io/crnk/reactive/repository/ImmediateRepository.java
+versions:
+  - header:
+      type: source
+      title: ImmediateRepository annotation
+      summary: Java annotation marking a non-reactive repository as immediate so calls are not moved to worker threads.

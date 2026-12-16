@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/approval/ApprovalProcessInstance.java
+versions:
+  - header:
+      type: source
+      title: ApprovalProcessInstance abstract approval resource
+      summary: Abstract resource representing an approval process instance with resource identifiers and values.

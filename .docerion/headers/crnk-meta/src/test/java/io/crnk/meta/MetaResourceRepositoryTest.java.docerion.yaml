@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/MetaResourceRepositoryTest.java
+versions:
+  - header:
+      type: test
+      title: MetaRelationshipRepositoryImplTest
+      summary: Tests the relationship repository implementation for finding targets and rejecting read-only operations.

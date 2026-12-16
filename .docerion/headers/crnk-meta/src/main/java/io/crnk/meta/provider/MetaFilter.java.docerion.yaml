@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/provider/MetaFilter.java
+versions:
+  - header:
+      type: source
+      title: MetaFilter interface
+      summary: Interface defining a meta filter that can customize MetaElement per request, such as applying security rules.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/HistoricTaskRepository.java
+versions:
+  - header:
+      type: test
+      title: Bulk task repository interface
+      summary: Interface declaring bulk repository operations for bulk task resources.

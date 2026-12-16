@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/reactive/ReactiveTestModule.java
+versions:
+  - header:
+      type: test
+      title: ReactiveTestModule
+      summary: A test module that registers reactive and non-reactive repositories plus naming and exception strategies for the CRNK framework.

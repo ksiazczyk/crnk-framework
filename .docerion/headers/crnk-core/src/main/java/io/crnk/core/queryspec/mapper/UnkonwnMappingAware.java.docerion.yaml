@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/UnkonwnMappingAware.java
+versions:
+  - header:
+      type: source
+      title: UnkonwnMappingAware
+      summary: Interface tracking whether unknown attributes and parameters are allowed during mapping.

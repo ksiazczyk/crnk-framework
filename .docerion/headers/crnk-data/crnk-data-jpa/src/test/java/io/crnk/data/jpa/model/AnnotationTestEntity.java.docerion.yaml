@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/AnnotationTestEntity.java
+versions:
+  - header:
+      type: test
+      title: AnnotationTestEntity
+      summary: JPA entity combining lob, column, embeddable and many-to-one relationships to exercise annotation-based mapping in tests.

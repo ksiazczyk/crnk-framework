@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/UuidTestEntity.java
+versions:
+  - header:
+      type: test
+      title: UuidTestEntity
+      summary: Entity using a UUID as its primary key for identifier type testing.

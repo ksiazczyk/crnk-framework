@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/test/java/io/crnk/ui/PresentationTask.java
+versions:
+  - header:
+      type: test
+      title: PresentationTask
+      summary: Test resource model for a presentation task linked to a project.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/QueryPathResolver.java
+versions:
+  - header:
+      type: source
+      title: QueryPathResolver
+      summary: Interface translating parameter paths between JSON and Java naming for query spec operations.

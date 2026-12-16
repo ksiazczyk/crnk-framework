@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-microservice-example/src/main/java/io/crnk/example/springboot/microservice/MicroServiceApplication.java
+versions:
+  - header:
+      type: source
+      title: MicroServiceApplication entry point
+      summary: Launches the task and project microservices within the same JVM for demonstration, each on its own server port.

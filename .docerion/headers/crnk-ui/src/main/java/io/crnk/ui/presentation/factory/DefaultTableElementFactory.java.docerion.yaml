@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/factory/DefaultTableElementFactory.java
+versions:
+  - header:
+      type: source
+      title: WrapperElement
+      summary: Presentation element wrapping a nested component within a singular value element.

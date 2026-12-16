@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/autoconfigure/CrnkSecurityAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkSecurityAutoConfiguration for the security module
+      summary: Auto-configures the crnk security module and a Spring security module bean, applying any SecurityModuleConfigurer.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-home/src/test/java/io/crnk/home/JsonHomeFormatTest.java
+versions:
+  - header:
+      type: test
+      title: JsonHomeFormatTest
+      summary: Verifies that the home module returns JSON Home format responses and handles content negotiation correctly.

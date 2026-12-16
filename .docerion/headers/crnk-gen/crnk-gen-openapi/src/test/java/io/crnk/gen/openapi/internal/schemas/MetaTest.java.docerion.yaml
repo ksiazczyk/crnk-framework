@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/MetaTest.java
+versions:
+  - header:
+      type: test
+      title: Meta schema test
+      summary: Verifies that the Meta schema is an object schema allowing additional properties with no defined properties.

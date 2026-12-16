@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/ResourceFilterDirectory.java
+versions:
+  - header:
+      type: source
+      title: ResourceFilterDirectory interface
+      summary: Interface that checks all repository filters whether a given type or field is filtered and verifies field access.

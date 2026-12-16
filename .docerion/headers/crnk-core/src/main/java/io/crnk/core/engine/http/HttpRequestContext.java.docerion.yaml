@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpRequestContext.java
+versions:
+  - header:
+      type: source
+      title: HttpRequestContext
+      summary: Interface extending the request context base with methods for content negotiation, unwrapping and request attributes.

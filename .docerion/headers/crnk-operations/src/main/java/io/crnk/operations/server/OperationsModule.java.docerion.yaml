@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/server/OperationsModule.java
+versions:
+  - header:
+      type: source
+      title: OperationsModule
+      summary: CRnK module that applies a set of operations, manages filters, ordering strategies, and request processing.

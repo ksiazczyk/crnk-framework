@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/binding/crnk.binding.module.ts
+versions:
+  - header:
+      type: source
+      title: DataTableBinding for data tables
+      summary: TypeScript DataTableBinding that connects a data table implementation to the NGRX JSON API store.

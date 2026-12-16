@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/client/RestTemplateRequest.java
+versions:
+  - header:
+      type: source
+      title: RestTemplateRequest
+      summary: Builds and executes HTTP requests through Spring's RestTemplate, invoking listeners and returning a RestTemplateResponse.

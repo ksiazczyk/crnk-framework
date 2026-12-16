@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/repository/ActivitiModuleTest.java
+versions:
+  - header:
+      type: source
+      title: ApproveForm model class
+      summary: Java model class representing an approval form resource for the Activiti example test suite.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/test/java/io/crnk/example/springboot/simple/SpringBootSimpleExampleApplicationTests.java
+versions:
+  - header:
+      type: test
+      title: SpringBootSimpleExampleApplicationTests
+      summary: Demonstrates RestAssured and CrnkClient test cases covering repository access, relationships and UI endpoints for the example.

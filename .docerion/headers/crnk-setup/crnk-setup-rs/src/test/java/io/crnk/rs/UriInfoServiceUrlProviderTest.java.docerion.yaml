@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/UriInfoServiceUrlProviderTest.java
+versions:
+  - header:
+      type: test
+      title: UriInfoServiceUrlProviderTest
+      summary: Verifies that generated self and related links use the correct service URL from the request UriInfo.

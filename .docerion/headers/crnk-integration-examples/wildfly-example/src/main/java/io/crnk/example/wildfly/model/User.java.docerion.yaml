@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/wildfly-example/src/main/java/io/crnk/example/wildfly/model/User.java
+versions:
+  - header:
+      type: source
+      title: User JSON:API resource model
+      summary: A JSON:API resource model describing a user with profile fields, interests, and identity-based equality.

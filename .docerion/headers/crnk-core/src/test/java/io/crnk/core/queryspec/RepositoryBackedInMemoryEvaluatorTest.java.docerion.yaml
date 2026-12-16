@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/RepositoryBackedInMemoryEvaluatorTest.java
+versions:
+  - header:
+      type: test
+      title: RepositoryBackedInMemoryEvaluatorTest
+      summary: JUnit test that verifies InMemoryEvaluator filtering on relation identifiers using a repository-backed CrnkBoot instance.

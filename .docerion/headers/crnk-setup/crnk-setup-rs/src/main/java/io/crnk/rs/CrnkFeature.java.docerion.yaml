@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/CrnkFeature.java
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration declaring compile and test dependencies for the Crnk JAX-RS module.

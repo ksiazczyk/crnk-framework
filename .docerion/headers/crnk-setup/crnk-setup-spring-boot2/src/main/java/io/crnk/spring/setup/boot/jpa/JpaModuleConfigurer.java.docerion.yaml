@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/jpa/JpaModuleConfigurer.java
+versions:
+  - header:
+      type: source
+      title: JpaModuleConfigurer
+      summary: Interface allowing custom configuration of the Crnk JPA module configuration.

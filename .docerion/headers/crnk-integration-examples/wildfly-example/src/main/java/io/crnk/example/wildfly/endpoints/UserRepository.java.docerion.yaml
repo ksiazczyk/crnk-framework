@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/wildfly-example/src/main/java/io/crnk/example/wildfly/endpoints/UserRepository.java
+versions:
+  - header:
+      type: source
+      title: UserRepository
+      summary: A CRnK in-memory resource repository for User that handles CRUD operations and seeds sample users on construction.

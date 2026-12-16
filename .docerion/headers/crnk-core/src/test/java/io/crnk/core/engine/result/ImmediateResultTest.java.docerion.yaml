@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/result/ImmediateResultTest.java
+versions:
+  - header:
+      type: test
+      title: ImmediateResultFactory test
+      summary: JUnit test verifying ImmediateResultFactory behavior, including non-async operation, thread context handling, and unsupported subscribe and error-resume operations.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/app/rxjs-operators.ts
+versions:
+  - header:
+      type: source
+      title: RxJS operator imports
+      summary: Imports RxJS operators used throughout the application.

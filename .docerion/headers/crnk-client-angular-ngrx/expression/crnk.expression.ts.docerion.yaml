@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/expression/crnk.expression.ts
+versions:
+  - header:
+      type: source
+      title: Expression interfaces and base classes
+      summary: Defines TypeScript interfaces and base classes for constructing query expressions, including path, comparison, and boolean operations.

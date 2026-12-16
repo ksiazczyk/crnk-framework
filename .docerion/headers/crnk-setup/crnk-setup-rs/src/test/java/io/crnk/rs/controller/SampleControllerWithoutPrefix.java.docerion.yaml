@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/controller/SampleControllerWithoutPrefix.java
+versions:
+  - header:
+      type: test
+      title: SampleControllerWithoutPrefix
+      summary: Sample JAX-RS controller without a path prefix used as a fixture in controller tests.

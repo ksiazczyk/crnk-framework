@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSType.java
+versions:
+  - header:
+      type: source
+      title: TSType interface
+      summary: Interface for TypeScript types that can be converted to an interface type.

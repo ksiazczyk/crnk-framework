@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/approval/ApprovalManagerFactory.java
+versions:
+  - header:
+      type: source
+      title: ApprovalManagerFactory provides a singleton instance
+      summary: Provides a deprecated singleton instance of the ApprovalManager for use across the example.

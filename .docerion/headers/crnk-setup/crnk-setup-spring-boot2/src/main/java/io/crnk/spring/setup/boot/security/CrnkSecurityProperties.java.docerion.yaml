@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/security/CrnkSecurityProperties.java
+versions:
+  - header:
+      type: source
+      title: CrnkSecurityProperties
+      summary: Binds the crnk.security configuration properties, including the enabled flag that controls whether the security module is active.

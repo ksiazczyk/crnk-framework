@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/inheritance/repositories/cyclic/CyclicResourceCRepository.java
+versions:
+  - header:
+      type: source
+      title: CyclicResourceCRepository
+      summary: A repository implementation for CyclicResourceC that extends ResourceRepositoryBase and returns an empty list for findAll queries.

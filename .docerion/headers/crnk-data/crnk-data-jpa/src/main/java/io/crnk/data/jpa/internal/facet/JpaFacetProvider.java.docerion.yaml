@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/facet/JpaFacetProvider.java
+versions:
+  - header:
+      type: source
+      title: JpaFacetProvider
+      summary: Implements the facet provider that computes grouped facet values for JPA entity repositories using JPA criteria queries.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/OASGenerator.java
+versions:
+  - header:
+      type: source
+      title: OpenAPIGeneratorModule
+      summary: Generator module that wires the OASGenerator to the meta lookup and runs OpenAPI specification generation.

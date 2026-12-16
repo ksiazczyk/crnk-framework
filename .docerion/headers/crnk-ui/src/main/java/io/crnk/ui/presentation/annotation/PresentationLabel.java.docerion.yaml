@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/annotation/PresentationLabel.java
+versions:
+  - header:
+      type: source
+      title: PresentationLabel annotation
+      summary: A Java runtime annotation that labels presentation fields with a metadata nature value.

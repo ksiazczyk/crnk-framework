@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/layout/_main.scss
+versions:
+  - header:
+      type: source
+      title: Main layout styles
+      summary: SCSS partial defining the main layout structure, including the topbar, menu, overlay behavior, and main content area styling.

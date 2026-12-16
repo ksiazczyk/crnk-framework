@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/ResourceFieldInformationProvider.java
+versions:
+  - header:
+      type: source
+      title: ResourceFieldInformationProvider interface
+      summary: Interface providing information needed to serialize or skip resource fields.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/parser/ToStringStringMapper.java
+versions:
+  - header:
+      type: source
+      title: ToStringStringMapper
+      summary: Abstract mapper that converts values to strings using toString.

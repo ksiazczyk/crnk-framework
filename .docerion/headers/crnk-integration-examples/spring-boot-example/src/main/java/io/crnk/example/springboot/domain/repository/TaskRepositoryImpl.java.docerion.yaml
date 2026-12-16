@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/repository/TaskRepositoryImpl.java
+versions:
+  - header:
+      type: source
+      title: TaskRepositoryImpl manages tasks in memory
+      summary: An in-memory implementation of TaskRepository that manages tasks with an atomic id generator and query spec support.

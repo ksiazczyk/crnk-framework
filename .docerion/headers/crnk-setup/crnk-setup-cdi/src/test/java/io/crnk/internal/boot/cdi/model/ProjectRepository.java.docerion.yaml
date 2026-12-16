@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/test/java/io/crnk/internal/boot/cdi/model/ProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: ProjectRepository
+      summary: An in-memory JSON:API resource repository for project entities backed by CDI.

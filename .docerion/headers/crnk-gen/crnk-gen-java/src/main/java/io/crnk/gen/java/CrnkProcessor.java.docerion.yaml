@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-java/src/main/java/io/crnk/gen/java/CrnkProcessor.java
+versions:
+  - header:
+      type: source
+      title: CrnkProcessor annotation processor
+      summary: A Java annotation processor that generates type-safe QuerySpec and PathSpec classes by inspecting resource classes annotated with JsonApiResource and JsonApiEmbeddable.

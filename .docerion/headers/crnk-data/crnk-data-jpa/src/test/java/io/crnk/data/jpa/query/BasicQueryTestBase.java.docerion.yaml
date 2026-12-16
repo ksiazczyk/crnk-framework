@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/BasicQueryTestBase.java
+versions:
+  - header:
+      type: test
+      title: Basic query test base for JPA
+      summary: Abstract base class providing JPA query test helpers for crnk-data-jpa.

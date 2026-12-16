@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dropwizard-simple-example/src/main/java/io/crnk/example/dropwizard/simple/domain/model/Project.java
+versions:
+  - header:
+      type: source
+      title: Project domain model for CRNK JSON:API
+      summary: A Java domain model class annotated for CRNK JSON:API, representing a project with an id and a name.

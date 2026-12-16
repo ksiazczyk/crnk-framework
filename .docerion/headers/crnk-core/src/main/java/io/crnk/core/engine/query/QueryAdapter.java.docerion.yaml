@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/query/QueryAdapter.java
+versions:
+  - header:
+      type: source
+      title: QueryAdapter
+      summary: Interface defining the contract for query adapters that expose included relations, fields, resource information, and query context.

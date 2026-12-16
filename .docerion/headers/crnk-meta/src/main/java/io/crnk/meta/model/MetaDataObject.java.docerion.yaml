@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaDataObject.java
+versions:
+  - header:
+      type: source
+      title: MetaDataObject
+      summary: Abstract meta model element describing a data object with attributes, keys, interfaces and subtype relationships.

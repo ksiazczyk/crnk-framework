@@ -1,9 +1,3 @@
-// ---docerion
-// type: source
-// title: QuerydslQueryFactory class
-// summary: Factory implementing JpaQueryFactory that builds QuerydslQuery instances and supports translation interceptors and computed attributes.
-// ---
-
 package io.crnk.data.jpa.integration;
 
 import io.crnk.core.resource.meta.JsonLinksInformation;

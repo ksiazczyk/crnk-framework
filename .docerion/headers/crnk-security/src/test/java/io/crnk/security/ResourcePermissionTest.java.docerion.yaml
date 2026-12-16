@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/ResourcePermissionTest.java
+versions:
+  - header:
+      type: test
+      title: ResourcePermission test
+      summary: JUnit test covering ResourcePermission set operations, hashing, equality and string representation.

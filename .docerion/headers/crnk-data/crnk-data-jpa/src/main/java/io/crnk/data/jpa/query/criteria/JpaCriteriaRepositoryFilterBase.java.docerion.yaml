@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/criteria/JpaCriteriaRepositoryFilterBase.java
+versions:
+  - header:
+      type: source
+      title: JpaCriteriaRepositoryFilterBase
+      summary: Base implementation of the criteria repository filter with no-op filtering behavior.

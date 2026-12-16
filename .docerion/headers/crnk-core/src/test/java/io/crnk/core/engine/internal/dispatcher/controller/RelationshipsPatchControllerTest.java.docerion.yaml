@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/RelationshipsPatchControllerTest.java
+versions:
+  - header:
+      type: test
+      title: RelationshipsPatchControllerTest
+      summary: JUnit test for the RelationshipsPatchController covering accept/deny decisions and adding to-one relationships.

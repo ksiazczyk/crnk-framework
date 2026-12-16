@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/internal/typed/PathSpecBase.java
+versions:
+  - header:
+      type: source
+      title: PathSpecBase abstract typed path spec
+      summary: Abstract base class for typed path specs that provides sorting, filtering and path appending operations backed by a bound spec.

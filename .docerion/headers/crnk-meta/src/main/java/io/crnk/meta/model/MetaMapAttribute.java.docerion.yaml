@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaMapAttribute.java
+versions:
+  - header:
+      type: source
+      title: MetaMapAttribute map-valued attribute
+      summary: Implements MetaMapAttribute, a map-valued attribute backed by a MetaMapType and key string.

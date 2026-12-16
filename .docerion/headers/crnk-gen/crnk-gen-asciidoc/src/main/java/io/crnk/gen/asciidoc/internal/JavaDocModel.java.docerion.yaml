@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/JavaDocModel.java
+versions:
+  - header:
+      type: source
+      title: JavaDocModel
+      summary: Parses Javadoc XML documents into ClassDocModel entries for later documentation generation.

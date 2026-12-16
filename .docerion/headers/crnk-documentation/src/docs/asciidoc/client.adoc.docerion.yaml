@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/client.adoc
+versions:
+  - header:
+      type: reference
+      title: dataaccess
+      summary: AsciiDoc chapter documenting the data access support provided by Crnk.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-home/src/test/java/io/crnk/home/JsonApiFormatTest.java
+versions:
+  - header:
+      type: test
+      title: JsonApiFormatTest
+      summary: Verifies that the home module returns JSON API format responses and handles content negotiation and subdirectories correctly.

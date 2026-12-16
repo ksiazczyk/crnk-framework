@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/repository/ReadOnlyResourceRepositoryBaseTest.java
+versions:
+  - header:
+      type: test
+      title: ReadOnlyResourceRepositoryBaseTest.java

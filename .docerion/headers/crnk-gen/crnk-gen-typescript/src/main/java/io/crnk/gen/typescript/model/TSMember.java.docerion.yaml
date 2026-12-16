@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSMember.java
+versions:
+  - header:
+      type: source
+      title: TSMember abstract class
+      summary: Abstract base for TypeScript members carrying name, type, nullability and visibility.

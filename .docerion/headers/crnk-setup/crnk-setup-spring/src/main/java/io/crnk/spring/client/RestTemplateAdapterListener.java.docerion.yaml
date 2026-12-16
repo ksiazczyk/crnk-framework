@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/client/RestTemplateAdapterListener.java
+versions:
+  - header:
+      type: source
+      title: RestTemplateAdapterListener
+      summary: Interface for native listeners notified when the underlying RestTemplate is built.

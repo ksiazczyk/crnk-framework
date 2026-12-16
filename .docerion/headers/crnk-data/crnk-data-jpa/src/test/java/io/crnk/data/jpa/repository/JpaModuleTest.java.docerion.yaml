@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/repository/JpaModuleTest.java
+versions:
+  - header:
+      type: test
+      title: JpaModuleTest for module configuration and constructor
+      summary: Verifies that the JpaModule has a protected constructor and that resource classes can be removed from the module.

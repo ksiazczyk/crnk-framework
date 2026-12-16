@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/foward/ForwardingDirection.java
+versions:
+  - header:
+      type: source
+      title: ForwardingDirection
+      summary: Enum that selects whether relationship calls are forwarded to the owning or the opposite side resource repository.

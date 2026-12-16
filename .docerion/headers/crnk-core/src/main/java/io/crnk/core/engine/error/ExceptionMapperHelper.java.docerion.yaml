@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/error/ExceptionMapperHelper.java
+versions:
+  - header:
+      type: source
+      title: ExceptionMapperHelper with static error mapping utilities
+      summary: Static helpers that build error responses from throwables, extract error messages, and decide whether a mapper accepts a given response.

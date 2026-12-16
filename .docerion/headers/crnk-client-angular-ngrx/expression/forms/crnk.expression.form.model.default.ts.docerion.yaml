@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/expression/forms/crnk.expression.form.model.default.ts
+versions:
+  - header:
+      type: config
+      title: Karma test runner configuration
+      summary: Karma test runner configuration that compiles TypeScript specs with karma-typescript and runs them in Chrome.

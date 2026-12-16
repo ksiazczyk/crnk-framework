@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-vertx/src/test/java/io/crnk/setup/vertx/suite/ExceptionVertxTest.java
+versions:
+  - header:
+      type: test
+      title: ExceptionVertxTest
+      summary: Vertx test class that runs the CRNK exception access test suite against a Vert.x-backed test container.

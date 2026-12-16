@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/ScheduleStatus.java
+versions:
+  - header:
+      type: source
+      title: ScheduleStatus
+      summary: JSON:API resource model representing a schedule status with an id and description.

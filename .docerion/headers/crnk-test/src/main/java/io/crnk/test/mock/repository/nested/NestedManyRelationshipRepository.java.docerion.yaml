@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/nested/NestedManyRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: NestedManyRelationshipRepository
+      summary: Relationship repository implementing many-target nested relationships between PostComment and NestedRelatedResource.

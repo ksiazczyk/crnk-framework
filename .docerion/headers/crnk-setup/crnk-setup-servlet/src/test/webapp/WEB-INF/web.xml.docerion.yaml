@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/webapp/WEB-INF/web.xml
+versions:
+  - header:
+      type: config
+      title: web.xml
+      summary: Web application deployment descriptor that configures the SampleCrnkFilter and SampleCrnkServlet for the Crnk servlet integration example.

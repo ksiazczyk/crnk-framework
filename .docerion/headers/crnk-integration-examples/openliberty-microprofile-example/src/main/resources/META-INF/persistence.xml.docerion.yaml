@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/resources/META-INF/persistence.xml
+versions:
+  - header:
+      type: config
+      title: JPA persistence unit configuration
+      summary: Defines the TEST_LIBERTY JPA persistence unit backed by an in-memory H2 database.

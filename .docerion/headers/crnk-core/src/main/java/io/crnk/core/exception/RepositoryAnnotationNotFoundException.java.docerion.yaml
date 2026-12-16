@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/RepositoryAnnotationNotFoundException.java
+versions:
+  - header:
+      type: source
+      title: RepositoryAnnotationNotFoundException
+      summary: Exception thrown when a repository annotation for a resource cannot be found.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/DependencyOrderStrategyTest.java
+versions:
+  - header:
+      type: source
+      title: Operation order strategy interface
+      summary: Interface defining the contract for ordering a list of operations into an ordered sequence.

@@ -1,9 +1,3 @@
-// ---docerion
-// type: test
-// title: ManyToManyTestEntity test entity
-// summary: One side of a many-to-many relationship used in JPA relation tests.
-// ---
-
 package io.crnk.data.jpa.model;
 
 import javax.persistence.Entity;

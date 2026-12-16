@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/exception/SpringExceptionModule.java
+versions:
+  - header:
+      type: source
+      title: SpringExceptionModule registers the bean exception mapper
+      summary: CRNK module that registers the BeanExceptionMapper so Spring bean creation errors are handled consistently.

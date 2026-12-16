@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/CrnkInitializationException.java
+versions:
+  - header:
+      type: source
+      title: CrnkInitializationException
+      summary: CrnkInitializationException covers exceptions thrown during Crnk startup such as building the resource registry.

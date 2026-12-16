@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/app/browse/index.ts
+versions:
+  - header:
+      type: source
+      title: Browse module exports
+      summary: Barrel file that re-exports the browse service and component.

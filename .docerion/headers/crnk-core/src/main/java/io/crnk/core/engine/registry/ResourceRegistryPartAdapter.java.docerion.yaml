@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/registry/ResourceRegistryPartAdapter.java
+versions:
+  - header:
+      type: source
+      title: ResourceRegistryPartAdapter
+      summary: An empty adapter implementing ResourceRegistryPartListener for handling registry part change events.

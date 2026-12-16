@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/client/RestTemplateAdapter.java
+versions:
+  - header:
+      type: source
+      title: RestTemplateAdapter
+      summary: Implements the CRNK HttpAdapter interface by delegating HTTP operations to Spring's RestTemplate, managing listeners and network timeouts.

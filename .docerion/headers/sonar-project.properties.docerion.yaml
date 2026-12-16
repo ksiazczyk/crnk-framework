@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: sonar-project.properties
+versions:
+  - header:
+      type: config
+      title: SonarQube project configuration
+      summary: Provides the required metadata for SonarQube code analysis such as the project key, language and source encoding.

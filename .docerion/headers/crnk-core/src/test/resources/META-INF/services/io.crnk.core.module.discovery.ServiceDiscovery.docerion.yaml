@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/resources/META-INF/services/io.crnk.core.module.discovery.ServiceDiscovery
+versions:
+  - header:
+      type: test
+      title: ServiceDiscovery test service provider
+      summary: A Java ServiceLoader configuration file that registers the TestServiceDiscovery implementation for module discovery tests.

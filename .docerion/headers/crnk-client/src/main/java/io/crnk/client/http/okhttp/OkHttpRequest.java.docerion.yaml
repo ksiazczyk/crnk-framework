@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/okhttp/OkHttpRequest.java
+versions:
+  - header:
+      type: source
+      title: OkHttpRequest HTTP request wrapper
+      summary: Builds and executes an OkHttp request, exposing headers, body and method while notifying listeners before and after execution.

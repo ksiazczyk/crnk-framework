@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/nested/NestedOneRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: NestedOneRelationshipRepository
+      summary: Relationship repository implementing one-target nested relationships between OneNestedRepository and NestedRelatedResource.

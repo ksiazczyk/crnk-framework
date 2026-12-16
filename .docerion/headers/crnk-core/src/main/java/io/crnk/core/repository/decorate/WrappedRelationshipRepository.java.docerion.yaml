@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/decorate/WrappedRelationshipRepository.java
+versions:
+  - header:
+      type: source
+      title: WrappedRelationshipRepository decorator
+      summary: Deprecated decorator wrapping a RelationshipRepository, superseded by the one and many relationship wrappers.

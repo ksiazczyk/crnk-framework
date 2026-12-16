@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/okhttp/OkHttpResponse.java
+versions:
+  - header:
+      type: source
+      title: OkHttpResponse HTTP response wrapper
+      summary: Wraps an OkHttp response and exposes its status, body, headers and message through the HttpAdapterResponse contract.

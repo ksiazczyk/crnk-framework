@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/test/java/io/crnk/data/facet/setup/FacetedProject.java
+versions:
+  - header:
+      type: test
+      title: FacetedProject
+      summary: JSON:API resource model for a faceted project carrying name and priority facet attributes.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/test/crnk.test.editor.component.html
+versions:
+  - header:
+      type: source
+      title: Meta resource base
+      summary: Defines the base MetaResourceBase resource model and its query result types.

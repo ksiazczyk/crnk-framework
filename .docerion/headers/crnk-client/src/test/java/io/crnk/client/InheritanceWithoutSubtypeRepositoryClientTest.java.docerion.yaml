@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/InheritanceWithoutSubtypeRepositoryClientTest.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapter
+      summary: Implements the HttpAdapter interface using an OkHttp client to build and send HTTP requests.

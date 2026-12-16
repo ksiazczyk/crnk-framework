@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/resource/ReactiveServletTestContainer.java
+versions:
+  - header:
+      type: test
+      title: ReactiveServletTestContainer
+      summary: Test container implementation that wires the reactive test module, client, and boot for reactive servlet tests.

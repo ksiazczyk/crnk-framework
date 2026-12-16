@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/module/TestResource.java
+versions:
+  - header:
+      type: test
+      title: TestResource
+      summary: Minimal JSON:API resource model used as a fixture in tests.

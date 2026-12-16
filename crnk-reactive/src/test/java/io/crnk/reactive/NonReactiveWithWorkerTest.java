@@ -1,9 +1,3 @@
-// ---docerion
-// type: source
-// title: ReactiveOneRelationshipRepository interface
-// summary: Interface for reactive repositories managing single-valued relationships, including finding and setting one relation.
-// ---
-
 package io.crnk.reactive;
 
 import io.crnk.core.boot.CrnkBoot;

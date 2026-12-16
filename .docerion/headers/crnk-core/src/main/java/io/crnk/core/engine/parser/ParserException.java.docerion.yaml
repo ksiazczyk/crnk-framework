@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/parser/ParserException.java
+versions:
+  - header:
+      type: source
+      title: ParserException
+      summary: Exception raised when a string cannot be parsed.

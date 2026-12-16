@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/querydsl/EmbeddableIdQuerydslTest.java
+versions:
+  - header:
+      type: test
+      title: EmbeddableIdQuerydslTest uses the Querydsl factory
+      summary: Test that uses the Querydsl query factory for embeddable id query scenarios.

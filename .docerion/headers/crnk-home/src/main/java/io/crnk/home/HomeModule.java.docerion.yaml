@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-home/src/main/java/io/crnk/home/HomeModule.java
+versions:
+  - header:
+      type: source
+      title: HomeModule listing available resources in the root directory
+      summary: Implements the Crnk home module that displays a list of available resources in the root directory and registers its request processor and document filter.

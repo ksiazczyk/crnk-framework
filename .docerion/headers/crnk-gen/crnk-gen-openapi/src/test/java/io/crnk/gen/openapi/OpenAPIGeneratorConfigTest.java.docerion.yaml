@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/OpenAPIGeneratorConfigTest.java
+versions:
+  - header:
+      type: test
+      title: OpenAPIGeneratorConfigTest
+      summary: JUnit test verifying default and custom configuration values of the OpenAPIGeneratorConfig class.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/HttpAdapterListener.java
+versions:
+  - header:
+      type: source
+      title: HttpAdapterListener interface
+      summary: Declares the HttpAdapterListener interface that receives callbacks for outgoing requests and incoming responses.

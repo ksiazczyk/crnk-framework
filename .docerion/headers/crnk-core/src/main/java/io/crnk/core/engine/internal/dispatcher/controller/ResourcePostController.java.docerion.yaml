@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/ResourcePostController.java
+versions:
+  - header:
+      type: source
+      title: ResourcePostController
+      summary: Handles POST requests by building new entities from request bodies and persisting them through the repository.

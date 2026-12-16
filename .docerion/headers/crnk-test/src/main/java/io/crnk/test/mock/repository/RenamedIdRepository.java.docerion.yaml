@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/RenamedIdRepository.java
+versions:
+  - header:
+      type: test
+      title: Relation id test repository
+      summary: Repository for relation id test resources backed by a hash map.

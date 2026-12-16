@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/internal/ValidationClientModuleFactoryTest.java
+versions:
+  - header:
+      type: test
+      title: ValidationClientModuleFactoryTest
+      summary: JUnit test asserting that the ServiceLoader discovers the ValidationModule and MetaModule client module factories.

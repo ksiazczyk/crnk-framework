@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/operations/index.ts
+versions:
+  - header:
+      type: source
+      title: Operations barrel exports
+      summary: Barrel file that re-exports the operations effects and module for consumers of the operations folder.

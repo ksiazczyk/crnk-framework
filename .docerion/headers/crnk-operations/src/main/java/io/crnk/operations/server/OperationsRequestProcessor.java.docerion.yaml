@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/server/OperationsRequestProcessor.java
+versions:
+  - header:
+      type: source
+      title: OperationsRequestProcessor
+      summary: HTTP request processor that handles JSON Patch operations and returns their responses.

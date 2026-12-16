@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/model/ScheduleApprovalValues.java
+versions:
+  - header:
+      type: source
+      title: JSON:API model class for schedule approval values
+      summary: Model class implementing the ApprovalValues interface for schedule approval values.

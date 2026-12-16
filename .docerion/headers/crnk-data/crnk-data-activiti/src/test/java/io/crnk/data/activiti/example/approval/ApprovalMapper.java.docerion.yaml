@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/approval/ApprovalMapper.java
+versions:
+  - header:
+      type: source
+      title: ApprovalMapper converts entities to approval values
+      summary: Maps Schedule entities to and from ApprovalValues for use in approval process instances.

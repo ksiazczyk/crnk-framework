@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/expression/forms/crnk.expression.form.module.ts
+versions:
+  - header:
+      type: source
+      title: Expression form module
+      summary: Angular module that declares and exports the directives binding expressions to form controls.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/main/java/io/crnk/validation/internal/ValidationClientModuleFactory.java
+versions:
+  - header:
+      type: source
+      title: ValidationClientModuleFactory source code
+      summary: Client module factory that creates and returns the crnk validation module for client-side usage.

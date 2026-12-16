@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/controller/ControllerTest.java
+versions:
+  - header:
+      type: test
+      title: Abstract ControllerTest base class
+      summary: Abstract JUnit test base class that sets up a task repository and verifies controller collection and resource responses.

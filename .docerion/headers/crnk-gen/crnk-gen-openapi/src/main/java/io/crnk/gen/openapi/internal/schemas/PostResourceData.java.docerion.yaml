@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/PostResourceData.java
+versions:
+  - header:
+      type: source
+      title: PostResourceData schema generator
+      summary: Generates the OpenAPI schema for POST resource data by composing reference, post attributes and post relationships.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/resource.adoc
+versions:
+  - header:
+      type: source
+      title: NestedPost
+      summary: Implements the POST operation to add a resource to a nested relationship.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/resource/InheritanceWithoutSubtypeRepositoryTest.java
+versions:
+  - header:
+      type: test
+      title: Inheritance Without Subtype Repository Test
+      summary: JUnit test verifying resource registry behavior when inheritance is used without a dedicated subtype repository.

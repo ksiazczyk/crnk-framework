@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/FacetModuleConfig.java
+versions:
+  - header:
+      type: source
+      title: FacetModuleConfig
+      summary: Holds a map of facet resource information keyed by resource type, used to configure the facet module.

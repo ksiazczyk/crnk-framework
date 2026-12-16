@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: gradle/wrapper/gradle-wrapper.jar
+versions:
+  - header:
+      type: asset
+      title: gradle-wrapper.jar

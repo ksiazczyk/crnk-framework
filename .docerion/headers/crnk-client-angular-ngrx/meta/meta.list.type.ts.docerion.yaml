@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/meta/meta.list.type.ts
+versions:
+  - header:
+      type: source
+      title: crnk-client-angular-ngrx module exports
+      summary: Re-exports the binding, expression, stub, meta, operations and query modules of the CRNK Angular ngrx client.

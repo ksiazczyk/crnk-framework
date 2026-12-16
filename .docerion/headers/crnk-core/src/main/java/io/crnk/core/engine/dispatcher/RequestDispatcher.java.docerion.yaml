@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/dispatcher/RequestDispatcher.java
+versions:
+  - header:
+      type: source
+      title: RequestDispatcher interface
+      summary: Interface that processes an HTTP request context and dispatches requests, with deprecated methods retained for backward compatibility.

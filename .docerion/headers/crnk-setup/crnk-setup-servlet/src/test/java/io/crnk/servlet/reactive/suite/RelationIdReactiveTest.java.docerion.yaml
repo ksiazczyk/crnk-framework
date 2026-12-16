@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/suite/RelationIdReactiveTest.java
+versions:
+  - header:
+      type: test
+      title: RelationIdReactiveTest
+      summary: Spring Boot test that verifies relation id access behavior for the reactive servlet by extending RelationIdAccessTestBase.

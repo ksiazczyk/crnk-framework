@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/OASGeneratorTest.java
+versions:
+  - header:
+      type: test
+      title: OASGeneratorTest
+      summary: Compares generated OpenAPI YAML and JSON output against gold reference files in both sorted and unsorted forms.

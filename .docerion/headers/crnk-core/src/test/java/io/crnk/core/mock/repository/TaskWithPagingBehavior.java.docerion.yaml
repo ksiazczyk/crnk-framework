@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/TaskWithPagingBehavior.java
+versions:
+  - header:
+      type: test
+      title: TaskWithPagingBehavior mock JSON:API resource model
+      summary: A mock JSON:API resource model configured with custom paging behavior.

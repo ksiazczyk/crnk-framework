@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/RepositoryInstanceNotFoundException.java
+versions:
+  - header:
+      type: source
+      title: RepositoryInstanceNotFoundException
+      summary: Exception thrown when the repository instance for a resource cannot be found.

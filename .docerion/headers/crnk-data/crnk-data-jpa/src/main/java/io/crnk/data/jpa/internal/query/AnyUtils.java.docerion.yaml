@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/AnyUtils.java
+versions:
+  - header:
+      type: source
+      title: JpaQueryFactoryImpl
+      summary: Implements the JpaQueryFactory that creates JPA criteria query instances for entity classes.

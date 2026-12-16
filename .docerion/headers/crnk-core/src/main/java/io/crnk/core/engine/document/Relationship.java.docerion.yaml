@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/document/Relationship.java
+versions:
+  - header:
+      type: source
+      title: ErrorDataBuilder
+      summary: Builder that assembles ErrorData with id, links, status, code, title, detail, source pointer, source parameter and meta information.

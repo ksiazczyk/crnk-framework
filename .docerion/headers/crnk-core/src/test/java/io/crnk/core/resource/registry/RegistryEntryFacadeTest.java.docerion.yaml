@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/registry/RegistryEntryFacadeTest.java
+versions:
+  - header:
+      type: test
+      title: RegistryEntryFacadeTest
+      summary: JUnit tests exercising CRUD operations on the resource registry facade, including find, save, delete, create and filtered queries against a mock repository.

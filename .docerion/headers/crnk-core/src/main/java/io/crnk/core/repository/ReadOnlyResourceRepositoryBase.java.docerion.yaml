@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/ReadOnlyResourceRepositoryBase.java
+versions:
+  - header:
+      type: source
+      title: ReadOnlyResourceRepositoryBase
+      summary: Abstract base class that forbids mutating operations by throwing MethodNotAllowedException for save, create and delete.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/ContainerElement.java
+versions:
+  - header:
+      type: source
+      title: ContainerElement
+      summary: Interface defining a container element that exposes a list of child presentation elements.

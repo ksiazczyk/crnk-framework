@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/DataTableElement.java
+versions:
+  - header:
+      type: source
+      title: DataTableElement
+      summary: A data table presentation element combining columns, pagination, editing options, and an editable flag.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/FilterOperatorElement.java
+versions:
+  - header:
+      type: source
+      title: FilterOperatorElement
+      summary: Holds a default filter operator and the list of operators available for a filter.

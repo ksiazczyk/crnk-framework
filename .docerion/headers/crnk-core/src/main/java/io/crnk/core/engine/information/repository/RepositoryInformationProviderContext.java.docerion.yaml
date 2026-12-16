@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/repository/RepositoryInformationProviderContext.java
+versions:
+  - header:
+      type: source
+      title: Repository information provider context
+      summary: Context interface providing the resource information builder, type parser and information builder used during repository information construction.

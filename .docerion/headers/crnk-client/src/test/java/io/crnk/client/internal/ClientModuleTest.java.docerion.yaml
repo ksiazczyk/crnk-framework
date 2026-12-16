@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/internal/ClientModuleTest.java
+versions:
+  - header:
+      type: test
+      title: ClientModuleTest
+      summary: JUnit test asserting the ClientModule reports the expected module name.

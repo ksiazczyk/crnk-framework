@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/util/ResourceFieldComparator.java
+versions:
+  - header:
+      type: test
+      title: ResourceFieldComparator for test ordering
+      summary: Comparator that orders ResourceField instances by their JSON name for use in test assertions.

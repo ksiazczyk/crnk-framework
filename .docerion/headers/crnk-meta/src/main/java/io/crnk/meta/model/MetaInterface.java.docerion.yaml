@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaInterface.java
+versions:
+  - header:
+      type: source
+      title: MetaInterface
+      summary: Meta data object representing a Java interface.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/ClientHttpRequestContext.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapterListener interface
+      summary: Interface for listeners that can hook into the builder of the OkHttp client before it is initialized.

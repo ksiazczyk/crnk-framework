@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/base/theme/_misc.scss
+versions:
+  - header:
+      type: test
+      title: Test container interface
+      summary: Interface abstracting the test container used to run repository access tests.

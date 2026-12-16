@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: .editorconfig
+versions:
+  - header:
+      type: source
+      title: CRNK binding module exports
+      summary: Re-exports all CRNK Angular ngrx binding modules through a single barrel entry point.

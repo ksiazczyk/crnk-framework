@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSParameter.java
+versions:
+  - header:
+      type: source
+      title: TSParameter class
+      summary: Class representing a TypeScript function parameter with a name, type and nullability.

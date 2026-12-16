@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/TypescriptUtilsTest.java
+versions:
+  - header:
+      type: test
+      title: TypescriptUtilsTest
+      summary: Tests the getNestedInterface helper methods of TypescriptUtils, including null and error handling.

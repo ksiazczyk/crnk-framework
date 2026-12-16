@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/TaskWithLookup.java
+versions:
+  - header:
+      type: source
+      title: TaskWithLookup model with lookup include behaviors
+      summary: JsonApiResource model demonstrating lookup include behaviors on project relations.

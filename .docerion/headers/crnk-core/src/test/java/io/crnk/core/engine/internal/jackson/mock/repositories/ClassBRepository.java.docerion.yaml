@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/jackson/mock/repositories/ClassBRepository.java
+versions:
+  - header:
+      type: test
+      title: ClassBRepository mock repository
+      summary: A mock in-memory repository for the ClassB test model, extending InMemoryResourceRepository.

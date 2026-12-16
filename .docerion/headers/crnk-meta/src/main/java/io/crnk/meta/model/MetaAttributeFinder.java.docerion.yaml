@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaAttributeFinder.java
+versions:
+  - header:
+      type: source
+      title: TypedMetaElementFactory
+      summary: Interface for factories that create meta elements for a given Java type within a factory context.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/resource/ExecutionResource.java
+versions:
+  - header:
+      type: source
+      title: ExecutionResource JSON:API model
+      summary: Defines a JSON:API resource model for Activiti execution entities with fields for activity, tenant, and lifecycle state.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/TableColumnElement.java
+versions:
+  - header:
+      type: source
+      title: TableColumnElement source class
+      summary: A wrapper element describing a table column with id, label, editability, sortability and an optional filter.

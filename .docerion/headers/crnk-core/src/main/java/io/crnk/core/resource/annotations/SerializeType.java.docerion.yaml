@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/SerializeType.java
+versions:
+  - header:
+      type: source
+      title: SerializeType enum
+      summary: A Java enum defining serialization strategies for relationship fields, controlling whether ids and inclusions are serialized.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/java/io/crnk/example/openliberty/microprofile/HelloController.java
+versions:
+  - header:
+      type: source
+      title: HelloController
+      summary: A JAX-RS singleton endpoint that answers GET requests at /hello with a greeting.

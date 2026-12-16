@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-microservice-example/src/main/java/io/crnk/example/springboot/microservice/task/TaskTestDataLoader.java
+versions:
+  - header:
+      type: source
+      title: Task test data loader
+      summary: Spring configuration that seeds the task repository with sample task entries on startup.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/action/JerseyActionStubFactory.java
+versions:
+  - header:
+      type: source
+      title: JerseyActionStubFactory Jersey implementation
+      summary: Jersey-based implementation of ActionStubFactory that builds stubs using a JAX-RS client and WebResourceFactory.

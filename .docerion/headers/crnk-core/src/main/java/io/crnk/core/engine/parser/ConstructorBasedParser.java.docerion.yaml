@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/parser/ConstructorBasedParser.java
+versions:
+  - header:
+      type: source
+      title: ConstructorBasedParser
+      summary: A StringParser implementation that converts input strings into objects by invoking a supplied constructor via reflection.

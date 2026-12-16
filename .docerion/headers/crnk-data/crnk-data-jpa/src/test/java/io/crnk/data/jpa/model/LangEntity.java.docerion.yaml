@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/LangEntity.java
+versions:
+  - header:
+      type: test
+      title: LangEntity test entity
+      summary: A JPA test entity with read-only columns that are neither insertable nor updatable.

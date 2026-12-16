@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/responses/StaticResponsesTest.java
+versions:
+  - header:
+      type: test
+      title: StaticResponsesTest for standard API responses
+      summary: Tests that StaticResponses generates the standard set of 16 API responses.

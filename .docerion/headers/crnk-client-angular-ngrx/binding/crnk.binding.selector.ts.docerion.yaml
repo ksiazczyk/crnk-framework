@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/binding/crnk.binding.selector.ts
+versions:
+  - header:
+      type: source
+      title: CrnkBindingUtils helpers
+      summary: Utility helpers for query parameter handling and resource identifier conversion in the binding layer.

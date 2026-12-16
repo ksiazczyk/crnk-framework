@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/list/LinksContainer.java
+versions:
+  - header:
+      type: source
+      title: LinksContainer interface
+      summary: Interface exposing an ObjectNode for links, used by list implementations that need Jackson node access.

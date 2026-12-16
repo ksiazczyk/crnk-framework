@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/HttpAdapter.java
+versions:
+  - header:
+      type: source
+      title: HttpAdapter interface
+      summary: Defines the HttpAdapter interface that manages listeners, creates requests, and configures receive timeouts for HTTP communication.

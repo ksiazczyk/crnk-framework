@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/internal/ServletSecurityProvider.java
+versions:
+  - header:
+      type: source
+      title: ServletSecurityProvider servlet security checks
+      summary: Implements crnk security by delegating role and authentication checks to the underlying servlet request.

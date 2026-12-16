@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/RepositoryBulkRequestFilterChain.java
+versions:
+  - header:
+      type: source
+      title: RepositoryBulkRequestFilterChain
+      summary: Interface managing the chain of repository filters to perform a bulk request.

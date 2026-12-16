@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/Predicate2.java
+versions:
+  - header:
+      type: source
+      title: ResourceRegistryImpl
+      summary: Implements the resource registry by tracking resource definitions, caching base types and notifying listeners of changes.

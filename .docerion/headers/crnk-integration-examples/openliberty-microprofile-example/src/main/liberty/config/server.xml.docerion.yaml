@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/liberty/config/server.xml
+versions:
+  - header:
+      type: config
+      title: Open Liberty server configuration
+      summary: Open Liberty server configuration defining MicroProfile features, HTTP endpoints, web application, metrics, keystore, and JWT settings.

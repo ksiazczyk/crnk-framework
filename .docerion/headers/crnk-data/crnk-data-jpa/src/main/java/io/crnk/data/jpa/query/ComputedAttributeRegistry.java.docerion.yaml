@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/ComputedAttributeRegistry.java
+versions:
+  - header:
+      type: source
+      title: ComputedAttributeRegistry for registered computed attributes
+      summary: Interface holding the computed attributes registered to a JpaQueryFactory per entity type.

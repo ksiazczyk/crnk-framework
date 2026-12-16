@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/discovery/EmptyServiceDiscovery.java
+versions:
+  - header:
+      type: source
+      title: EmptyServiceDiscovery
+      summary: A no-op ServiceDiscovery that returns empty lists for all instance lookups.

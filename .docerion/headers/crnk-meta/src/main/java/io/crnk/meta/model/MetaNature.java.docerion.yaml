@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaNature.java
+versions:
+  - header:
+      type: source
+      title: MetaNature typed value maps
+      summary: Holds typed maps of strings, integers, doubles and booleans, including their array variants, as meta nature data.

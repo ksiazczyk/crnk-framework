@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/ResourceFilterBase.java
+versions:
+  - header:
+      type: source
+      title: ResourceFilterBase class
+      summary: Base class for ResourceFilter that grants full access to all resources and fields by default.

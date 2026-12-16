@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/e2e/app.po.ts
+versions:
+  - header:
+      type: test
+      title: Page object for the movie management app
+      summary: Protractor page object that navigates to the app and reads the heading text for e2e tests.

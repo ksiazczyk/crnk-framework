@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/jersey-example/src/main/java/io/crnk/example/jersey/domain/repository/ProjectRepository.java
+versions:
+  - header:
+      type: source
+      title: ProjectRepository interface
+      summary: Interface defining the CRnK repository for Project resources, declaring pagination meta and link contracts.

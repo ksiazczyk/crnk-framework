@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-base/src/main/java/io/crnk/gen/base/GeneratorModuleConfigBase.java
+versions:
+  - header:
+      type: source
+      title: GeneratorModuleConfigBase
+      summary: Abstract base class for module configuration with an enabled flag and generation directory.

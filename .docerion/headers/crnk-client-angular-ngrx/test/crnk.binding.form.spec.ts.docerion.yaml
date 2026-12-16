@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/test/crnk.binding.form.spec.ts
+versions:
+  - header:
+      type: ci
+      title: Build workflow
+      summary: A GitHub Actions workflow that builds the project on push and pull request events using Ubuntu with AdoptOpenJDK 8.

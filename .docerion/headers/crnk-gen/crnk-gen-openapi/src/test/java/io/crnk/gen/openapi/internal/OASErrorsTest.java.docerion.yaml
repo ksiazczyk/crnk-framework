@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/OASErrorsTest.java
+versions:
+  - header:
+      type: test
+      title: OASErrorsTest
+      summary: Verifies that OASErrors.generateStandardApiErrorResponses returns 4xx and 5xx responses with descriptions and a Failure schema reference.

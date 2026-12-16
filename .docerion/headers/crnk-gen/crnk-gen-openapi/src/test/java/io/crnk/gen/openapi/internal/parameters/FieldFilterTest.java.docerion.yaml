@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/parameters/FieldFilterTest.java
+versions:
+  - header:
+      type: test
+      title: FieldFilter parameter test
+      summary: JUnit test verifying that the FieldFilter parameter exposes the filter[id] query parameter with a string schema.

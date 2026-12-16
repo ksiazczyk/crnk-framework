@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/suite/InformationReactiveTest.java
+versions:
+  - header:
+      type: test
+      title: InformationReactiveTest
+      summary: Spring Boot test that verifies information access behavior for the reactive servlet by extending InformationAccessTestBase.

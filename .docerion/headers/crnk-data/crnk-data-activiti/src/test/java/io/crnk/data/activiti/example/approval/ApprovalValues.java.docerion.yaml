@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/approval/ApprovalValues.java
+versions:
+  - header:
+      type: source
+      title: ApprovalValues marker interface
+      summary: Marker interface for approval value objects used across the approval example.

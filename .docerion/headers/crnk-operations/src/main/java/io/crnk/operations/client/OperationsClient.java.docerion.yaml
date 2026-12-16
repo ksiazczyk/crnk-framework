@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/main/java/io/crnk/operations/client/OperationsClient.java
+versions:
+  - header:
+      type: source
+      title: OperationsClient wraps CrnkClient for operations
+      summary: Wraps a CrnkClient and creates OperationsCall instances to queue and execute operations.

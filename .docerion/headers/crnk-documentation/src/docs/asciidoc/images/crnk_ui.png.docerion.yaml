@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/images/crnk_ui.png
+versions:
+  - header:
+      type: asset
+      title: crnk_ui.png

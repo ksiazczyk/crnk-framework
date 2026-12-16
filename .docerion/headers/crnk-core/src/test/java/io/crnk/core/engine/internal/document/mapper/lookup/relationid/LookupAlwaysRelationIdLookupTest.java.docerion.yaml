@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/lookup/relationid/LookupAlwaysRelationIdLookupTest.java
+versions:
+  - header:
+      type: source
+      title: JsonApiExposed annotation for repository exposure
+      summary: Annotation deciding whether a repository is exposed on the JSON API endpoint, enabled by default but configurable.

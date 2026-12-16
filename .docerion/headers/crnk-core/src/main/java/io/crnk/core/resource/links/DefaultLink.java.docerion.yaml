@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/links/DefaultLink.java
+versions:
+  - header:
+      type: source
+      title: DefaultLink link implementation
+      summary: Default implementation of the Link interface, holding href, rel, anchor, params, describedby and meta fields for a single link.

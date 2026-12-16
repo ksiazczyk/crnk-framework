@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/schemas/Pagination.java
+versions:
+  - header:
+      type: source
+      title: Pagination.java

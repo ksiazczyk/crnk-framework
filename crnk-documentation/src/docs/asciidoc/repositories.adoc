@@ -1,9 +1,3 @@
-// ---docerion
-// type: source
-// title: NestedPatch
-// summary: Implements the PATCH operation to update a nested relationship to a related resource.
-// ---
-
 # Repositories
 
 The modelled resources and relationships must be complemented by a corresponding

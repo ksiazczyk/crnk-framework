@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/AsciidocGeneratorConfig.java
+versions:
+  - header:
+      type: config
+      title: AsciidocGeneratorConfig
+      summary: Configuration class holding settings for the AsciiDoc generator, including output directories, section base depth, document title, and excluded prefixes.

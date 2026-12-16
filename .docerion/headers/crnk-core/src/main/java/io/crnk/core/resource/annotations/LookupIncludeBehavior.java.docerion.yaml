@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/LookupIncludeBehavior.java
+versions:
+  - header:
+      type: source
+      title: LookupIncludeBehavior enum
+      summary: A Java enum defining the relationship inclusion lookup strategy, from default fallback to always fetching from relationship repositories.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/dto/RelatedDTO.java
+versions:
+  - header:
+      type: source
+      title: RelatedDTO JSON:API resource
+      summary: A JSON:API resource DTO defining a related data model with an id and a string value, used as a fixture in the JPA test suite.

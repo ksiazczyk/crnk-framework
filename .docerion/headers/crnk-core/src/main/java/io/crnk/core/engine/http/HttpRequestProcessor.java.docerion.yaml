@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpRequestProcessor.java
+versions:
+  - header:
+      type: source
+      title: HttpRequestProcessor
+      summary: Interface for processing HTTP requests with default async and reactive support hooks.

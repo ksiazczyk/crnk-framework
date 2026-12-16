@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/CrnkJpaProperties.java
+versions:
+  - header:
+      type: source
+      title: CrnkJpaProperties
+      summary: Spring Boot configuration properties for crnk-data-jpa covering query factory type, enabled and expose all settings.

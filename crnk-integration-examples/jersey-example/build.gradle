@@ -1,9 +1,3 @@
-// ---docerion
-// type: config
-// title: jersey-example build configuration
-// summary: Configures the Java application plugin and lists the dependencies required to run the Jersey integration example.
-// ---
-
 apply plugin: 'java'
 
 apply plugin: 'application'

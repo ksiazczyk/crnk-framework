@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/PageNumberSizeClientTest.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapterListenerBase
+      summary: Base class providing a default no-op implementation of OkHttpAdapterListener.

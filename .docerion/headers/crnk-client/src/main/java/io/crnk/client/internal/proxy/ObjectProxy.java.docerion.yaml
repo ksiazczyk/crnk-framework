@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/proxy/ObjectProxy.java
+versions:
+  - header:
+      type: source
+      title: ObjectProxy interface
+      summary: Interface describing proxy objects with a URL and a loaded state.

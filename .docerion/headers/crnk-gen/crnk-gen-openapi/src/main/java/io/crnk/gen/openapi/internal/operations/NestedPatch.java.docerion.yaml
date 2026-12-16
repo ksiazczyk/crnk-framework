@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/operations/NestedPatch.java
+versions:
+  - header:
+      type: source
+      title: NestedPatch
+      summary: Nested patch operation that updates a relationship to a related resource and documents the OpenAPI path.

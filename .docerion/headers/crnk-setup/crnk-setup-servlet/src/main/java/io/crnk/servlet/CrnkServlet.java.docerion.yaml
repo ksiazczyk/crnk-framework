@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/CrnkServlet.java
+versions:
+  - header:
+      type: source
+      title: CrnkServlet abstract base servlet
+      summary: Abstract base servlet that integrates Crnk-core, bootstrapping the boot instance and distinguishing JSON API requests from other requests.

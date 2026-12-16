@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/http/OkHttpAdapterTest.java
+versions:
+  - header:
+      type: test
+      title: OkHttp adapter initialization test
+      summary: Checks that listeners and receive timeouts cannot be configured on the OkHttp adapter after initialization.

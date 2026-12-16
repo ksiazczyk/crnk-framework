@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/model/MovieInfo.java
+versions:
+  - header:
+      type: test
+      title: MovieInfo mapped superclass
+      summary: A JPA mapped superclass holding movie metadata such as title, year, rating, and IMDb scores.

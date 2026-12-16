@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/result/Result.java
+versions:
+  - header:
+      type: source
+      title: Result
+      summary: Interface defining the result abstraction that lets the core avoid third-party reactive dependencies.

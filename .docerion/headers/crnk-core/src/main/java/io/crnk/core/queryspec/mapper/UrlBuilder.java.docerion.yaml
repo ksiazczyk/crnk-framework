@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/mapper/UrlBuilder.java
+versions:
+  - header:
+      type: source
+      title: UrlBuilder
+      summary: Interface building URLs from query contexts and specifications, with support for propagated parameters.

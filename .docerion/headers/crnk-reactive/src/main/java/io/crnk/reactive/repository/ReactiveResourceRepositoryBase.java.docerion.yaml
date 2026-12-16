@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/main/java/io/crnk/reactive/repository/ReactiveResourceRepositoryBase.java
+versions:
+  - header:
+      type: source
+      title: ReactiveResourceRepositoryBase abstract class
+      summary: Abstract base class implementing most ReactiveResourceRepository methods, read-only by default and forwarding to findAll.

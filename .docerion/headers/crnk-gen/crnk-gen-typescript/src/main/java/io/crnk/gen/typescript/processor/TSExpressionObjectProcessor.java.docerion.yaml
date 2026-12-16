@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/processor/TSExpressionObjectProcessor.java
+versions:
+  - header:
+      type: source
+      title: TSTypeReferenceResolver
+      summary: Collects all TypeScript type references used across the generated source model during a visitor traversal.

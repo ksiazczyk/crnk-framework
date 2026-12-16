@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/test/resources/application.yaml
+versions:
+  - header:
+      type: test
+      title: CRNK test application configuration
+      summary: Test configuration for the CRNK framework, enabling JPA, UI, meta, validation and home features for the Spring Boot test environment.

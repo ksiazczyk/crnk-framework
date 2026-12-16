@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/pagingspec/OffsetLimitPagingSpec.java
+versions:
+  - header:
+      type: source
+      title: QueryPathSpec mapper source
+      summary: Java source file in the queryspec mapper package, though the provided excerpt appears mismatched with the file path.

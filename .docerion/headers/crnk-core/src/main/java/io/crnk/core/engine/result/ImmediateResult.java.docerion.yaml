@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/result/ImmediateResult.java
+versions:
+  - header:
+      type: source
+      title: ImmediateResult
+      summary: Synchronous implementation of the Result interface that wraps an object and applies operators immediately on the current thread.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/ClientDocumentMapper.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapter wrapping OkHttpClient for CRNK
+      summary: Implements the CRNK HttpAdapter interface on top of the OkHttp client, managing the OkHttpClient instance, timeouts and listeners.

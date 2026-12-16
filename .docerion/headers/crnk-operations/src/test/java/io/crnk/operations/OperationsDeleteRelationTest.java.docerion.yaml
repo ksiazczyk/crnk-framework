@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationsDeleteRelationTest.java
+versions:
+  - header:
+      type: test
+      title: Delete relation test
+      summary: Verifies deleting a related entity updates the relationship collection in the response.

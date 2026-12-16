@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/provider/InMemoryFacetProvider.java
+versions:
+  - header:
+      type: source
+      title: InMemoryFacetProvider implementation
+      summary: Concrete facet provider that reads resource fields from a repository, counts value occurrences and returns facet values.

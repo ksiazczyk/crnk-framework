@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/repository/ResourceRepositoryInformation.java
+versions:
+  - header:
+      type: source
+      title: Resource repository information interface
+      summary: Interface holding information about the type of a resource repository, exposing its resources, path and available actions.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/cheatsheet.adoc
+versions:
+  - header:
+      type: reference
+      title: cheatsheet
+      summary: AsciiDoc cheatsheet summarizing the key Crnk concepts and usage patterns.

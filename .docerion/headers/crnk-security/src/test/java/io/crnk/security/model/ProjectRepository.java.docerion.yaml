@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/model/ProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: ProjectRepository
+      summary: CRNK repository backing projects with an in-memory map, query spec support and permission metadata.

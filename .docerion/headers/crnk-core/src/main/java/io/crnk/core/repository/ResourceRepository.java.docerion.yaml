@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/ResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: ResourceRepositoryBase
+      summary: Base class implementing most resource repository methods, read-only by default.

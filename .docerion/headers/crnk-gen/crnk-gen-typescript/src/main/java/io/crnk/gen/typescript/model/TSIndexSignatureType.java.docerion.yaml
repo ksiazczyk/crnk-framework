@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSIndexSignatureType.java
+versions:
+  - header:
+      type: source
+      title: TSIndexSignatureType model class
+      summary: Models a TypeScript index signature type with a key type and a value type.

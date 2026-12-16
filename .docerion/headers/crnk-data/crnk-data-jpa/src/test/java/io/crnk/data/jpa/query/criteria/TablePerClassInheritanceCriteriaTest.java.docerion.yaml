@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/criteria/TablePerClassInheritanceCriteriaTest.java
+versions:
+  - header:
+      type: test
+      title: TablePerClassInheritanceCriteriaTest for table-per-class inheritance
+      summary: Tests JPA criteria queries against entities mapped with table-per-class inheritance.

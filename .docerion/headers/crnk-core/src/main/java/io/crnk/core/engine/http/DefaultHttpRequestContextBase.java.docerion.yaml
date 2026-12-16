@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/DefaultHttpRequestContextBase.java
+versions:
+  - header:
+      type: source
+      title: DefaultHttpRequestContextBase
+      summary: Abstract base for HTTP request context that rewrites the request URI based on the X-Forwarded-Proto header when configured.

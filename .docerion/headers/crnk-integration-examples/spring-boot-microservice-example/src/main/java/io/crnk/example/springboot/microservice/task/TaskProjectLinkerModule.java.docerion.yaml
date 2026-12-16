@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-microservice-example/src/main/java/io/crnk/example/springboot/microservice/task/TaskProjectLinkerModule.java
+versions:
+  - header:
+      type: source
+      title: Task project linker Crnk module
+      summary: Crnk module that registers a remote project repository so tasks can link to projects across microservices.

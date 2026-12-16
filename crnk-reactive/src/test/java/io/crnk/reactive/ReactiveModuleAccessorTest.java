@@ -1,9 +1,3 @@
-// ---docerion
-// type: source
-// title: ReactiveResourceRepository interface
-// summary: Interface defining reactive repository operations for a single resource type using Mono return types.
-// ---
-
 package io.crnk.reactive;
 
 import org.junit.Assert;

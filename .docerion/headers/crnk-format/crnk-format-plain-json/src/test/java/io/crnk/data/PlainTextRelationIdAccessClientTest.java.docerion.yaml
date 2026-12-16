@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/test/java/io/crnk/data/PlainTextRelationIdAccessClientTest.java
+versions:
+  - header:
+      type: test
+      title: PlainTextRelationIdAccessClientTest
+      summary: Client test for relation id access wired to the plain JSON test container.

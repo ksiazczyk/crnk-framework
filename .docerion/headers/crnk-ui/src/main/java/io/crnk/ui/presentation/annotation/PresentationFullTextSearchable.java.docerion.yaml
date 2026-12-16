@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/annotation/PresentationFullTextSearchable.java
+versions:
+  - header:
+      type: source
+      title: PresentationFullTextSearchable annotation
+      summary: A Java runtime annotation that marks fields as full-text searchable in the presentation layer, exposing a metadata nature constant.

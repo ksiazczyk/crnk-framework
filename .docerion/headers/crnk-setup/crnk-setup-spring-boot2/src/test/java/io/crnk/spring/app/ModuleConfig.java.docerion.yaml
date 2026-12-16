@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/test/java/io/crnk/spring/app/ModuleConfig.java
+versions:
+  - header:
+      type: test
+      title: Test module configuration
+      summary: Spring configuration providing test beans including a test module and mocked module configurers for the Crnk boot setup.

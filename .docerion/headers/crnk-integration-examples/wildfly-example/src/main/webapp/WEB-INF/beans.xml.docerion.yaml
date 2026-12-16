@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/wildfly-example/src/main/webapp/WEB-INF/beans.xml
+versions:
+  - header:
+      type: config
+      title: beans.xml CDI configuration
+      summary: CDI beans descriptor that enables bean discovery for the Crnk example web application.

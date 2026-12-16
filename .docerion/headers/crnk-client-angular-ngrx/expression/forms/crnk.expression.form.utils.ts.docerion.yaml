@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/expression/forms/crnk.expression.form.utils.ts
+versions:
+  - header:
+      type: source
+      title: Expression form utility functions
+      summary: Utility functions adapted from @angular/forms to support custom form control validation and value access.

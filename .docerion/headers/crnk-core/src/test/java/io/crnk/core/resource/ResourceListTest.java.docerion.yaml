@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/ResourceListTest.java
+versions:
+  - header:
+      type: test
+      title: Resource list test
+      summary: Tests resource list constructors, meta and links handling, and casting between information interfaces.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-reactive/src/test/java/io/crnk/reactive/ReactiveRepositoryBaseTest.java
+versions:
+  - header:
+      type: test
+      title: ReactiveRepositoryBaseTest
+      summary: JUnit test verifying the default behavior of ReactiveResourceRepositoryBase for find, create, save and delete operations.

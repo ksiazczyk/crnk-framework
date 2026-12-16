@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-minimal-example/src/main/resources/logback.xml
+versions:
+  - header:
+      type: config
+      title: Logback logging configuration
+      summary: Configures Logback logging with a console appender and sets INFO level for the trace reporter and Crnk logger while keeping the root logger at WARN.

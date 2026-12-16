@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/model/MovieEntity.java
+versions:
+  - header:
+      type: test
+      title: MovieEntity JPA entity
+      summary: A JPA entity representing a movie, extending MovieInfo with a UUID id and a many-to-many relationship to directors.

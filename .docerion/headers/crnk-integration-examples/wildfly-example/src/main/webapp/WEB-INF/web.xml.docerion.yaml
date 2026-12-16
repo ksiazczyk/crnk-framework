@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/wildfly-example/src/main/webapp/WEB-INF/web.xml
+versions:
+  - header:
+      type: config
+      title: web.xml deployment descriptor
+      summary: Web application deployment descriptor declaring the Crnk example application display name.

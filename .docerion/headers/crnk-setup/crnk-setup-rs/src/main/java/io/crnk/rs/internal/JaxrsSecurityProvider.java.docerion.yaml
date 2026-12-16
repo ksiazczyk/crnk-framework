@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/internal/JaxrsSecurityProvider.java
+versions:
+  - header:
+      type: source
+      title: JAX-RS security provider delegating to SecurityContext
+      summary: Delegates CRnK role and authentication checks to a JAX-RS SecurityContext.

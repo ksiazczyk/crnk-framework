@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v3.3/info.html
+versions:
+  - header:
+      type: changelog
+      title: crnk v3.3 release notes
+      summary: Release notes for crnk v3.3 listing new features and changes such as JsonInclude support, HTTP method extensions, Optional handling, and JPA sorting updates.

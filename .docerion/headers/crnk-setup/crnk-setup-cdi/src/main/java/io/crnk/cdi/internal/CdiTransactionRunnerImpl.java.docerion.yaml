@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/main/java/io/crnk/cdi/internal/CdiTransactionRunnerImpl.java
+versions:
+  - header:
+      type: source
+      title: CDI transaction runner implementation
+      summary: Performs the actual transactional execution of a callable using container-managed transactions.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/operations/RelationshipPost.java
+versions:
+  - header:
+      type: source
+      title: Relationship post operation
+      summary: Generates the POST operation definition for creating a relationship to a related resource.

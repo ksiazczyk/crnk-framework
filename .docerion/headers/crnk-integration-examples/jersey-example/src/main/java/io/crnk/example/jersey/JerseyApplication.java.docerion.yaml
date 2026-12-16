@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/jersey-example/src/main/java/io/crnk/example/jersey/JerseyApplication.java
+versions:
+  - header:
+      type: source
+      title: JerseyApplication Crnk JAX-RS configuration
+      summary: Jersey ResourceConfig that registers the Crnk feature and application modules for the example.

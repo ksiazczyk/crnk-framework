@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-vertx/src/test/java/io/crnk/setup/vertx/suite/RepositoryAccessVertxTest.java
+versions:
+  - header:
+      type: test
+      title: RepositoryAccessVertxTest
+      summary: Vertx test class that runs the basic repository access test suite against a Vert.x-backed test container.

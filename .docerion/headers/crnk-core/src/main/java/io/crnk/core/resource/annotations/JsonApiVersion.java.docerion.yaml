@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/JsonApiVersion.java
+versions:
+  - header:
+      type: source
+      title: JsonApiVersion
+      summary: Java annotation that defines the version range a type or field applies to, returning only resources matching the request version.

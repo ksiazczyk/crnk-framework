@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/FilterBehavior.java
+versions:
+  - header:
+      type: source
+      title: FilterBehavior
+      summary: Enum describing filter behavior levels and how they merge with each other.

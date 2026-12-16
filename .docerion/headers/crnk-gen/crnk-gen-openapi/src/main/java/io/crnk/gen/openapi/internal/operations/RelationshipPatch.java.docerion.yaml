@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/operations/RelationshipPatch.java
+versions:
+  - header:
+      type: source
+      title: Relationship patch operation
+      summary: Generates the PATCH operation definition for updating a relationship to a related resource.

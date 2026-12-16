@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/main/java/io/crnk/rs/JaxrsRequestContext.java
+versions:
+  - header:
+      type: source
+      title: JaxrsRequestContext
+      summary: Adapts a JAX-RS container request context into a Crnk HTTP request context for URL, header and body access.

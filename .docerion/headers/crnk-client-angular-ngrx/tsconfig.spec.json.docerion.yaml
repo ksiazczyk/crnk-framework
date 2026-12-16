@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/tsconfig.spec.json
+versions:
+  - header:
+      type: config
+      title: TypeScript configuration for test compilation
+      summary: Configures TypeScript compilation for test spec files, excluding node modules and build output.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-facet/src/main/java/io/crnk/data/facet/annotation/Facet.java
+versions:
+  - header:
+      type: source
+      title: Facet annotation
+      summary: Java annotation interface that marks fields with facet metadata, retained at runtime and applicable to fields.

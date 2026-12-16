@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/build.gradle
+versions:
+  - header:
+      type: config
+      title: crnk-gen-gradle build configuration
+      summary: Configures the Gradle build for the crnk-gen module, registering the crnk-gen and crnk-xml-doclet plugins and declaring project dependencies.

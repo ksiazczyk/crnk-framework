@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/querydsl/JoinedTableInheritanceQuerydslTest.java
+versions:
+  - header:
+      type: test
+      title: JoinedTableInheritanceQuerydslTest for joined table inheritance
+      summary: Test that exercises joined table inheritance queries through the Querydsl query factory.

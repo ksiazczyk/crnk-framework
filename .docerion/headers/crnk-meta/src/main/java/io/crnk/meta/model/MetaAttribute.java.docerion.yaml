@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaAttribute.java
+versions:
+  - header:
+      type: source
+      title: MetaDataObjectProviderBase
+      summary: Base class that builds meta attributes from bean information and configures read, write, sort and filter capabilities.

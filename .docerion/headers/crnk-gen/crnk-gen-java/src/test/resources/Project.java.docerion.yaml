@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-java/src/test/resources/Project.java
+versions:
+  - header:
+      type: test
+      title: Project test fixture
+      summary: A JSON:API resource model with an id and name field, serving as a test fixture for the crnk generator.

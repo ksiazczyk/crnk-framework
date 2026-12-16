@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/ExceptionMapperHelperTest.java
+versions:
+  - header:
+      type: test
+      title: ExceptionMapperHelperTest
+      summary: Tests ExceptionMapperHelper's conversion of exceptions to error responses plus its accepts and createErrorMessage methods.

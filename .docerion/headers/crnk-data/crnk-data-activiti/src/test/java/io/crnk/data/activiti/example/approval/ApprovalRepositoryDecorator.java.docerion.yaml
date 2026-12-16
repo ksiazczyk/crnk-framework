@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/test/java/io/crnk/data/activiti/example/approval/ApprovalRepositoryDecorator.java
+versions:
+  - header:
+      type: source
+      title: ApprovalRepositoryDecorator enforces approval on mutations
+      summary: Decorates resource repositories to route save, create and delete operations through the approval manager.

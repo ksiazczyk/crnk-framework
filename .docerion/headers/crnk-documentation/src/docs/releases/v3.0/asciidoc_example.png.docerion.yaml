@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v3.0/asciidoc_example.png
+versions:
+  - header:
+      type: asset
+      title: asciidoc_example.png

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/foward/strategy/GetFromOwnerStrategy.java
+versions:
+  - header:
+      type: source
+      title: GetFromOwnerStrategy
+      summary: Forwarding strategy that looks up related resources by querying the owner resource repository and applying the field accessor.

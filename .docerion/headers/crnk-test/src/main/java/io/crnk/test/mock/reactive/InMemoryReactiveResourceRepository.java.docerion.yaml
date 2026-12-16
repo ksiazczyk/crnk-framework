@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/reactive/InMemoryReactiveResourceRepository.java
+versions:
+  - header:
+      type: test
+      title: InMemoryReactiveResourceRepository
+      summary: An in-memory reactive resource repository base class that stores resources in a concurrent map and simulates errors for specific IDs.

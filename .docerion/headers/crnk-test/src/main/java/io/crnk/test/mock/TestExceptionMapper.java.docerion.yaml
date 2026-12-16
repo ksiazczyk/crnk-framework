@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/TestExceptionMapper.java
+versions:
+  - header:
+      type: test
+      title: TestExceptionMapper
+      summary: Maps TestException to and from JSON error responses using a custom HTTP error code.

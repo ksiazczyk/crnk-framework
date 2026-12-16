@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-testkit/src/test/java/io/crnk/testkit/RandomWalkLinkCheckerTest.java
+versions:
+  - header:
+      type: test
+      title: RandomWalkLinkCheckerTest
+      summary: A JUnit test that boots a Crnk application with in-memory repositories and asserts the RandomWalkLinkChecker visits the expected set of URLs.

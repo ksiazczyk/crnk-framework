@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/test/resources/META-INF/persistence.xml
+versions:
+  - header:
+      type: config
+      title: Test persistence unit configuration
+      summary: A JPA persistence unit configuration for tests, defining the H2 in-memory database and Hibernate settings for the PersonEntity model.

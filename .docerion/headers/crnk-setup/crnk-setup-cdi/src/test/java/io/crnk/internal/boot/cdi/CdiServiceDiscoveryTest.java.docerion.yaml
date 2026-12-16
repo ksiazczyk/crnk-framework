@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/test/java/io/crnk/internal/boot/cdi/CdiServiceDiscoveryTest.java
+versions:
+  - header:
+      type: test
+      title: CdiServiceDiscoveryTest
+      summary: JUnit test that verifies CdiServiceDiscovery bean management, factory instance creation, and exception mapper registration.

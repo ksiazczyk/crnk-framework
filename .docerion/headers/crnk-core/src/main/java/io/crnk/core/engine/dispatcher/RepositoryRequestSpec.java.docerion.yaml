@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/dispatcher/RepositoryRequestSpec.java
+versions:
+  - header:
+      type: source
+      title: RepositoryRequestSpec interface
+      summary: Interface describing information about the current request, including the HTTP method, query spec, relationship field, and involved entity.

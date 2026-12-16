@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaEnumType.java
+versions:
+  - header:
+      type: source
+      title: MetaEnumType
+      summary: Meta type representing a Java enum type.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/OpenAPIGeneratorTestBase.java
+versions:
+  - header:
+      type: test
+      title: OpenAPIGeneratorTestBase
+      summary: Base test class providing helper methods for asserting JSON:API compliance and comparing generated OpenAPI output.

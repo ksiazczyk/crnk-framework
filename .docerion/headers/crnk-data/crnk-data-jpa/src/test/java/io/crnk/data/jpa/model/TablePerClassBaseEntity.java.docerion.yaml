@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/TablePerClassBaseEntity.java
+versions:
+  - header:
+      type: source
+      title: TablePerClassBaseEntity inheritance test entity
+      summary: Base entity configured for table-per-class inheritance strategy.

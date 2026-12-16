@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/InitializingModule.java
+versions:
+  - header:
+      type: source
+      title: InitializingModule interface
+      summary: Interface that modules implement to receive a callback once Crnk is fully initialized and can access the resource registry.

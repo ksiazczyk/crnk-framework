@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/querydsl/SingleTableInheritanceQuerydslTest.java
+versions:
+  - header:
+      type: test
+      title: SingleTableInheritanceQuerydslTest for single table inheritance
+      summary: Test that exercises single table inheritance queries through the Querydsl query factory.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/resource/HistoricProcessInstanceResource.java
+versions:
+  - header:
+      type: source
+      title: HistoricProcessInstanceResource JSON:API model
+      summary: Defines a JSON:API resource model for completed Activiti process instances with timing and business key details.

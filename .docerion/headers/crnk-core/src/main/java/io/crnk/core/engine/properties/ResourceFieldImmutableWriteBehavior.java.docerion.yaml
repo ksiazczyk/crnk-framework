@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/properties/ResourceFieldImmutableWriteBehavior.java
+versions:
+  - header:
+      type: source
+      title: ResourceFieldImmutableWriteBehavior
+      summary: Enum controlling whether immutable fields are ignored or cause failures on PATCH and POST requests.

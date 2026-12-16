@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/queryspec/IncludeFieldSpecTest.java
+versions:
+  - header:
+      type: test
+      title: IncludeFieldSpecTest
+      summary: JUnit test covering IncludeFieldSpec construction, string representation, equality and cloning.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/MetaIdProvider.java
+versions:
+  - header:
+      type: source
+      title: MetaIdProvider
+      summary: Computes resource ID prefixes from package names and stores package to ID mappings.

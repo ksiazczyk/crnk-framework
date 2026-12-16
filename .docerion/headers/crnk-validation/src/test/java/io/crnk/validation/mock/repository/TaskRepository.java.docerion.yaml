@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/mock/repository/TaskRepository.java
+versions:
+  - header:
+      type: test
+      title: Mock repository for Task entities
+      summary: A mock CRNK repository that stores Task entities in memory and assigns ids on save.

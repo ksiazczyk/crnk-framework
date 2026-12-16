@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/MetaModuleExtension.java
+versions:
+  - header:
+      type: source
+      title: MetaModuleExtension class
+      summary: Java module extension class that collects meta providers for the MetaModule.

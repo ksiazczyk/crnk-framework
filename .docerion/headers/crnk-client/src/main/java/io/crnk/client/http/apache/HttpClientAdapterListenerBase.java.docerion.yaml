@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/apache/HttpClientAdapterListenerBase.java
+versions:
+  - header:
+      type: source
+      title: HttpClientAdapterListenerBase class
+      summary: Base class implementing HttpClientAdapterListener with a no-op onBuild method for subclasses to extend.

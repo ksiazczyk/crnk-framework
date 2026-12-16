@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/index.ts
+versions:
+  - header:
+      type: source
+      title: TypeScript module re-exports
+      summary: Re-exports the binding, expression, stub, meta, operations, and query modules of the Angular ngrx client.

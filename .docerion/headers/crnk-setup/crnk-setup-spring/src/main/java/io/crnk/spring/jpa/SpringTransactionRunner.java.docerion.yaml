@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/main/java/io/crnk/spring/jpa/SpringTransactionRunner.java
+versions:
+  - header:
+      type: source
+      title: SpringTransactionRunner
+      summary: Implements a Spring-based TransactionRunner that executes a callable within a required transaction and handles rollback-only exceptions that TransactionTemplate does not manage correctly.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/resource/FormResource.java
+versions:
+  - header:
+      type: source
+      title: FormResource JSON:API model
+      summary: Defines a minimal JSON:API resource model for Activiti forms with only an identifier field.

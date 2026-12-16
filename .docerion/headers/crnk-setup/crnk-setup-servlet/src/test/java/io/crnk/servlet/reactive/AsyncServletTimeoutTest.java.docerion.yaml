@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/AsyncServletTimeoutTest.java
+versions:
+  - header:
+      type: test
+      title: AsyncServletTimeoutTest
+      summary: Spring Boot test verifying that slow resource requests either complete or time out based on the servlet timeout setting.

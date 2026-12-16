@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/Project.java
+versions:
+  - header:
+      type: source
+      title: Project JsonApi resource model
+      summary: Java class defining a JsonApi resource model for a project, exposing task relations, self links, and meta information.

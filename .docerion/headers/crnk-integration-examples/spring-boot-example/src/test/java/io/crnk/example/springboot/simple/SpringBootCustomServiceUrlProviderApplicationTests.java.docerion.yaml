@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/test/java/io/crnk/example/springboot/simple/SpringBootCustomServiceUrlProviderApplicationTests.java
+versions:
+  - header:
+      type: test
+      title: SpringBootCustomServiceUrlProviderApplicationTests
+      summary: Verifies that API links are generated from a custom ServiceUrlProvider implementation by asserting self links point to a custom host.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpRequestContextBase.java
+versions:
+  - header:
+      type: source
+      title: HttpRequestContextBase
+      summary: Base interface describing the operations available on an HTTP request context such as headers, parameters and body.

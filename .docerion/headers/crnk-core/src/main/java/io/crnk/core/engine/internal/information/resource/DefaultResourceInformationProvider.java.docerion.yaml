@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/information/resource/DefaultResourceInformationProvider.java
+versions:
+  - header:
+      type: source
+      title: ExceptionMapperType pairs class and mapper
+      summary: Pairs an exception class with its mapper and implements prioritization and equality for entries in the registry.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/OpenAPIGeneratorModule.java
+versions:
+  - header:
+      type: source
+      title: OpenAPIGeneratorModule
+      summary: Generator module that wires the OpenAPI generator together and produces the OpenAPI document from metadata.

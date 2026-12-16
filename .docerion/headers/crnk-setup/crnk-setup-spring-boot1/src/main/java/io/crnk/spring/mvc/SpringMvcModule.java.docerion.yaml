@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/mvc/SpringMvcModule.java
+versions:
+  - header:
+      type: source
+      title: Spring MVC Module
+      summary: A module that registers Spring exception mappers with Crnk and sets up the home module extension.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/test/crnk.binding.utils.spec.ts
+versions:
+  - header:
+      type: source
+      title: Meta map type
+      summary: Defines the MetaMapType resource model and its query result types for the CRNK meta API.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/repository/RepositoryInformation.java
+versions:
+  - header:
+      type: source
+      title: Repository information interface
+      summary: Interface holding information about the type of a repository, exposing its method access.

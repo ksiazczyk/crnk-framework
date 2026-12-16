@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/assets/layout-crnk.scss
+versions:
+  - header:
+      type: source
+      title: Layout and splash screen styles
+      summary: Defines color variables and splash screen styling for the crnk UI layout.

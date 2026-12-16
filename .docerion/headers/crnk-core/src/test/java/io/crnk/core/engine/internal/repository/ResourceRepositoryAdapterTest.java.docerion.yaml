@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/repository/ResourceRepositoryAdapterTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceRepositoryAdapterTest
+      summary: Empty test class scaffold for ResourceRepositoryAdapter, awaiting future test cases.

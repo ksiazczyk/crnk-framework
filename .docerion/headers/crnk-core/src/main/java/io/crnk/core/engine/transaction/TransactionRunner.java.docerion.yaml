@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/transaction/TransactionRunner.java
+versions:
+  - header:
+      type: source
+      title: TransactionRunner interface
+      summary: Java interface that defines a method to execute a callable within a transactional context and return its result.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/main/java/io/crnk/servlet/internal/AsyncAdapter.java
+versions:
+  - header:
+      type: source
+      title: AsyncAdapter servlet async listener
+      summary: Empty implementation of the servlet AsyncListener interface with no-op callback methods for async request lifecycle events.

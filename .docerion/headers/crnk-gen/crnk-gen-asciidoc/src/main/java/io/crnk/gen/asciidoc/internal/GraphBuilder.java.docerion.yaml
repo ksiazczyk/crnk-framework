@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/GraphBuilder.java
+versions:
+  - header:
+      type: source
+      title: GraphBuilder
+      summary: Builds a Graphviz graph of crnk resources and their associations and renders it to a file.

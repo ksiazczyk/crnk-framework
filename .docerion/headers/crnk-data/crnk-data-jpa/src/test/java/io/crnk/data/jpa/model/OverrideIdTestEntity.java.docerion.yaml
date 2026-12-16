@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/OverrideIdTestEntity.java
+versions:
+  - header:
+      type: test
+      title: Entity with overridden JSON API ID
+      summary: A JPA test entity that overrides the JSON API ID with a separate primary key field.

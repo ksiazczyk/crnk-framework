@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/RepositoryResultFilterChain.java
+versions:
+  - header:
+      type: source
+      title: RepositoryResultFilterChain interface
+      summary: Generic interface managing the chain of repository filters used to perform result filtering.

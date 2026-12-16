@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/protractor.conf.js
+versions:
+  - header:
+      type: config
+      title: Protractor end-to-end test configuration
+      summary: Protractor configuration driving end-to-end tests against the running application on Chrome.

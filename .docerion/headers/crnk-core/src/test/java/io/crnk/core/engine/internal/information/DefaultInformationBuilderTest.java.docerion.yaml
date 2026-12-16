@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/information/DefaultInformationBuilderTest.java
+versions:
+  - header:
+      type: test
+      title: DefaultInformationBuilderTest
+      summary: Tests the DefaultInformationBuilder for building resource information, fields, relationships, and access settings.

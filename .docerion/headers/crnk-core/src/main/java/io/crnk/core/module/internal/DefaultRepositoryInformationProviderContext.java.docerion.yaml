@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/internal/DefaultRepositoryInformationProviderContext.java
+versions:
+  - header:
+      type: source
+      title: DefaultRepositoryInformationProviderContext
+      summary: Implements RepositoryInformationProviderContext by delegating resource, type and information builders to a ModuleRegistry.

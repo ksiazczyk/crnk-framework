@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/AsciidocBuilder.java
+versions:
+  - header:
+      type: test
+      title: javadoc.xml test resource
+      summary: Test resource containing Javadoc XML metadata describing example crnk classes used by asciidoc generator tests.

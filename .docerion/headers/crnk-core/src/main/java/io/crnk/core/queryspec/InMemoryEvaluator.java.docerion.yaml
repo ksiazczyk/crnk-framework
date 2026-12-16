@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/InMemoryEvaluator.java
+versions:
+  - header:
+      type: source
+      title: InMemoryEvaluator
+      summary: Applies query specifications such as filter, sort and paging to a list of resources held in memory.

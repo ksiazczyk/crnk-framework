@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/RelationIdTestResource.java
+versions:
+  - header:
+      type: test
+      title: RelationIdTestResource
+      summary: A JSON API resource exercising relation id and lookup include behaviors.

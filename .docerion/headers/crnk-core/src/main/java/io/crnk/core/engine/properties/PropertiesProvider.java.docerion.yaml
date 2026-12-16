@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/properties/PropertiesProvider.java
+versions:
+  - header:
+      type: source
+      title: PropertiesProvider
+      summary: Interface defining the contract for retrieving configuration properties by key.

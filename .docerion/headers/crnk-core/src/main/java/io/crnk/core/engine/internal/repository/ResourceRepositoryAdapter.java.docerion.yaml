@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/repository/ResourceRepositoryAdapter.java
+versions:
+  - header:
+      type: source
+      title: ResourceRepositoryAdapter interface
+      summary: Interface defining operations for a resource repository adapter such as find, save, update and delete.

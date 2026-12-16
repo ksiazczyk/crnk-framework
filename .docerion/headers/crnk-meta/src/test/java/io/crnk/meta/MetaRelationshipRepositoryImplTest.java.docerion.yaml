@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/MetaRelationshipRepositoryImplTest.java
+versions:
+  - header:
+      type: test
+      title: MetaModuleTest
+      summary: Tests the meta module for provider dependency registration, request local caching and registry update behavior.

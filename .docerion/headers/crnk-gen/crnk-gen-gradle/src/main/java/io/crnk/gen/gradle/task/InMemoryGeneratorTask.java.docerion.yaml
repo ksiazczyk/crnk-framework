@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/main/java/io/crnk/gen/gradle/task/InMemoryGeneratorTask.java
+versions:
+  - header:
+      type: source
+      title: InMemoryGeneratorTask Gradle generation task
+      summary: A Gradle DefaultTask that runs generation in the same JVM using a classloader created by RuntimeClassLoaderFactory.

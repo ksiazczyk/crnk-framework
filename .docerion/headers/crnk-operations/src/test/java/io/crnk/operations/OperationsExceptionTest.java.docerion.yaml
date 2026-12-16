@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationsExceptionTest.java
+versions:
+  - header:
+      type: test
+      title: Operations exception test
+      summary: Verifies validation errors cancel a batch and unknown errors trigger an internal server error.

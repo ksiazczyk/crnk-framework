@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/registry/ResourceRegistryPartBase.java
+versions:
+  - header:
+      type: source
+      title: ResourceRegistryPartBase
+      summary: An abstract base for ResourceRegistryPart that manages listeners and notifies them of changes.

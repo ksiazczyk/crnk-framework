@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/transform/TSMetaTransformation.java
+versions:
+  - header:
+      type: source
+      title: TSMetaTransformation interface
+      summary: Defines the contract for transforming meta elements into TypeScript model elements.

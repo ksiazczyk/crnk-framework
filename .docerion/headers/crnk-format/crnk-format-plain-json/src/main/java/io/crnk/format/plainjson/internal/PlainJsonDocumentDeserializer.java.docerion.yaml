@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/main/java/io/crnk/format/plainjson/internal/PlainJsonDocumentDeserializer.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonDocumentDeserializer
+      summary: Jackson deserializer that converts a plain JSON request body into a PlainJsonDocument, parsing resources, relationships and errors.

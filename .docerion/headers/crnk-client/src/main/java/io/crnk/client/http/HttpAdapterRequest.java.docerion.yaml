@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/HttpAdapterRequest.java
+versions:
+  - header:
+      type: source
+      title: HttpAdapterRequest interface
+      summary: Declares the HttpAdapterRequest interface that builds headers, executes requests, and exposes request details.

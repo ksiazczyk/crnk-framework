@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/UnauthorizedException.java
+versions:
+  - header:
+      type: source
+      title: UnauthorizedException
+      summary: An exception mapped to HTTP 401 thrown when a client is not authenticated to access a resource.

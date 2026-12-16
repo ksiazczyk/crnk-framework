@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/expression/forms/crnk.expression.form.model.base.ts
+versions:
+  - header:
+      type: source
+      title: Angular-ngrx client public API exports
+      summary: Barrel file that re-exports the public API of the Angular-ngrx client module from its submodules.

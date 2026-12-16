@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: crnk-ui/src/test.ts
+versions:
+  - header:
+      type: test
+      title: Angular test environment setup
+      summary: Initializes the Angular testing environment and loads all spec files for Karma to run.
+      relations:
+        - references /crnk-ui/src/polyfills.ts

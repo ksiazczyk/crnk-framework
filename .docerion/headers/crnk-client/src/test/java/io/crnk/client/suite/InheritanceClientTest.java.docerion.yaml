@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/suite/InheritanceClientTest.java
+versions:
+  - header:
+      type: test
+      title: InheritanceClientTest for inheritance access
+      summary: JUnit tests verifying how polymorphic task collections are loaded with and without relation inclusion.

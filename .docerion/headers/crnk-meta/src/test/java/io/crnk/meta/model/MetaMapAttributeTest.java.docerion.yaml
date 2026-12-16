@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/model/MetaMapAttributeTest.java
+versions:
+  - header:
+      type: test
+      title: MetaMapAttributeTest for map attribute behavior
+      summary: Test using Mockito to verify MetaMapAttribute getters, lazy forwarding and unsupported operations.

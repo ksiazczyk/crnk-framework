@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-ui/src/main/java/io/crnk/ui/presentation/element/PlainTextElement.java
+versions:
+  - header:
+      type: source
+      title: PlainTextElement
+      summary: A plain text element extending a singular value element.

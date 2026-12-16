@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/http/HttpRequestContextBaseAdapter.java
+versions:
+  - header:
+      type: source
+      title: HttpRequestContextBaseAdapter
+      summary: A Java adapter implementing HttpRequestContext by delegating to an HttpRequestContextBase and parsing the API version from the accept header or URL parameter.

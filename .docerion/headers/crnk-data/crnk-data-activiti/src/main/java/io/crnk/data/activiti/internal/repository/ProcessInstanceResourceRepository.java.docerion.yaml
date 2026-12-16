@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/internal/repository/ProcessInstanceResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: ProcessInstanceResourceRepository
+      summary: A repository managing Activiti runtime process instances, supporting creation, querying and updating via runtime and history services.

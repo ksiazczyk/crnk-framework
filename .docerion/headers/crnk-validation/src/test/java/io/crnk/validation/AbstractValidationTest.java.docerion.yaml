@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/AbstractValidationTest.java
+versions:
+  - header:
+      type: test
+      title: AbstractValidationTest base test class
+      summary: Abstract base class that configures a Crnk Jersey test application and exposes client and repository fields for validation tests.

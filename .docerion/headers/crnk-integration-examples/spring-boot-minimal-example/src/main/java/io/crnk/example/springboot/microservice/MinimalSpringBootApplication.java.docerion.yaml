@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-minimal-example/src/main/java/io/crnk/example/springboot/microservice/MinimalSpringBootApplication.java
+versions:
+  - header:
+      type: source
+      title: Minimal Spring Boot application entry point
+      summary: Main entry point that starts the Spring Boot microservice and prints the local URL to visit in a browser.

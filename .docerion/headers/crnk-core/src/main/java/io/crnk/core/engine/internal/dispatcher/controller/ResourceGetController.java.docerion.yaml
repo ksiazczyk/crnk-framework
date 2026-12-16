@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/ResourceGetController.java
+versions:
+  - header:
+      type: source
+      title: ResourceGetController
+      summary: Handles GET requests for a single resource by fetching it from the repository and converting the result to a response document.

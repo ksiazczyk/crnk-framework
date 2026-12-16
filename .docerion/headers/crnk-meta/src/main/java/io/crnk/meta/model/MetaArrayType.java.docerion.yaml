@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaArrayType.java
+versions:
+  - header:
+      type: source
+      title: MetaDataObjectProvider
+      summary: Abstract provider that creates meta data objects and their attributes for a given Java type and wires subtype relationships.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/mock/repository/TaskRepository.java
+versions:
+  - header:
+      type: test
+      title: Task mock repository
+      summary: In-memory mock repository that stores Task resources and assigns incrementing IDs for CRNK API tests.

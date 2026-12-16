@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/model/PersonEntity.java
+versions:
+  - header:
+      type: test
+      title: PersonEntity JPA entity
+      summary: A JPA entity representing a person, with a name and a many-to-many relationship back to directed movies.

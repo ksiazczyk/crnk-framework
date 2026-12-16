@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/main/java/io/crnk/gen/openapi/internal/operations/NestedGet.java
+versions:
+  - header:
+      type: source
+      title: NestedGet
+      summary: Nested get operation that retrieves a related resource or collection and documents the OpenAPI path.

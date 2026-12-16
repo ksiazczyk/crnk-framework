@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/AnnotationMappedSuperclassEntity.java
+versions:
+  - header:
+      type: test
+      title: AnnotationMappedSuperclassEntity
+      summary: JPA mapped superclass with id, lob and annotated column fields, used as a test fixture for annotation handling.

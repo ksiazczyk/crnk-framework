@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/resource/ResourceInformationTest.java
+versions:
+  - header:
+      type: test
+      title: Resource information test
+      summary: Tests resource information field lookup, id string conversion and resource identifier creation.

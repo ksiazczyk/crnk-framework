@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/repository/RepositoryAdapterFactory.java
+versions:
+  - header:
+      type: source
+      title: RepositoryAdapterFactory for building repository adapters
+      summary: Interface that accepts repositories and creates or decorates resource and relationship repository adapters.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/resource/MetaJsonObject.java
+versions:
+  - header:
+      type: source
+      title: MetaJsonObject resource class
+      summary: A JSON:API meta resource class representing a JSON object, extending MetaDataObject.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/test/java/io/crnk/spring/boot/BasicSpringBoot1Test.java
+versions:
+  - header:
+      type: test
+      title: BasicSpringBoot1Test
+      summary: Integration test that verifies CRNK Spring Boot auto-configuration, property defaults, and API endpoints using a random-port web environment.

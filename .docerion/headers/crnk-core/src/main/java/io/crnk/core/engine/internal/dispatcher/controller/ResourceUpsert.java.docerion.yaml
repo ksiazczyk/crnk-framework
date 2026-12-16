@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/controller/ResourceUpsert.java
+versions:
+  - header:
+      type: source
+      title: ResourceUpsert
+      summary: Abstract base for upsert controllers that parses request bodies, builds entities and sets their id, type and attributes.

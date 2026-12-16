@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/AbstractInheritanceTest.java
+versions:
+  - header:
+      type: data
+      title: Javadoc metadata resource for AsciiDoc generator tests
+      summary: XML resource holding Javadoc metadata about crnk example classes, used by the AsciiDoc generator test suite.

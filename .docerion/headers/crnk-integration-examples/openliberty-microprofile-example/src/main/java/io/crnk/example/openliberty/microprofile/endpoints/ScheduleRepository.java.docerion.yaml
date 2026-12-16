@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/openliberty-microprofile-example/src/main/java/io/crnk/example/openliberty/microprofile/endpoints/ScheduleRepository.java
+versions:
+  - header:
+      type: source
+      title: ScheduleRepository
+      summary: CRNK repository that manages ScheduleEntity records backed by a JPA data access object and seeds a few schedule entries on initialization.

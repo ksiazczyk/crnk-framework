@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/test/crnk.operations.spec.utils.ts
+versions:
+  - header:
+      type: source
+      title: Meta resource action
+      summary: Defines the MetaResourceAction resource model and its query result types.

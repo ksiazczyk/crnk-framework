@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/jersey-example/README.md
+versions:
+  - header:
+      type: readme
+      title: jersey-example
+      summary: Introduces the Jersey example and explains how to run it with Gradle and access it in a browser.

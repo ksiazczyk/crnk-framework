@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/TestEnum.java
+versions:
+  - header:
+      type: test
+      title: TestEnum
+      summary: Enum with FOO, BAR and OTHER constants used as a test fixture in the JPA model.

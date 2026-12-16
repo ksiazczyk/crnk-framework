@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/main/java/io/crnk/gen/gradle/GeneratorPlugin.java
+versions:
+  - header:
+      type: source
+      title: GeneratorPlugin wires generator modules into Gradle tasks
+      summary: A Gradle plugin that discovers generator modules via ServiceLoader and registers their generate and clean tasks.

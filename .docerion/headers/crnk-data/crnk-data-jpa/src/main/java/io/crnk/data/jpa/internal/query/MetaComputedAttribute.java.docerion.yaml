@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/MetaComputedAttribute.java
+versions:
+  - header:
+      type: source
+      title: JpaResourceFieldInformationProvider
+      summary: Derives resource field information such as sortability, filterability and type from JPA annotations on entity attributes.

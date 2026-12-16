@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/build.gradle
+versions:
+  - header:
+      type: config
+      title: build.gradle
+      summary: Gradle build configuration that declares project dependencies and wires up the asciidoctor plugin to generate HTML documentation.
+      relations:
+        - depends_on /crnk-client/build.gradle

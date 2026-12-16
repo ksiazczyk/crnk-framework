@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dropwizard-simple-example/src/main/java/io/crnk/example/dropwizard/simple/DropwizardService.java
+versions:
+  - header:
+      type: source
+      title: DropwizardService
+      summary: The main Dropwizard application entry point that registers a Crnk module with a ProjectRepository and exposes it through Jersey.

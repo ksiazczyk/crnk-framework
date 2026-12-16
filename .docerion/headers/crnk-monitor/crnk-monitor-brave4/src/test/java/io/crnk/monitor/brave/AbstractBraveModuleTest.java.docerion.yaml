@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/AbstractBraveModuleTest.java
+versions:
+  - header:
+      type: test
+      title: AbstractBraveModuleTest base test class
+      summary: Abstract base test that wires up a CrnkClient with Brave tracing and verifies client and server spans are reported for repository calls.

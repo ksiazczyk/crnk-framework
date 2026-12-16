@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/reactive/suite/InheritanceReactiveTest.java
+versions:
+  - header:
+      type: test
+      title: InheritanceReactiveTest
+      summary: Spring Boot test for inheritance access that is currently ignored because the task subtype repository is not properly set up.

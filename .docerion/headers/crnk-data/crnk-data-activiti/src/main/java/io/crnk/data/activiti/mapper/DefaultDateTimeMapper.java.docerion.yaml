@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/mapper/DefaultDateTimeMapper.java
+versions:
+  - header:
+      type: source
+      title: DefaultDateTimeMapper
+      summary: Default DateTimeMapper implementation that uses the system default timezone for conversions.

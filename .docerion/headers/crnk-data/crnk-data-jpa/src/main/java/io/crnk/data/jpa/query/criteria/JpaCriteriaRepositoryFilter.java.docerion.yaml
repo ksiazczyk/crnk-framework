@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/criteria/JpaCriteriaRepositoryFilter.java
+versions:
+  - header:
+      type: source
+      title: JpaCriteriaRepositoryFilter interface
+      summary: Interface allowing hooks to modify the translation of a query spec into a criteria query.

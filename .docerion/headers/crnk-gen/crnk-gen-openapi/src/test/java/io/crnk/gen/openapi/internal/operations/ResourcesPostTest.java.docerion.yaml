@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/operations/ResourcesPostTest.java
+versions:
+  - header:
+      type: test
+      title: ResourcesPost operation tests
+      summary: JUnit tests verifying the ResourcesPost OpenAPI operation type, enablement, bulk description, response codes and path.

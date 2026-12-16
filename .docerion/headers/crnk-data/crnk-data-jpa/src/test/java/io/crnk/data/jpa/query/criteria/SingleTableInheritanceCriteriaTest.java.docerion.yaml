@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/criteria/SingleTableInheritanceCriteriaTest.java
+versions:
+  - header:
+      type: test
+      title: SingleTableInheritanceCriteriaTest for single-table inheritance
+      summary: Tests JPA criteria queries against entities mapped with single-table inheritance.

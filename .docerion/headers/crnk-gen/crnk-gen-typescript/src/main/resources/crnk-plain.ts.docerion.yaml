@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/resources/crnk-plain.ts
+versions:
+  - header:
+      type: source
+      title: crnk-plain.ts
+      summary: TypeScript source defining plain resource, relationship, and error interfaces for JSON:API.

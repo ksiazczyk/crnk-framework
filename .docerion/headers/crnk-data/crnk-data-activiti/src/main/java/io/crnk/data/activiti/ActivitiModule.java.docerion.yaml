@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/ActivitiModule.java
+versions:
+  - header:
+      type: source
+      title: ActivitiModule
+      summary: Module that wires up the Activiti process engine services and registers resource repositories for tasks, forms, and process instances.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/test/java/io/crnk/internal/boot/cdi/model/Project.java
+versions:
+  - header:
+      type: test
+      title: Project
+      summary: A JSON:API resource model representing a project with an id, name, description, data and relations to tasks.

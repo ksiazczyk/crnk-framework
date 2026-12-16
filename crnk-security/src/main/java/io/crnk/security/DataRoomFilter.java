@@ -1,9 +1,3 @@
-// ---docerion
-// type: config
-// title: build.gradle
-// summary: Gradle build configuration for the crnk-security module that applies the Java plugin and declares project dependencies.
-// ---
-
 package io.crnk.security;
 
 import io.crnk.core.engine.http.HttpMethod;

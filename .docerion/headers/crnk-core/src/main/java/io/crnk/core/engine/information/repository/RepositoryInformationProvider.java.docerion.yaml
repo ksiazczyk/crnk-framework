@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/repository/RepositoryInformationProvider.java
+versions:
+  - header:
+      type: source
+      title: Repository information provider builder
+      summary: Builder interface that creates RepositoryInformation instances from repository objects or their classes.

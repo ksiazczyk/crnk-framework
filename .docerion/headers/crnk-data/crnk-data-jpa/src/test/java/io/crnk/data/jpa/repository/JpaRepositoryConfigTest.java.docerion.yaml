@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/repository/JpaRepositoryConfigTest.java
+versions:
+  - header:
+      type: test
+      title: JpaRepositoryConfigTest for repository configuration builder
+      summary: Checks JpaRepositoryConfig builder behavior for typed and default result lists and invalid repository interfaces.

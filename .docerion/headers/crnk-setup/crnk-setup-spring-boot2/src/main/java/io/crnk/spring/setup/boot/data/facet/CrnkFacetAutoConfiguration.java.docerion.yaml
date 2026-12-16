@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/data/facet/CrnkFacetAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkFacetAutoConfiguration
+      summary: Spring Boot auto-configuration that creates the crnk FacetModule bean and applies any FacetModuleConfigurer beans found in the context.

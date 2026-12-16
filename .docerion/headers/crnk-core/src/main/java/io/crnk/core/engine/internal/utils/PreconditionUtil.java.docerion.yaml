@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/PreconditionUtil.java
+versions:
+  - header:
+      type: source
+      title: DefaultRegistryEntryBuilder
+      summary: Builds registry entries for resources and their repositories using the information builder and module registry.

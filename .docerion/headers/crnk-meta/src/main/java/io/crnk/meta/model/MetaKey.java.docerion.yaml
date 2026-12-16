@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaKey.java
+versions:
+  - header:
+      type: source
+      title: MetaKey
+      summary: Meta element describing a unique or primary key composed of one or more attributes.

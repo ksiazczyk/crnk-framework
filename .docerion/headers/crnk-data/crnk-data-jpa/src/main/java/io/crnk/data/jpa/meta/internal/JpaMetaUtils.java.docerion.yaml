@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/meta/internal/JpaMetaUtils.java
+versions:
+  - header:
+      type: source
+      title: JpaMetaUtils
+      summary: Utility methods for detecting JPA types, extracting element types, and finding unique primary keys.

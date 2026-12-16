@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/repository/InMemoryResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: InMemoryResourceRepository
+      summary: Repository implementation backed by a ConcurrentHashMap, suited for testing and mocking.

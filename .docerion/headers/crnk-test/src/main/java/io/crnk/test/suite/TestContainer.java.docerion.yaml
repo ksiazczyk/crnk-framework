@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/suite/TestContainer.java
+versions:
+  - header:
+      type: test
+      title: TestContainer interface
+      summary: Interface defining the test container contract for starting, stopping and resolving repositories in test suites.

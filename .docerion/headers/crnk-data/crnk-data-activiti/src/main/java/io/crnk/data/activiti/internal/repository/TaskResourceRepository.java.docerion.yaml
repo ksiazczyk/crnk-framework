@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/internal/repository/TaskResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: TaskResourceRepository
+      summary: A repository managing Activiti runtime tasks, creating, saving and deleting them through the task service.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/model/TaskRepository.java
+versions:
+  - header:
+      type: test
+      title: TaskRepository
+      summary: CRNK repository backing tasks with an in-memory map and query spec support.

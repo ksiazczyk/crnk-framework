@@ -1,0 +1,4 @@
+format: docerion-isolated/1
+kind: project
+created: 2026-10-24T15:28:37Z
+generator: { name: docerion, version: 0.0.0 }

@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/dagger-vertx-example/proguard.txt
+versions:
+  - header:
+      type: config
+      title: ProGuard rules for the minimized example
+      summary: ProGuard configuration rules that keep Vert.x, Netty and crnk classes while shrinking the minimized application.
+      relations:
+        - references /crnk-integration-examples/dagger-vertx-example/proguard.map

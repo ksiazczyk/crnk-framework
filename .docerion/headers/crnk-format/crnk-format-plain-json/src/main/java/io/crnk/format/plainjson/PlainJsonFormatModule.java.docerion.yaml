@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/main/java/io/crnk/format/plainjson/PlainJsonFormatModule.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonFormatModule
+      summary: A CRNK module that registers a simplified JSON format serializer and deserializer along with a request processor.

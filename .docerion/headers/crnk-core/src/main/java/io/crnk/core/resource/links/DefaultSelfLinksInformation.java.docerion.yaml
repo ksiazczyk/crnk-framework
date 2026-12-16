@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/links/DefaultSelfLinksInformation.java
+versions:
+  - header:
+      type: source
+      title: DefaultSelfLinksInformation self link
+      summary: Default implementation of SelfLinksInformation holding the self link of a resource.

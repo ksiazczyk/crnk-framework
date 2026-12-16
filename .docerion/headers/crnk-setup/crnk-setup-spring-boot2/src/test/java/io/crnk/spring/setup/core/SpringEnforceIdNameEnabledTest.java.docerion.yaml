@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/test/java/io/crnk/spring/setup/core/SpringEnforceIdNameEnabledTest.java
+versions:
+  - header:
+      type: test
+      title: SpringEnforceIdNameEnabledTest
+      summary: JUnit test that verifies with crnk.enforceIdName enabled the id field JSON name is forced to 'id' for the renamed id resource.

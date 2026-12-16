@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-gradle/src/main/java/io/crnk/gen/gradle/task/ForkedGenerateTask.java
+versions:
+  - header:
+      type: source
+      title: ForkedGenerateTask Gradle generation task
+      summary: A Gradle JavaExec task that writes generator configuration to JSON files and runs the generator in a forked JVM with an isolated classpath.

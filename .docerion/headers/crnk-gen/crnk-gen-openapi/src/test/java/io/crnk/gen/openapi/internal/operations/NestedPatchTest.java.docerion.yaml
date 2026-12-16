@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/operations/NestedPatchTest.java
+versions:
+  - header:
+      type: source
+      title: AbstractNestedMutateOperation
+      summary: Generates the request body schema for creating or updating a nested relationship.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/reactive/ReactiveReadOnlyTaskRepository.java
+versions:
+  - header:
+      type: test
+      title: ReactiveReadOnlyTaskRepository
+      summary: A read-only reactive task repository that returns fixed tasks and rejects create, save and delete operations.

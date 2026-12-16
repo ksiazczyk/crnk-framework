@@ -1,0 +1,9 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v3.0/info.html
+versions:
+  - header:
+      type: reference
+      title: Crnk 3.0 release information
+      summary: Release information page describing the new features, simplifications and migration steps introduced in Crnk 3.0.
+      relations:
+        - references /crnk-documentation/src/docs/releases/v3.0/demo_app.png

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-java/src/test/resources/UserAddress.java
+versions:
+  - header:
+      type: test
+      title: UserAddress embeddable fixture
+      summary: An embeddable JSON:API resource fixture representing a user's street and city.

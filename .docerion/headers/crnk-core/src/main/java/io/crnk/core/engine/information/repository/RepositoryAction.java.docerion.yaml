@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/repository/RepositoryAction.java
+versions:
+  - header:
+      type: source
+      title: Repository action interface
+      summary: Interface describing a repository or resource action, including its name and whether it applies to a repository or resource.

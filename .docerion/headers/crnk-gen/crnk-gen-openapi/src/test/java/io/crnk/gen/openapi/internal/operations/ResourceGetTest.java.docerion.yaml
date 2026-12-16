@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/operations/ResourceGetTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceGet operation tests
+      summary: JUnit tests verifying the ResourceGet OpenAPI operation type, enablement, description, response codes and path.

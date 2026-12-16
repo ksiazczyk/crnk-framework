@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/build.gradle
+versions:
+  - header:
+      type: config
+      title: crnk-validation build.gradle
+      summary: Gradle build configuration that declares the project's compile and test dependencies on crnk modules and external libraries.

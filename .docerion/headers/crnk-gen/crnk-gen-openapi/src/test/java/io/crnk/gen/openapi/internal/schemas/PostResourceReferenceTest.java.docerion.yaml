@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/PostResourceReferenceTest.java
+versions:
+  - header:
+      type: test
+      title: PostResourceReferenceTest schema test
+      summary: JUnit test verifying that the PostResourceReference schema is an ObjectSchema exposing type and id properties.

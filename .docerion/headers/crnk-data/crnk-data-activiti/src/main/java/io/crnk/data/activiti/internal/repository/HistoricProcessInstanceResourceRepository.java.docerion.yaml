@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/internal/repository/HistoricProcessInstanceResourceRepository.java
+versions:
+  - header:
+      type: source
+      title: HistoricProcessInstanceResourceRepository
+      summary: A read-only CRnK repository for Activiti historic process instances that maps query results to resources and rejects create, save and delete operations.

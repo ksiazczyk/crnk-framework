@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/integration/BasicAttributesIntTest.java
+versions:
+  - header:
+      type: source
+      title: QuerydslExpressionFactory interface
+      summary: Interface that produces a QueryDSL Expression from a parent and a JPAQuery for computed attribute handling.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/DocumentSerializerTest.java
+versions:
+  - header:
+      type: source
+      title: FieldResourceRelationshipGetController
+      summary: Implementation of the controller that dispatches GET requests for the relationships of a single field.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-asciidoc/src/main/java/io/crnk/gen/asciidoc/internal/AsciidocUtils.java
+versions:
+  - header:
+      type: source
+      title: AsciidocUtils
+      summary: Helper methods converting HTML to Asciidoc syntax and building document anchors.

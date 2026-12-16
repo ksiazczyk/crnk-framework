@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client-angular-ngrx/query/index.ts
+versions:
+  - header:
+      type: source
+      title: Query barrel export
+      summary: Barrel file that re-exports the CRNK query module for the query folder.

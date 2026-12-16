@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationsDeleteTest.java
+versions:
+  - header:
+      type: test
+      title: Delete operations test
+      summary: Verifies deleting entities directly and by path removes them and their relationships.

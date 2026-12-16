@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/test/java/io/crnk/spring/app/TestSpanReporter.java
+versions:
+  - header:
+      type: test
+      title: Test span reporter
+      summary: A test implementation of Spring Cloud Sleuth's SpanReporter that records spans in a list for assertions.

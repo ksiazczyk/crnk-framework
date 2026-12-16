@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/FieldGetControllerTest.java
+versions:
+  - header:
+      type: test
+      title: FieldGetControllerTest for field resource get handling
+      summary: Tests the FieldResourceGetController for accepting and handling field-level get requests.

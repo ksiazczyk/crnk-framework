@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/repository/UserToProjectRepository.java
+versions:
+  - header:
+      type: test
+      title: UserToProjectRepository mock relationship repository
+      summary: A mock relationship repository that stores User-to-Project relations in an in-memory map to support CRnK testing.

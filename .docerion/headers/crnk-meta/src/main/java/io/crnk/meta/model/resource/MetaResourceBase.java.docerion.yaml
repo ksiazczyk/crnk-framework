@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/resource/MetaResourceBase.java
+versions:
+  - header:
+      type: source
+      title: MetaResourceBase base class
+      summary: Base class for resource classes that share the structure of resources but are not resources themselves.

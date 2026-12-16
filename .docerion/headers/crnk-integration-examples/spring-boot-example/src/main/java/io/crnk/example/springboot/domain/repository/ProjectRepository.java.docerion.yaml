@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/repository/ProjectRepository.java
+versions:
+  - header:
+      type: source
+      title: ProjectRepository interface with paged list support
+      summary: An interface for the Project repository that defines a custom paged resource list with meta and pagination links.

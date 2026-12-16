@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/error/handlers/SubclassExceptionMapper.java
+versions:
+  - header:
+      type: test
+      title: SubclassExceptionMapper test fixture
+      summary: Test fixture exception mapper extending the base class to map IllegalArgumentExceptions to a 500 error response.

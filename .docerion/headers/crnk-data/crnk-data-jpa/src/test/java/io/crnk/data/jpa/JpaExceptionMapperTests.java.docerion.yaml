@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/JpaExceptionMapperTests.java
+versions:
+  - header:
+      type: test
+      title: JPA exception mapper tests
+      summary: Tests the JPA exception mappers that translate persistence exceptions into JSON:API error responses.

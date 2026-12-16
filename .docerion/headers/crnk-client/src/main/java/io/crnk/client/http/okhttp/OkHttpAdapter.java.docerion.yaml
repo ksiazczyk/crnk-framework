@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/http/okhttp/OkHttpAdapter.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapter HTTP adapter implementation
+      summary: Implements the HttpAdapter interface to perform HTTP requests through an OkHttp client, managing listeners and network timeout configuration.

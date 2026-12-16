@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-monitor/crnk-monitor-brave4/src/test/java/io/crnk/monitor/brave/BraveUtilTest.java
+versions:
+  - header:
+      type: test
+      title: BraveUtilTest
+      summary: Verifies that BraveUtil has a private constructor and cannot be instantiated.

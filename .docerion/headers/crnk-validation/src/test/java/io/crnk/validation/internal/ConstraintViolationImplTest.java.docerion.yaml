@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/internal/ConstraintViolationImplTest.java
+versions:
+  - header:
+      type: test
+      title: ConstraintViolationImplTest
+      summary: JUnit test verifying ConstraintViolationImpl behavior, including property path mapping, root bean class, and unsupported operations.

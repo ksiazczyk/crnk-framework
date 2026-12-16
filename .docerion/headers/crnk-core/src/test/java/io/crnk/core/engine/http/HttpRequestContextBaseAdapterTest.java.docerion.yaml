@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/http/HttpRequestContextBaseAdapterTest.java
+versions:
+  - header:
+      type: test
+      title: HttpRequestContextBaseAdapterTest
+      summary: Tests HttpRequestContextBaseAdapter header parsing, request version detection, and accept logic.

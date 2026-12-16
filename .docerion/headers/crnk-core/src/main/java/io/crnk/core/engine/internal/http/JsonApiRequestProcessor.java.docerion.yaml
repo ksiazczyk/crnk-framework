@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/http/JsonApiRequestProcessor.java
+versions:
+  - header:
+      type: source
+      title: JsonApiRequestProcessor
+      summary: Processes JSON-API HTTP requests, matching content-type and accept headers and delegating to the appropriate controller.

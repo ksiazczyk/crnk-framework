@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/EmbeddableIdQueryTestBase.java
+versions:
+  - header:
+      type: test
+      title: Embeddable id query test base
+      summary: Abstract base class testing queries against embeddable id entities.

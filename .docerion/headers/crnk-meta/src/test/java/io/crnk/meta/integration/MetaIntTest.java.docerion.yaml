@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/integration/MetaIntTest.java
+versions:
+  - header:
+      type: test
+      title: MetaIntTest
+      summary: Integration test validating meta element discovery, id prefixes, attributes, and nested type loading.

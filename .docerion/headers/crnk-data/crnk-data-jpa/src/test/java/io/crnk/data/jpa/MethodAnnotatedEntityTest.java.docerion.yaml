@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/MethodAnnotatedEntityTest.java
+versions:
+  - header:
+      type: test
+      title: MethodAnnotatedEntityTest
+      summary: Tests that JPA annotations on methods are supported for meta information and repository operations.

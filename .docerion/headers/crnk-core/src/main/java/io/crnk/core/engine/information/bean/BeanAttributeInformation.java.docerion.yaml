@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/bean/BeanAttributeInformation.java
+versions:
+  - header:
+      type: source
+      title: BeanAttributeInformation bean attribute metadata
+      summary: Holds reflection-based metadata about a single bean attribute, including its field, getter, setter, JSON name and cached annotations.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/integration/MetaDefaultLimitIntTest.java
+versions:
+  - header:
+      type: test
+      title: MetaDefaultLimitIntTest
+      summary: Integration test verifying that the default page limit applies to results but not to included relationships.

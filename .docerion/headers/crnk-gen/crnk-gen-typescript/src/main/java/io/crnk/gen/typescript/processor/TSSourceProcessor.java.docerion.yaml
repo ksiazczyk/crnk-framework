@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/processor/TSSourceProcessor.java
+versions:
+  - header:
+      type: source
+      title: TSIndexFileProcessor
+      summary: Generates index files that export all source files within each directory.

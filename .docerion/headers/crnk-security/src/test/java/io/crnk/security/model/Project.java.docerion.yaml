@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/model/Project.java
+versions:
+  - header:
+      type: test
+      title: Project model entity
+      summary: CRNK JSON:API model entity for a project with a name, description, data and a bidirectional relation to tasks.

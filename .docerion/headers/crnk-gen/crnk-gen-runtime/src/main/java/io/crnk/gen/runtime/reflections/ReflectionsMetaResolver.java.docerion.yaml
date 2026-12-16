@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-runtime/src/main/java/io/crnk/gen/runtime/reflections/ReflectionsMetaResolver.java
+versions:
+  - header:
+      type: source
+      title: ReflectionsMetaResolver
+      summary: Runtime meta resolver that uses reflection to discover @JsonApiResource-annotated classes and ResourceRepository subtypes to build metadata mappings.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/ResourceInstanceBuilder.java
+versions:
+  - header:
+      type: source
+      title: ResourceInstanceBuilder constructs resource instances
+      summary: Interface used to construct an object instance for a requested resource, with a default implementation creating empty instances.

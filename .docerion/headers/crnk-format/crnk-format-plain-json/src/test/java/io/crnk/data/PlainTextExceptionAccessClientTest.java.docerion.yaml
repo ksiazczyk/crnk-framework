@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-format/crnk-format-plain-json/src/test/java/io/crnk/data/PlainTextExceptionAccessClientTest.java
+versions:
+  - header:
+      type: source
+      title: PlainJsonDocumentSerializer
+      summary: Jackson serializer that converts a PlainJsonDocument into its JSON representation.

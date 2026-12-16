@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/resource/ReactiveServletTestApplication.java
+versions:
+  - header:
+      type: test
+      title: ReactiveServletTestApplication
+      summary: Spring Boot application that configures the CRNK async servlet, reactive module, and test container for reactive servlet tests.

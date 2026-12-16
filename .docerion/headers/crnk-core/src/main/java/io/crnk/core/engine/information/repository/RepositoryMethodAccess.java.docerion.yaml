@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/repository/RepositoryMethodAccess.java
+versions:
+  - header:
+      type: source
+      title: Repository method access information
+      summary: Class describing whether a field can be posted, patched, read or deleted via the corresponding HTTP request.

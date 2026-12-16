@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/integration/JpaPageNumberIntTest.java
+versions:
+  - header:
+      type: source
+      title: QuerydslRepositoryFilter interface
+      summary: Interface allowing hooks into the translation of a generic query spec into a QueryDSL query.

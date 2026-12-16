@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/model/Project.java
+versions:
+  - header:
+      type: source
+      title: Project domain model class
+      summary: A CRNK JSON:API domain model class for a project that holds a name and a list of tasks.

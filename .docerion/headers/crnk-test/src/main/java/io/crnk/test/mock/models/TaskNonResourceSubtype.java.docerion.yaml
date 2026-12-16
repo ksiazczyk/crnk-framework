@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/TaskNonResourceSubtype.java
+versions:
+  - header:
+      type: source
+      title: TaskNonResourceSubtype
+      summary: Subtype of Task without a JsonApiResource annotation, used to verify reflection-based discovery ignores it.

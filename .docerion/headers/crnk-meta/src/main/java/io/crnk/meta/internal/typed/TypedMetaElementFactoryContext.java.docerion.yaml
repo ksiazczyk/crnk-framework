@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/typed/TypedMetaElementFactoryContext.java
+versions:
+  - header:
+      type: source
+      title: TypedMetaElementFactoryContext
+      summary: Interface providing context for allocating meta elements and accessing the module context.

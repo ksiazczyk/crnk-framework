@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/format.adoc
+versions:
+  - header:
+      type: reference
+      title: generation
+      summary: AsciiDoc chapter describing the generation of TypeScript stubs and OpenAPI specifications.

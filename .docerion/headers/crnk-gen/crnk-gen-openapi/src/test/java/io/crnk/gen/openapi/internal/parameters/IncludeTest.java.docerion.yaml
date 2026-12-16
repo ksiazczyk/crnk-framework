@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/parameters/IncludeTest.java
+versions:
+  - header:
+      type: test
+      title: Include parameter test
+      summary: JUnit test verifying that the Include parameter exposes the include query parameter for relationships, with a note to extend it.

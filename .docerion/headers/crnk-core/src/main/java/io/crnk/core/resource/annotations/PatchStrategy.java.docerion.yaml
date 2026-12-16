@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/PatchStrategy.java
+versions:
+  - header:
+      type: source
+      title: PatchStrategy enum
+      summary: A Java enum defining patch strategies that decide whether content is merged or overridden during updates.

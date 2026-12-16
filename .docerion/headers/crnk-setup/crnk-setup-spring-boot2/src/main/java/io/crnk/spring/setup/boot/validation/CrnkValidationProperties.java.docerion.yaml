@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/validation/CrnkValidationProperties.java
+versions:
+  - header:
+      type: source
+      title: CrnkValidationProperties
+      summary: Configuration properties for the crnk-validation module, controlling whether validation is enabled and whether resources are validated.

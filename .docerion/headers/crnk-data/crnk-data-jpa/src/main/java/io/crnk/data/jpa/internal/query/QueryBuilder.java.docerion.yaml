@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/query/QueryBuilder.java
+versions:
+  - header:
+      type: source
+      title: JoinRegistry
+      summary: Tracks and creates joins needed to resolve entity attribute paths during JPA query construction.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/http/DocumentFilterContextImpl.java
+versions:
+  - header:
+      type: source
+      title: ResourceDeleteController
+      summary: Controller that handles DELETE requests for removing a single resource from the repository.

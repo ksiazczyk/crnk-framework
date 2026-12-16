@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/resource/annotations/JsonApiLinksInformation.java
+versions:
+  - header:
+      type: source
+      title: JsonApiLinksInformation annotation
+      summary: Java annotation that designates a field or method to provide links information about a resource in JSON:API format.

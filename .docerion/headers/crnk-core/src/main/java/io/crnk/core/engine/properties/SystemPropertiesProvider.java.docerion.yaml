@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/properties/SystemPropertiesProvider.java
+versions:
+  - header:
+      type: source
+      title: SystemPropertiesProvider
+      summary: Properties provider that reads values from the JVM system properties.

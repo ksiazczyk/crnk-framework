@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/criteria/BasicCriteriaTest.java
+versions:
+  - header:
+      type: test
+      title: BasicCriteriaTest for basic JPA criteria queries
+      summary: Tests basic JPA criteria query behavior, including collection filters, auto-distinct on many relations, caching hints, and many-join filters.

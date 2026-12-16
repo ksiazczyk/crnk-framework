@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v3.0/presentation_model.png
+versions:
+  - header:
+      type: asset
+      title: presentation_model.png

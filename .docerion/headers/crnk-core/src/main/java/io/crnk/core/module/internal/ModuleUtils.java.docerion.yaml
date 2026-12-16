@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/module/internal/ModuleUtils.java
+versions:
+  - header:
+      type: source
+      title: ModuleUtils
+      summary: Provides a utility method that adapts resource paths through the naming strategies registered in the module registry.

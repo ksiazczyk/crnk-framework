@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/ResourceMetaProviderTest.java
+versions:
+  - header:
+      type: test
+      title: MetaUtilsTest
+      summary: Tests the MetaUtils helper methods for private constructor access and first-to-lower string conversion.

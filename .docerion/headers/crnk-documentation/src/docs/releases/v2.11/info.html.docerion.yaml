@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v2.11/info.html
+versions:
+  - header:
+      type: changelog
+      title: Crnk v2.11 release notes
+      summary: Release notes page describing new features in Crnk v2.11, including nested JSON filters, a simplified JPA repository setup, and relationship enhancements.

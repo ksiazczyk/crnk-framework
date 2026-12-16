@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/queryspec/pagingspec/PagingBehaviorBase.java
+versions:
+  - header:
+      type: source
+      title: PagingBehaviorBase paging base class
+      summary: Java abstract base class implementing limit-bounded paging behavior with helpers for totals, page links and value parsing.

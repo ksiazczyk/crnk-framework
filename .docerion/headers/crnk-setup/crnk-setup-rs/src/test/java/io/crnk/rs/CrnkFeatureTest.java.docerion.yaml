@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-rs/src/test/java/io/crnk/rs/CrnkFeatureTest.java
+versions:
+  - header:
+      type: source
+      title: JsonApiMediaType constants
+      summary: Holds constants for the JSON API media type, exposed both as a string and as a JAX-RS MediaType.

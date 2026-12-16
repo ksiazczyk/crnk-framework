@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/main/java/io/crnk/security/internal/DataRoomBulkResourceFilter.java
+versions:
+  - header:
+      type: source
+      title: DataRoomBulkResourceFilter
+      summary: Wraps a bulk resource repository to enforce data room access checks on save, create and delete operations.

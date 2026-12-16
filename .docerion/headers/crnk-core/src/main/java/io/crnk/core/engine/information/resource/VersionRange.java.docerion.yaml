@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/information/resource/VersionRange.java
+versions:
+  - header:
+      type: source
+      title: VersionRange defines an integer version range
+      summary: Defines an integer-based version range with a minimum and maximum and a check for whether a version is contained.

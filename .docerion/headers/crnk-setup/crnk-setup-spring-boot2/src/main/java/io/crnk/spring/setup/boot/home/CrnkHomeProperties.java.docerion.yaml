@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/home/CrnkHomeProperties.java
+versions:
+  - header:
+      type: source
+      title: Crnk Home configuration properties
+      summary: Spring Boot configuration properties bound to the crnk.home prefix, exposing an enabled flag to toggle the Crnk Home module.

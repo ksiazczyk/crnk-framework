@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-security/src/test/java/io/crnk/security/SecurityConfigTest.java
+versions:
+  - header:
+      type: test
+      title: SecurityConfig test
+      summary: JUnit test verifying SecurityConfig builder rules, roles and resource targeting across single and chained configurations.

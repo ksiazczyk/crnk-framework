@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/meta/ValidationMetaProviderTest.java
+versions:
+  - header:
+      type: test
+      title: ValidationMetaProviderTest
+      summary: JUnit test verifying that a @NotNull constraint disables nullability on a meta attribute, both with and without the validation provider registered.

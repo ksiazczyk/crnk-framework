@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/jersey-example/src/main/java/io/crnk/example/jersey/App.java
+versions:
+  - header:
+      type: source
+      title: App main entry point for the Jersey example
+      summary: Main entry point that boots a Grizzly HTTP server hosting the Crnk Jersey example application.

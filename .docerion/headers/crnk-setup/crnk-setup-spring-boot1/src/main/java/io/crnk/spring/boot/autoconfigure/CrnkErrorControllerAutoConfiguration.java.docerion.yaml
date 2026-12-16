@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/autoconfigure/CrnkErrorControllerAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkHomeProperties configuration properties
+      summary: Holds the Spring Boot configuration properties bound to the crnk.home prefix, toggling whether the crnk-home module is enabled.

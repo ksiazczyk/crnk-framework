@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/registry/RegistryEntryImpl.java
+versions:
+  - header:
+      type: source
+      title: Registry entry implementation
+      summary: Holds information about a resource and its repositories, including relationship repositories and an optional parent registry entry.

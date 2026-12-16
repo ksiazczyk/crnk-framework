@@ -1,0 +1,6 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v3.0/tracing.png
+versions:
+  - header:
+      type: asset
+      title: tracing.png

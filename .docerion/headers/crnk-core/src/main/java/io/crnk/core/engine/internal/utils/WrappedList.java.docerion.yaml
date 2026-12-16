@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/utils/WrappedList.java
+versions:
+  - header:
+      type: source
+      title: WrappedList
+      summary: Wraps an existing list and implements the List interface by delegating to it.

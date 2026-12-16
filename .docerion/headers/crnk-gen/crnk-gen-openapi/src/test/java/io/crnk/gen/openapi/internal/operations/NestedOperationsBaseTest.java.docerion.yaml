@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/operations/NestedOperationsBaseTest.java
+versions:
+  - header:
+      type: source
+      title: AbstractNestedDeleteOperation
+      summary: Generates the DELETE operation for removing a relationship to a related resource.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-activiti/src/main/java/io/crnk/data/activiti/resource/ProcessInstanceResource.java
+versions:
+  - header:
+      type: source
+      title: ProcessInstanceResource JSON:API model
+      summary: Extends ExecutionResource with business key, process definition key, and start time for process instance resources.

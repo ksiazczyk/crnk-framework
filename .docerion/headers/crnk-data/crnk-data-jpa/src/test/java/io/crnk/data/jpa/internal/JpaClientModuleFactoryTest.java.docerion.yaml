@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/internal/JpaClientModuleFactoryTest.java
+versions:
+  - header:
+      type: test
+      title: JpaClientModuleFactoryTest
+      summary: JUnit test that loads ClientModuleFactory services via ServiceLoader and asserts the JpaModule and MetaModule factories are discovered.

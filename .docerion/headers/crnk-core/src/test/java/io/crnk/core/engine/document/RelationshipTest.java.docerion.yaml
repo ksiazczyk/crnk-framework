@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/document/RelationshipTest.java
+versions:
+  - header:
+      type: test
+      title: RelationshipTest for the Relationship class
+      summary: Tests the Relationship class equals contract and serialization of array, single, and null data values.

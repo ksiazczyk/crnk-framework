@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/wildfly-example/src/main/java/io/crnk/example/wildfly/HelloWorldService.java
+versions:
+  - header:
+      type: source
+      title: HelloWorldService JAX-RS resource
+      summary: A JAX-RS resource exposing a GET endpoint at /hello that returns a simple HTML greeting.

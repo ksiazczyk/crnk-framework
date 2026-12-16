@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/model/MetaType.java
+versions:
+  - header:
+      type: source
+      title: MetaType meta model class
+      summary: Declares the MetaType meta model class resolving implementation classes and element types as a JSON:API resource.

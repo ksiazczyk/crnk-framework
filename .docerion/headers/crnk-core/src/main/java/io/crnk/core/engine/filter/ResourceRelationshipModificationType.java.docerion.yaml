@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/ResourceRelationshipModificationType.java
+versions:
+  - header:
+      type: source
+      title: ResourceRelationshipModificationType enum
+      summary: "Enum describing the possible modification types for resource relationships: ADD, REMOVE and SET."

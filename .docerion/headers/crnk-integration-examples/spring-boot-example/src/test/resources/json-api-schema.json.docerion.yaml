@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/test/resources/json-api-schema.json
+versions:
+  - header:
+      type: test
+      title: JSON API Schema for test responses
+      summary: A JSON schema defining the structure of JSON API responses, used to validate responses in the Spring Boot integration test suite.

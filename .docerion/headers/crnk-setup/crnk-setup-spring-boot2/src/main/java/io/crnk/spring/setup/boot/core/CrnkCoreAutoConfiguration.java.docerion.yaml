@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/core/CrnkCoreAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkCoreAutoConfiguration
+      summary: Spring Boot auto-configuration that wires up the CrnkBoot context with JSON API, QuerySpec and module support.

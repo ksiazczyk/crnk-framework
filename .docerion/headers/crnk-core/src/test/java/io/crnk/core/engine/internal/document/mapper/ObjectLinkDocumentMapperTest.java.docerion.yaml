@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/document/mapper/ObjectLinkDocumentMapperTest.java
+versions:
+  - header:
+      type: test
+      title: FieldResourceRelationshipGetControllerTest
+      summary: JUnit test covering the behavior of the FieldResourceRelationshipGetController implementation.

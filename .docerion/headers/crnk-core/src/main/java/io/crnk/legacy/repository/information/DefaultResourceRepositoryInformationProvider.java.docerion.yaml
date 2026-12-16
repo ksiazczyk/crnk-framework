@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/legacy/repository/information/DefaultResourceRepositoryInformationProvider.java
+versions:
+  - header:
+      type: source
+      title: DefaultResourceRepositoryInformationProvider
+      summary: A provider that builds repository information for resource repositories, computing path, exposed status, actions, and method access.

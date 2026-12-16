@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/util/JpaTestConfig.java
+versions:
+  - header:
+      type: config
+      title: JpaTestConfig Spring test configuration
+      summary: Spring configuration providing an in-memory H2 data source, entity manager factory, and transaction manager for JPA tests.

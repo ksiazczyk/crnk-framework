@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/TestRequestFilter.java
+versions:
+  - header:
+      type: test
+      title: TestRequestFilter
+      summary: JAX-RS pre-matching request filter that captures the last received request headers for test assertions.

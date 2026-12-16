@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring/src/test/java/io/crnk/spring/security/SpringSecurityExceptionMapperTest.java
+versions:
+  - header:
+      type: test
+      title: SpringSecurityExceptionMapperTest
+      summary: JUnit test that verifies the AccessDeniedExceptionMapper produces a 403 error response and round-trips exceptions correctly.

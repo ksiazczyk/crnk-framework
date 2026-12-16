@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/asciidoc/repositories.adoc
+versions:
+  - header:
+      type: source
+      title: NestedPatch
+      summary: Implements the PATCH operation to update a nested relationship to a related resource.

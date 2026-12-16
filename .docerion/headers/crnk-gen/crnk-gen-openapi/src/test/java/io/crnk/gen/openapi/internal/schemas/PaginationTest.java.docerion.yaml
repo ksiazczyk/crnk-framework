@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-openapi/src/test/java/io/crnk/gen/openapi/internal/schemas/PaginationTest.java
+versions:
+  - header:
+      type: test
+      title: Pagination schema test
+      summary: Verifies that the Pagination schema is an object schema with nullable uri links for first, last, prev and next.

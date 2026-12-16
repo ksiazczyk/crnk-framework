@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/test/java/io/crnk/gen/typescript/internal/TSGeneratorConfigTest.java
+versions:
+  - header:
+      type: test
+      title: TSGeneratorConfigTest
+      summary: JUnit test that verifies the setters and getters of TSGeneratorConfig, including npm package metadata and directory name handling.

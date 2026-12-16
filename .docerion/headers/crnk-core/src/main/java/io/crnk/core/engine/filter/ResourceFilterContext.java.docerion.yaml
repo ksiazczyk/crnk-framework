@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/filter/ResourceFilterContext.java
+versions:
+  - header:
+      type: source
+      title: ResourceFilterContext interface
+      summary: Interface providing access to the query context during resource filtering.

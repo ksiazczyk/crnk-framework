@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-servlet/src/test/java/io/crnk/servlet/SampleCrnkServlet.java
+versions:
+  - header:
+      type: source
+      title: SampleCrnkServlet
+      summary: A sample servlet extending CrnkServlet that overrides initCrnk for user configuration.

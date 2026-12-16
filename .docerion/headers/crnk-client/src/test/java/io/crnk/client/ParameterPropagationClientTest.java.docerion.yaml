@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/ParameterPropagationClientTest.java
+versions:
+  - header:
+      type: source
+      title: OkHttpAdapterProvider
+      summary: Provides an OkHttpAdapter and detects whether the OkHttp library is on the classpath.

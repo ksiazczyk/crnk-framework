@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/models/TaskSubType.java
+versions:
+  - header:
+      type: source
+      title: TaskSubType
+      summary: Subtype of Task annotated as a JSON:API resource with an additional subtype value.

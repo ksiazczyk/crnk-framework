@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/query/querydsl/QuerydslTranslationContext.java
+versions:
+  - header:
+      type: source
+      title: QuerydslTranslationContext interface
+      summary: Interface holding the state of a QueryDSL translation, exposing the query factory, paths, joins, predicates and selections.

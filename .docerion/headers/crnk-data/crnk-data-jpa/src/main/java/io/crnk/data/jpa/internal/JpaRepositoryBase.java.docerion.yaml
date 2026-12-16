@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/main/java/io/crnk/data/jpa/internal/JpaRepositoryBase.java
+versions:
+  - header:
+      type: test
+      title: OneToOneCrudTest
+      summary: CRUD test exercising persistence of one-to-one relationships.

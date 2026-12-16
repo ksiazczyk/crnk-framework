@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot2/src/main/java/io/crnk/spring/setup/boot/validation/CrnkValidationAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkValidationAutoConfiguration
+      summary: Spring Boot auto-configuration that activates Crnk's Validation module when a ValidationModule is present on the classpath and none is already configured.

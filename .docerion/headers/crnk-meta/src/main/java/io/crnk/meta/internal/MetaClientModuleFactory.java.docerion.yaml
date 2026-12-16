@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/main/java/io/crnk/meta/internal/MetaClientModuleFactory.java
+versions:
+  - header:
+      type: source
+      title: MetaClientModuleFactory
+      summary: Factory that creates the CRNK client module for the meta package.

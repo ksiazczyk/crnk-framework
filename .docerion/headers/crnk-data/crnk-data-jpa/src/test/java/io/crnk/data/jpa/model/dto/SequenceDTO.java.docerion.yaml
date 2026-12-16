@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/model/dto/SequenceDTO.java
+versions:
+  - header:
+      type: source
+      title: SequenceDTO JSON:API resource
+      summary: A JSON:API resource DTO defining a sequence data model with an id and a string value for the JPA test suite.

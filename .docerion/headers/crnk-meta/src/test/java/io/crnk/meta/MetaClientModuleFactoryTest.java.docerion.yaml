@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/MetaClientModuleFactoryTest.java
+versions:
+  - header:
+      type: source
+      title: MetaDataObjectProviderBase
+      summary: Abstract base class that builds meta attributes from bean information and wires them to getter and setter methods.

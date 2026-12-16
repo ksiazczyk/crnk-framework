@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/resources/META-INF/services/io.crnk.gen.base.GeneratorModule
+versions:
+  - header:
+      type: config
+      title: io.crnk.gen.base.GeneratorModule service registration
+      summary: A Java ServiceLoader configuration file that maps the GeneratorModule service interface to the TypeScript generator implementation.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-meta/src/test/java/io/crnk/meta/model/MetaAttributePathTest.java
+versions:
+  - header:
+      type: test
+      title: AbstractMetaJerseyTest base class for integration tests
+      summary: Abstract base class that configures a Crnk client and Jersey application to provide shared setup for meta integration tests.

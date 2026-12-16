@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/main/resources/META-INF/services/io.crnk.core.module.discovery.ServiceDiscovery
+versions:
+  - header:
+      type: config
+      title: ServiceDiscovery SPI registration
+      summary: Registers the CDI-based ServiceDiscovery implementation for CRNK module discovery via a Java SPI file.

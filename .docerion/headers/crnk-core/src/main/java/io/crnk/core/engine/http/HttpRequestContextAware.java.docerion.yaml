@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/http/HttpRequestContextAware.java
+versions:
+  - header:
+      type: source
+      title: HttpRequestContextAware
+      summary: Interface that repositories can implement to gain access to the HTTP request context provider.

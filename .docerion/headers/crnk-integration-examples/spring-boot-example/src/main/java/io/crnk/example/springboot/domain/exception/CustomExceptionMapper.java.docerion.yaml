@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-integration-examples/spring-boot-example/src/main/java/io/crnk/example/springboot/domain/exception/CustomExceptionMapper.java
+versions:
+  - header:
+      type: source
+      title: CustomExceptionMapper
+      summary: Maps the custom exception to a CRNK error response using a custom HTTP status code of 599.

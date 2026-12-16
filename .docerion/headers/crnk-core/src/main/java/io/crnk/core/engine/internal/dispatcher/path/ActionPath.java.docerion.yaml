@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/internal/dispatcher/path/ActionPath.java
+versions:
+  - header:
+      type: source
+      title: ActionPath for action parts of a resource path
+      summary: Represents a part of a JSON API path that relates to an action on a resource, extending JsonPath with an action name.

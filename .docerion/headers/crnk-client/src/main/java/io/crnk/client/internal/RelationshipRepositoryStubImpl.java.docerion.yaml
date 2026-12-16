@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/main/java/io/crnk/client/internal/RelationshipRepositoryStubImpl.java
+versions:
+  - header:
+      type: source
+      title: OkHttpResponse implementing CRNK HttpAdapterResponse
+      summary: Wraps an OkHttp response and exposes status, body, headers and reason phrase through the CRNK HttpAdapterResponse interface.

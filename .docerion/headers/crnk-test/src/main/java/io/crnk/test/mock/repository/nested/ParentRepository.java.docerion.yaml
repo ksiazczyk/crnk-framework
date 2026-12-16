@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-test/src/main/java/io/crnk/test/mock/repository/nested/ParentRepository.java
+versions:
+  - header:
+      type: source
+      title: ParentRepository
+      summary: In-memory mock repository that supplies Post parent resources for nested relationship testing.

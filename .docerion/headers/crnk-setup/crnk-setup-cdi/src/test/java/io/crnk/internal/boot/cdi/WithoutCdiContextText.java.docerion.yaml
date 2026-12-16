@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-cdi/src/test/java/io/crnk/internal/boot/cdi/WithoutCdiContextText.java
+versions:
+  - header:
+      type: test
+      title: WithoutCdiContextText
+      summary: JUnit test asserting that CdiServiceDiscovery returns no repositories when no CDI context is present.

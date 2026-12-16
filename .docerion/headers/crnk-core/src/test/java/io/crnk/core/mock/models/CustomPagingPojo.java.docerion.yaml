@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/mock/models/CustomPagingPojo.java
+versions:
+  - header:
+      type: source
+      title: CustomPagingPojo with custom paging spec
+      summary: JSON API resource configured with a custom paging spec and a lazily serialized task relation.

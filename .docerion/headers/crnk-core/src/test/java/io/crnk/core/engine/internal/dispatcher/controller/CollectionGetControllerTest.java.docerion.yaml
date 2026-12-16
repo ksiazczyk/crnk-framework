@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/CollectionGetControllerTest.java
+versions:
+  - header:
+      type: test
+      title: ResourceIdControllerTest for the dispatcher controller
+      summary: Tests the ResourceIdController's acceptance and handling of resource identifier requests.

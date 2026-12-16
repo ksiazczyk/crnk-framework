@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/NonTransactionalOperationsExceptionTest.java
+versions:
+  - header:
+      type: test
+      title: Non-transactions exception test
+      summary: Verifies that non-transactions resume or fail correctly when a validation error occurs mid-batch.

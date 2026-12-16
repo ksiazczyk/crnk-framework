@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/module/TestClientModuleFactory.java
+versions:
+  - header:
+      type: test
+      title: TestClientModuleFactory
+      summary: Test factory implementing ClientModuleFactory to produce a ClientTestModule for module discovery tests.

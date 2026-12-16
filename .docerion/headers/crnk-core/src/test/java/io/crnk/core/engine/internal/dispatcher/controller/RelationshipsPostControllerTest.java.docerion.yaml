@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/test/java/io/crnk/core/engine/internal/dispatcher/controller/RelationshipsPostControllerTest.java
+versions:
+  - header:
+      type: test
+      title: RelationshipsPostControllerTest
+      summary: JUnit test for the RelationshipsPostController covering accept/deny decisions and missing body handling.

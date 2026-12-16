@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-documentation/src/docs/releases/v2.6/info.html
+versions:
+  - header:
+      type: reference
+      title: v2.6 release information
+      summary: Release documentation page describing v2.6 features such as experimental reactive/async programming support, the AsyncCrnkServlet, Vert.x integration, and QuerySpec refinements.

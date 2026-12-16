@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/exception/InternalServerErrorException.java
+versions:
+  - header:
+      type: source
+      title: InternalServerErrorException
+      summary: InternalServerErrorException maps HTTP 500 responses to end users with an INTERNAL_SERVER_ERROR title.

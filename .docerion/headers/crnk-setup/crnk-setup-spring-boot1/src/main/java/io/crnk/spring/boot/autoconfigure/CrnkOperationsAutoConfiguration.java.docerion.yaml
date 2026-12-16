@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-setup/crnk-setup-spring-boot1/src/main/java/io/crnk/spring/boot/autoconfigure/CrnkOperationsAutoConfiguration.java
+versions:
+  - header:
+      type: source
+      title: CrnkOperationsAutoConfiguration for the Operations module
+      summary: Auto-configures the crnk Operations module, creating the OperationsModule bean when the module is on the classpath.

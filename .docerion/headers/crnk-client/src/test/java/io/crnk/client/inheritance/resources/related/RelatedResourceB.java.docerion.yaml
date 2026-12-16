@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-client/src/test/java/io/crnk/client/inheritance/resources/related/RelatedResourceB.java
+versions:
+  - header:
+      type: test
+      title: RelatedResourceB resource with a relation to RelatedResourceAsub1
+      summary: JSON:API resource class holding a single relation back to a RelatedResourceAsub1 instance.

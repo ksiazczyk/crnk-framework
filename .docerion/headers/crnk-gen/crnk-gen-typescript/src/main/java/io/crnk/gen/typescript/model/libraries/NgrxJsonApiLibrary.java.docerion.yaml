@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/libraries/NgrxJsonApiLibrary.java
+versions:
+  - header:
+      type: source
+      title: NgrxJsonApiLibrary TypeScript type mappings
+      summary: Java class that maps ngrx-json-api TypeScript interfaces and classes, with initializers for ngrx and plain JSON configurations.

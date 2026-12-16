@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-core/src/main/java/io/crnk/core/engine/version/VersionModule.java
+versions:
+  - header:
+      type: source
+      title: VersionModule
+      summary: A Crnk module that enables JsonApiVersion support by registering a resource filter which enforces version ranges on resources and fields.

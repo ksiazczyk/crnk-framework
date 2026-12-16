@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-gen/crnk-gen-typescript/src/main/java/io/crnk/gen/typescript/model/TSField.java
+versions:
+  - header:
+      type: source
+      title: TSField model class
+      summary: Represents a TypeScript field member with an optional initializer and visitor support.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-operations/src/test/java/io/crnk/operations/OperationsModuleTest.java
+versions:
+  - header:
+      type: source
+      title: Operation order strategy interface
+      summary: Defines the interface that orders a list of operations into an ordered sequence.

@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-data/crnk-data-jpa/src/test/java/io/crnk/data/jpa/query/criteria/ComputedAttributeCriteriaTest.java
+versions:
+  - header:
+      type: test
+      title: ComputedAttributeCriteriaTest for computed attribute queries
+      summary: Tests computed attribute support by registering a virtual upper-cased string attribute on TestEntity.

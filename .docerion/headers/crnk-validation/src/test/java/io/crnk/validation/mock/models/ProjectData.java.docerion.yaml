@@ -1,0 +1,7 @@
+format: docerion-isolated/1
+path: crnk-validation/src/test/java/io/crnk/validation/mock/models/ProjectData.java
+versions:
+  - header:
+      type: test
+      title: ProjectData mock model
+      summary: Simple model holding a NotNull value field, used as a test fixture for validation.
